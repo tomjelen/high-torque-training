@@ -2,14 +2,14 @@ import { SOURCES } from '../data'
 
 export default function SourcesList() {
   return (
-    <section className="mt-10 pt-6 border-t border-slate-700">
-      <h2 className="text-xl font-bold text-slate-100 mb-4">Sources</h2>
-      <ol className="text-xs text-slate-400 space-y-3 pl-4 list-decimal">
+    <section id="sources-list" className="scroll-mt-16 mt-10 pt-6 border-t border-neutral-300">
+      <h2 className="text-xl font-normal text-neutral-900 mb-4">Sources</h2>
+      <ol className="text-[13px] text-neutral-700 space-y-3 pl-5 list-decimal">
         {Object.values(SOURCES).map((s) => (
           <li key={s.key} className="leading-relaxed">
-            <strong className="text-slate-300">{s.shortName}</strong> — {s.fullCitation}{' '}
+            <strong className="font-medium text-neutral-900">{s.shortName}</strong> — {s.fullCitation}{' '}
             {s.url && (
-              <a href={s.url} target="_blank" rel="noopener noreferrer" className="break-all text-slate-500 hover:text-slate-300">
+              <a href={s.url} target="_blank" rel="noopener noreferrer" className="break-all text-accent hover:underline">
                 {s.url}
               </a>
             )}

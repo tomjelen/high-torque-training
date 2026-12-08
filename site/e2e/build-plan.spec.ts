@@ -1,169 +1,89 @@
 import { test, expect, type Page } from '@playwright/test'
 import type { AppState } from '../src/types'
 
-// The 12-week build panel. Progress counts sessions moved on from, not
-// calendar weeks; each button press also logs the session to the tracker.
+// The plan page: one running count of weeks (adaptation 1–4, build 1–8).
+// Done opens a dialog with the checks; only "Yes" moves on. The plan never
+// writes to the session log.
 
-async function moveOn(page: Page, times: number) {
+function next(page: Page) {
+  return page.getByRole('region', { name: 'Next session' })
+}
+
+async function done(page: Page, times = 1) {
   for (let i = 0; i < times; i++) {
-    await page.getByRole('button', { name: 'Done, move on', exact: true }).click()
+    await next(page).getByRole('button', { name: /^Done ✓/ }).click()
+    await page.getByRole('dialog').getByRole('button', { name: /^Yes, / }).click()
   }
 }
 
-function heading(page: Page, week: number) {
-  return page.getByRole('heading', { name: `12-week build · week ${week} of 12` })
-}
-
-function thisWeek(page: Page) {
-  return page.getByRole('region', { name: 'This week' })
+async function expectWeek(page: Page, text: string) {
+  await expect(next(page).getByText(`Next · ${text}`)).toBeVisible()
 }
 
 async function restart(page: Page, which: 'adaptation' | 'build') {
-  const label = which === 'adaptation' ? 'Restart adaptation (weeks 1–4)' : 'Restart build (weeks 5–12)'
-  await page.getByRole('button', { name: label, exact: true }).click()
-  await page.getByRole('button', { name: `Yes, restart ${which}`, exact: true }).click()
-}
-
-function trackerLog(page: Page) {
-  return page.getByRole('region', { name: 'Session tracker log' })
+  await page.getByRole('button', { name: 'Options ▾' }).click()
+  await page.getByRole('button', { name: which === 'adaptation' ? 'Restart adaptation' : 'Restart build', exact: true }).click()
+  await page.getByRole('button', { name: 'Yes, restart', exact: true }).click()
 }
 
 async function storedState(page: Page): Promise<AppState> {
   return page.evaluate(() => JSON.parse(localStorage.getItem('ht-state') ?? '{}'))
 }
 
-test.describe('Build plan', () => {
+test.describe('The plan', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/')
     await page.evaluate(() => localStorage.clear())
     await page.reload()
   })
 
-  test('fresh visit shows week 1 of 12', async ({ page }) => {
-    await expect(heading(page, 1)).toBeVisible()
+  test('a first visit shows the intro and adaptation week 1', async ({ page }) => {
+    await expect(page.getByRole('heading', { name: 'A free 12-week high-torque plan for Zwift' })).toBeVisible()
+    await expectWeek(page, 'Adaptation · week 1 of 4')
+    await expect(next(page).getByRole('heading', { name: '4×4 @ 60–65 rpm' })).toBeVisible()
   })
 
-  test('"Done, move on" ×4 shows week 5 with Torque Endurance 3×8', async ({ page }) => {
-    await moveOn(page, 4)
-    await expect(heading(page, 5)).toBeVisible()
-    await expect(thisWeek(page).getByRole('heading', { name: 'Torque Endurance 3×8' })).toBeVisible()
+  test('the first ride asks one check, the second asks three', async ({ page }) => {
+    await next(page).getByRole('button', { name: /^Done ✓/ }).click()
+    await expect(page.getByRole('dialog')).toContainText('Were your knees fine, during and after?')
+    await page.getByRole('dialog').getByRole('button', { name: 'Yes, fine — mark it done' }).click()
+    await next(page).getByRole('button', { name: /^Done ✓/ }).click()
+    await expect(page.getByRole('dialog')).toContainText('Before you move on — were all three fine?')
   })
 
-  test('"Done, repeat next week" at week 5 stays on week 5 and logs each session', async ({ page }) => {
-    await moveOn(page, 4)
-    const repeat = page.getByRole('button', { name: 'Done, repeat next week', exact: true })
-    await repeat.click()
-    await repeat.click()
-    await expect(heading(page, 5)).toBeVisible()
-
-    const log = page.getByRole('region', { name: 'Session tracker log' })
-    await log.getByRole('button', { name: /view full log/ }).click()
-    await expect(log.getByRole('listitem').filter({ hasText: 'Torque Endurance 3×8' })).toHaveCount(2)
+  test('"Not quite" keeps the week', async ({ page }) => {
+    await next(page).getByRole('button', { name: /^Done ✓/ }).click()
+    await page.getByRole('button', { name: 'Not quite — ride it again next week' }).click()
+    await expectWeek(page, 'Adaptation · week 1 of 4')
   })
 
-  test('"Restart build" at week 7 goes back to week 5', async ({ page }) => {
-    await moveOn(page, 6)
-    await expect(heading(page, 7)).toBeVisible()
+  test('four weeks done → build week 1, Torque Endurance 3×8; the log stays empty', async ({ page }) => {
+    await done(page, 4)
+    await expectWeek(page, 'Build · week 1 of 8')
+    await expect(next(page).getByRole('heading', { name: 'Torque Endurance 3×8' })).toBeVisible()
+    expect((await storedState(page)).log).toEqual([])
+  })
+
+  test('back one week', async ({ page }) => {
+    await done(page, 5)
+    await expectWeek(page, 'Build · week 2 of 8')
+    await next(page).getByRole('button', { name: /Back one week/ }).click()
+    await expectWeek(page, 'Build · week 1 of 8')
+  })
+
+  test('restart the build and the adaptation', async ({ page }) => {
+    await done(page, 6)
     await restart(page, 'build')
-    await expect(heading(page, 5)).toBeVisible()
-  })
-
-  test('"Restart build" at week 3 is disabled and week 3 stays', async ({ page }) => {
-    await moveOn(page, 2)
-    await expect(heading(page, 3)).toBeVisible()
-    await expect(page.getByRole('button', { name: 'Restart build (weeks 5–12)', exact: true })).toBeDisabled()
-    await expect(heading(page, 3)).toBeVisible()
-  })
-
-  test('reset confirm: focus on Cancel; Cancel and Escape do not reset', async ({ page }) => {
-    await moveOn(page, 6)
-    const open = page.getByRole('button', { name: 'Restart adaptation (weeks 1–4)', exact: true })
-    await open.click()
-    await expect(page.getByRole('button', { name: 'Cancel', exact: true })).toBeFocused()
-    await page.getByRole('button', { name: 'Cancel', exact: true }).click()
-    await expect(heading(page, 7)).toBeVisible()
-    await expect(page.getByRole('button', { name: 'Yes, restart adaptation', exact: true })).toHaveCount(0)
-
-    await open.click()
-    await page.keyboard.press('Escape')
-    await expect(page.getByRole('button', { name: 'Yes, restart adaptation', exact: true })).toHaveCount(0)
-    await expect(heading(page, 7)).toBeVisible()
-  })
-
-  test('reset confirm: focus returns to the restart button when the row closes', async ({ page }) => {
-    await moveOn(page, 6)
-    const adaptation = page.getByRole('button', { name: 'Restart adaptation (weeks 1–4)', exact: true })
-    const build = page.getByRole('button', { name: 'Restart build (weeks 5–12)', exact: true })
-
-    await adaptation.click()
-    await page.getByRole('button', { name: 'Cancel', exact: true }).click()
-    await expect(adaptation).toBeFocused()
-
-    await build.click()
-    await page.keyboard.press('Escape')
-    await expect(build).toBeFocused()
-
-    // Restarting the build disables its own button, so focus goes to the other one.
-    await build.click()
-    await page.getByRole('button', { name: 'Yes, restart build', exact: true }).click()
-    await expect(build).toBeDisabled()
-    await expect(adaptation).toBeFocused()
-  })
-
-  test('"Restart adaptation" goes back to week 1', async ({ page }) => {
-    await moveOn(page, 6)
+    await expectWeek(page, 'Build · week 1 of 8')
     await restart(page, 'adaptation')
-    await expect(heading(page, 1)).toBeVisible()
+    await expectWeek(page, 'Adaptation · week 1 of 4')
   })
 
-  test('12× "Done, move on" shows Build done and no week 13', async ({ page }) => {
-    await moveOn(page, 12)
-    await expect(page.getByRole('heading', { name: '12-week build · done', exact: true })).toBeVisible()
-    await expect(page.getByText(/^Build done\./)).toBeVisible()
-    await expect(page.getByText(/week 13/i)).toHaveCount(0)
-    await expect(page.getByRole('button', { name: 'Done, move on', exact: true })).toHaveCount(0)
-  })
-
-  test('"Undo last move-on" steps back a week and removes its session', async ({ page }) => {
-    await moveOn(page, 5)
-    await expect(heading(page, 6)).toBeVisible()
-    await page.getByRole('button', { name: 'Undo last move-on', exact: true }).click()
-    await expect(heading(page, 5)).toBeVisible()
-    const log = trackerLog(page)
-    // Positive control: the four adaptation sessions are still logged.
-    await expect(log.getByRole('listitem')).toHaveCount(4)
-    await expect(log.getByRole('listitem').filter({ hasText: 'Weeks 1–2' })).toHaveCount(2)
-    await expect(log.getByRole('listitem').filter({ hasText: 'Weeks 3–4' })).toHaveCount(2)
-    await expect(log.getByRole('listitem').filter({ hasText: 'Torque Endurance 3×8' })).toHaveCount(0)
-  })
-
-  test('repeat then undo: keeps the repeat, removes the move-on entry', async ({ page }) => {
-    await moveOn(page, 5)
-    await expect(heading(page, 6)).toBeVisible()
-    await page.getByRole('button', { name: 'Done, repeat next week', exact: true }).click()
-    await expect(heading(page, 6)).toBeVisible()
-
-    const before = await storedState(page)
-    const moveOnId = before.moveOnLogIds.at(-1)!
-    const repeatId = before.log.at(-1)!.id
-    expect(before.log.find((e) => e.id === moveOnId)?.workoutId).toBe('te-3x8')
-
-    await page.getByRole('button', { name: 'Undo last move-on', exact: true }).click()
-    await expect(heading(page, 5)).toBeVisible()
-
-    const after = await storedState(page)
-    expect(after.log.map((e) => e.id)).toContain(repeatId)
-    expect(after.log.map((e) => e.id)).not.toContain(moveOnId)
-
-    const log = trackerLog(page)
-    await expect(log.getByRole('listitem')).toHaveCount(5)
-    await expect(log.getByRole('listitem').filter({ hasText: 'Torque Endurance 3×8' })).toHaveCount(1)
-  })
-
-  test('progress survives a reload', async ({ page }) => {
-    await moveOn(page, 3)
-    await expect(heading(page, 4)).toBeVisible()
-    await page.reload()
-    await expect(heading(page, 4)).toBeVisible()
+  test('twelve weeks done → "Plan done" in view, no next session', async ({ page }) => {
+    await done(page, 12)
+    const finish = page.getByRole('heading', { name: 'Plan done ✓' })
+    await expect(finish).toBeInViewport()
+    await expect(next(page)).toHaveCount(0)
+    expect((await storedState(page)).buildProgress).toBe(12)
   })
 })

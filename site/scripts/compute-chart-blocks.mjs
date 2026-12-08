@@ -1,5 +1,5 @@
 // Parses every .zwo file under workouts/ into the ChartBlock[] shape that
-// WorkoutChart consumes (site/src/components/chart-model.ts). Used by
+// PowerProfile consumes (site/src/components/chart-model.ts). Used by
 // vite.config.ts to inject the block map at build time via Vite's define,
 // mirroring compute-tss.mjs / __ZWO_WORKOUTS_TSS__. Keyed by .zwo path
 // relative to the workouts dir — the same stable key as the TSS map, since
@@ -54,7 +54,7 @@ function mapBlock(type, attrs, filePath) {
 
   // Warmup/cooldown are neutral ramps (req. 5): the parser must not give
   // them a "real" intensity zone for colour. zone:1 is a valid placeholder;
-  // WorkoutChart draws ramps with RAMP_FILL and ignores this field.
+  // PowerProfile draws ramps with RAMP_FILL and ignores this field.
   // PowerLow/PowerHigh are preserved as-is so a descending cooldown
   // (PowerLow > PowerHigh in the files) stays descending.
   if (type === 'Warmup' || type === 'Cooldown') {

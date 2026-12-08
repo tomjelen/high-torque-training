@@ -2,7 +2,7 @@ import { test, expect, type Page } from '@playwright/test'
 import type { AppState } from '../src/types'
 
 async function logFirstWorkout(page: Page) {
-  await page.getByRole('button', { name: '✓ today' }).first().click()
+  await page.getByRole('button', { name: '✓ Rode it today' }).first().click()
 }
 
 async function seedLog(page: Page, log: AppState['log']) {
@@ -11,12 +11,12 @@ async function seedLog(page: Page, log: AppState['log']) {
   await page.addInitScript((entries) => {
     localStorage.setItem('ht-state', JSON.stringify({ log: entries }))
   }, log)
-  await page.goto('/')
+  await page.goto('/library')
 }
 
 test.describe('Session tracker — delete and edit date', () => {
   test.beforeEach(async ({ page }) => {
-    await page.goto('/')
+    await page.goto('/library')
     await page.evaluate(() => localStorage.clear())
     await page.reload()
   })
@@ -215,15 +215,5 @@ test.describe('Session tracker — delete and edit date', () => {
     await expect(items.nth(0)).toContainText('TorqueMax')
     await expect(items.nth(1)).toContainText('Weeks 1–2')
     await expect(items.nth(0)).toContainText('Consecutive days. Leave at least a full day between high-torque sessions.')
-  })
-
-  test('tracker stays visible with the library panel collapsed', async ({ page }) => {
-    await seedLog(page, [{ id: 'a', workoutId: 'te-3x8', timestamp: '2026-05-01' }])
-    await page.getByRole('heading', { name: 'The High Torque Library' }).click()
-    await expect(page.getByRole('button', { name: '✓ today' }).first()).not.toBeVisible()
-
-    const log = page.getByRole('region', { name: 'Session tracker log' })
-    await expect(log.getByRole('listitem')).toHaveCount(1)
-    await expect(log).toBeVisible()
   })
 })

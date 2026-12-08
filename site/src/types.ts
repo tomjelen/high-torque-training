@@ -52,25 +52,11 @@ export interface LogEntry {
   notes?: string
 }
 
-export interface PanelState {
-  collapsed: boolean
-}
-
 export interface AppState {
-  // Weeks of the 12-week build moved on from (0-12).
+  // Weeks of the 12-week plan moved on from (0-12).
   buildProgress: number
-  panels: {
-    intro: PanelState
-    download: PanelState
-    // The two plans: the 4-week adaptation and the 8-week build.
-    adaptation: PanelState
-    build: PanelState
-    collection: PanelState
-    usageGuidelines: PanelState
-    chartExplainer: PanelState
-  }
   log: LogEntry[]
   // The ZWO_WORKOUTS_LAST_UPDATED value captured when the user last downloaded
-  // the zip. null = never downloaded. Drives the "Workouts updated" badge.
+  // the zip. null = never downloaded. Drives the "Workouts updated" notice.
   workoutsDownloadedDate: string | null
 }

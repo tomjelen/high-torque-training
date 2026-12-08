@@ -1,9 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { Routes, Route } from 'react-router-dom'
-import IntroPanel from './components/IntroPanel'
-import DownloadInstallPanel from './components/DownloadInstallPanel'
-import PlanPanel from './components/PlanPanel'
-import CollectionPanel from './components/CollectionPanel'
+import PlanPage from './components/PlanPage'
+import LibraryPage from './components/LibraryPage'
 import RationalePage from './components/RationalePage'
 import AboutPage from './components/AboutPage'
 import Header from './components/Header'
@@ -11,6 +9,8 @@ import Footer from './components/Footer'
 import { loadState, saveState, PRERENDER_STATE } from './storage'
 import useIsomorphicLayoutEffect from './lib/useIsomorphicLayoutEffect'
 import useGoatCounterPageviews from './lib/useGoatCounterPageviews'
+import { currentWeek } from './utils/build-plan'
+import { phaseName, phaseWeek } from './utils/build-steps'
 import type { AppState } from './types'
 
 export const HOME_LAST_UPDATED = '2026-11-11'
@@ -21,6 +21,7 @@ export const ZWO_WORKOUTS_LAST_UPDATED = __ZWO_WORKOUTS_LAST_UPDATED__
 export const HOME_TITLE = 'High Torque Training — Free Training Plan for Zwift'
 export const RATIONALE_TITLE = 'High Torque Training — The Science and Rationale'
 export const ABOUT_TITLE = 'High Torque Training — About Tom Jelen'
+export const LIBRARY_TITLE = 'High Torque Training — Workout Library and Log'
 
 function PageShell({
   title,
@@ -35,28 +36,43 @@ function PageShell({
 }) {
   useEffect(() => { document.title = title }, [title])
   return (
-    <main className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8 pb-4">
+    <main className="mx-auto max-w-[1440px] px-3 sm:px-6 lg:px-8 pt-4 sm:pt-5 pb-4">
       {children}
       <Footer lastUpdated={lastUpdated} lastUpdatedTooltip={lastUpdatedTooltip} />
     </main>
   )
 }
 
-function HomePage({ state, setState }: { state: AppState; setState: React.Dispatch<React.SetStateAction<AppState>> }) {
+type SetState = React.Dispatch<React.SetStateAction<AppState>>
+
+function HomePage({ state, setState, loaded }: { state: AppState; setState: SetState; loaded: boolean }) {
   return (
     <PageShell
       title={HOME_TITLE}
       lastUpdated={HOME_LAST_UPDATED}
       lastUpdatedTooltip="Date of the most recent change to the workout library."
     >
-      <h1 className="text-2xl sm:text-3xl font-bold text-slate-100 mt-6 mb-6">Free training plan for Zwift</h1>
-      <IntroPanel state={state} setState={setState} />
-      <DownloadInstallPanel state={state} setState={setState} />
-      <PlanPanel phase="adaptation" state={state} setState={setState} />
-      <PlanPanel phase="build" state={state} setState={setState} />
-      <CollectionPanel state={state} setState={setState} />
+      <PlanPage state={state} setState={setState} loaded={loaded} />
     </PageShell>
   )
+}
+
+function LibraryRoute({ state, setState }: { state: AppState; setState: SetState }) {
+  return (
+    <PageShell
+      title={LIBRARY_TITLE}
+      lastUpdated={HOME_LAST_UPDATED}
+      lastUpdatedTooltip="Date of the most recent change to the workout library."
+    >
+      <LibraryPage state={state} setState={setState} />
+    </PageShell>
+  )
+}
+
+// "Build week 3", for the header.
+function planStatus(progress: number): string {
+  const week = currentWeek(progress)
+  return week ? `${phaseName(week.phase)} week ${phaseWeek(week)}` : 'Plan done'
 }
 
 function RationaleRoute() {
@@ -66,7 +82,7 @@ function RationaleRoute() {
       lastUpdated={RATIONALE_LAST_UPDATED}
       lastUpdatedTooltip="Date of the most recent substantive update to the research and rationale. Small wording fixes don't change this date."
     >
-      <RationalePage />
+      <RationalePage lastReviewed={RATIONALE_LAST_UPDATED} />
     </PageShell>
   )
 }
@@ -85,13 +101,16 @@ function AboutRoute() {
 
 function App() {
   const [state, setState] = useState<AppState>(PRERENDER_STATE)
+  // False in the prerendered HTML and the first hydrate render; true once the
+  // saved state is in (before the first client paint). Parts that depend on
+  // progress render closed or hidden until then, so a returning rider never
+  // sees the first-visit page flash past (documentation/prerendering.md).
+  const [loaded, setLoaded] = useState(false)
   useGoatCounterPageviews()
 
   useIsomorphicLayoutEffect(() => {
-    const isMobile =
-      typeof window !== 'undefined' &&
-      window.matchMedia('(max-width: 767px)').matches
-    setState(loadState(isMobile))
+    setState(loadState())
+    setLoaded(true)
   }, [])
 
   useEffect(() => {
@@ -103,10 +122,11 @@ function App() {
   }, [state])
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100">
-      <Header />
+    <div className="min-h-screen bg-white text-neutral-800">
+      <Header status={loaded ? planStatus(state.buildProgress) : ''} />
       <Routes>
-        <Route path="/" element={<HomePage state={state} setState={setState} />} />
+        <Route path="/" element={<HomePage state={state} setState={setState} loaded={loaded} />} />
+        <Route path="/library" element={<LibraryRoute state={state} setState={setState} />} />
         <Route path="/rationale" element={<RationaleRoute />} />
         <Route path="/about" element={<AboutRoute />} />
       </Routes>

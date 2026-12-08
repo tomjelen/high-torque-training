@@ -3,7 +3,7 @@ import { renderToString } from 'react-dom/server'
 import { StaticRouter } from 'react-router-dom'
 import App, {
   HOME_LAST_UPDATED, RATIONALE_LAST_UPDATED, ABOUT_LAST_UPDATED,
-  HOME_TITLE, RATIONALE_TITLE, ABOUT_TITLE,
+  HOME_TITLE, RATIONALE_TITLE, ABOUT_TITLE, LIBRARY_TITLE,
 } from './App'
 
 interface PageMeta {
@@ -22,6 +22,11 @@ const ROUTE_META: Record<string, PageMeta> = {
   '/': {
     title: HOME_TITLE,
     description: 'Free Zwift training plan for high torque, low-cadence cycling — research-backed workouts with a 12-week calendar.',
+    lastmod: HOME_LAST_UPDATED,
+  },
+  '/library': {
+    title: LIBRARY_TITLE,
+    description: 'Ten high-torque Zwift workouts from named studies and coaches, free choice after the 12-week plan, with a simple session log.',
     lastmod: HOME_LAST_UPDATED,
   },
   '/rationale': {

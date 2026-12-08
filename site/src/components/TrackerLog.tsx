@@ -29,12 +29,12 @@ export default function TrackerLog({ entries, onDeleteEntry, onSetEntryDate }: P
   const hasMore = entries.length > INITIAL_SHOW
 
   return (
-    <section aria-label="Session tracker log" className="md:col-span-2 lg:col-span-1">
-      <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2 m-0">
-        Recent entries
+    <section aria-label="Session tracker log">
+      <p className="text-xs text-neutral-500 mb-2 m-0">
+        Entries
       </p>
       {entries.length === 0 ? (
-        <p className="text-slate-600 text-xs italic m-0">No sessions logged yet.</p>
+        <p className="text-neutral-500 text-xs m-0">No sessions logged yet.</p>
       ) : (
         <>
           <ul className="sm:space-y-2 m-0 p-0 list-none">
@@ -51,7 +51,7 @@ export default function TrackerLog({ entries, onDeleteEntry, onSetEntryDate }: P
             <button
               type="button"
               onClick={() => setShowAll((v) => !v)}
-              className="mt-3 min-h-11 sm:min-h-0 text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
+              className="mt-3 min-h-11 sm:min-h-0 text-xs text-accent hover:underline cursor-pointer"
             >
               {showAll ? '↑ show fewer' : `view full log → (${entries.length})`}
             </button>

@@ -1,37 +1,85 @@
 import { Link } from 'react-router-dom'
-import { RATIONALE_SECTIONS } from '../data'
+import { RATIONALE_SECTIONS, SOURCES } from '../data'
 import Cite from './Cite'
 import SourcesList from './SourcesList'
 
 // The page body mirrors research/high-torque-training-research.md section by
 // section. That document is the source of truth: change it first, then this.
-export default function RationalePage() {
-  // Capped width: long-form reading, so lines stay near 100 characters on wide screens.
+// Reading layout: a numbered contents list beside a narrow text column on
+// wide screens (sticky), above it on phones.
+export default function RationalePage({ lastReviewed }: { lastReviewed: string }) {
   return (
-    <article className="max-w-3xl mx-auto">
-      <div className="mb-6">
-        <h1 className="text-3xl font-bold text-slate-100 mt-6 mb-1">The Science and Rationale</h1>
-        <p className="text-slate-400 text-sm m-0">
-          A 4-week adaptation and an 8-week build, then your choice. Why the workouts are built the way they are, where each number comes
-          from, and how solid the evidence is.
-        </p>
-      </div>
+    <div className="lg:grid lg:grid-cols-[15rem_minmax(0,46rem)] lg:gap-10 lg:justify-center">
+      <nav aria-label="Contents" className="mb-6 lg:mb-0">
+        <div className="lg:sticky lg:top-16 border border-neutral-300 rounded-sm bg-neutral-50 text-sm max-h-[calc(100vh-5rem)] overflow-y-auto">
+          <p className="m-0 px-3 py-2 text-xs text-neutral-500 border-b border-neutral-300">Contents</p>
+          <ol className="m-0 p-0 list-none py-1">
+            {RATIONALE_SECTIONS.map((s, i) => (
+              <li key={s.id}>
+                <a href={`#${s.id}`} className="flex gap-2 px-3 py-1 text-neutral-800 hover:bg-neutral-100 hover:text-accent no-underline">
+                  <span className="w-5 flex-shrink-0 text-right text-neutral-500">{i + 1}</span>
+                  <span>{s.heading}</span>
+                </a>
+              </li>
+            ))}
+            <li>
+              <a href="#sources-list" className="flex gap-2 px-3 py-1 text-neutral-800 hover:bg-neutral-100 hover:text-accent no-underline">
+                <span className="w-5 flex-shrink-0" />
+                <span>Sources</span>
+              </a>
+            </li>
+          </ol>
+        </div>
+      </nav>
 
-      <div className="rationale-content">
-        {RATIONALE_SECTIONS.map((s) => (
-          <details key={s.id} id={s.id} open className="border-b border-slate-800 mb-1">
-            <summary className="group/sec py-3 cursor-pointer list-none select-none">
-              <h2 className="text-xl font-bold text-slate-100 m-0 inline group-hover/sec:text-slate-300">{s.heading}</h2>
-            </summary>
-            <div className="pb-4">
-              {renderBody(s.id)}
+      <article className="min-w-0">
+        <header className="mb-6">
+          <h1 className="text-2xl sm:text-3xl font-normal text-neutral-900 m-0 mb-1">The Science and Rationale</h1>
+          <p className="text-neutral-600 m-0">
+            A 4-week adaptation and an 8-week build, then your choice. Why the workouts are built the way they are, where
+            each number comes from, and how solid the evidence is.
+          </p>
+          <dl className="flex flex-wrap gap-x-8 gap-y-2 mt-3 mb-0 pb-4 border-b-2 border-neutral-800 text-sm">
+            <div>
+              <dt className="text-xs text-neutral-500">Last reviewed</dt>
+              <dd className="m-0 text-neutral-900">{lastReviewed}</dd>
             </div>
-          </details>
-        ))}
-      </div>
+            <div>
+              <dt className="text-xs text-neutral-500">Sections</dt>
+              <dd className="m-0 text-neutral-900">{RATIONALE_SECTIONS.length}</dd>
+            </div>
+            <div>
+              <dt className="text-xs text-neutral-500">Sources</dt>
+              <dd className="m-0 text-neutral-900">{Object.keys(SOURCES).length}</dd>
+            </div>
+            <div>
+              <dt className="text-xs text-neutral-500">Author</dt>
+              <dd className="m-0">
+                <Link to="/about" className="text-accent hover:underline">
+                  Tom Jelen
+                </Link>
+              </dd>
+            </div>
+          </dl>
+        </header>
 
-      <SourcesList />
-    </article>
+        <div className="rationale-content">
+          {RATIONALE_SECTIONS.map((s, i) => (
+            <details key={s.id} id={s.id} open className="scroll-mt-16 border-b border-neutral-200 mb-1">
+              <summary className="group/sec py-3 cursor-pointer list-none select-none">
+                <h2 className="text-xl font-normal text-neutral-900 m-0 inline group-hover/sec:text-accent">
+                  <span className="text-neutral-400 mr-2">{i + 1}</span>
+                  {s.heading}
+                </h2>
+              </summary>
+              <div className="pb-4">{renderBody(s.id)}</div>
+            </details>
+          ))}
+        </div>
+
+        <SourcesList />
+      </article>
+    </div>
   )
 }
 

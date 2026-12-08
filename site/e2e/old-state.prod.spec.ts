@@ -24,8 +24,9 @@ test('old saved state loads on the production build', async ({ page }) => {
   })
 
   await page.goto('/')
+  await expect(page.getByRole('region', { name: 'Next session' }).getByText('Next · Adaptation · week 1 of 4')).toBeVisible()
 
-  await expect(page.getByRole('heading', { name: '12-week build · week 1 of 12' })).toBeVisible()
+  await page.goto('/library')
   await expect(page.getByRole('region', { name: 'Session tracker log' })).toContainText('t2-staple')
   expect(errors).toEqual([])
 })

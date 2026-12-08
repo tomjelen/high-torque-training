@@ -2,8 +2,8 @@ export default function AboutPage() {
   return (
     <article className="max-w-3xl mx-auto">
       <div className="mb-6">
-        <h1 className="text-3xl font-bold text-slate-100 mt-6 mb-1">About</h1>
-        <p className="text-slate-400 text-sm m-0">Who built this site, and why.</p>
+        <h1 className="text-2xl sm:text-3xl font-normal text-neutral-900 mt-2 mb-1">About</h1>
+        <p className="text-neutral-600 m-0">Who built this site, and why.</p>
       </div>
 
       <div className="rationale-content about-content">

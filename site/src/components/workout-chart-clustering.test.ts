@@ -5,29 +5,12 @@
 // test for that behaviour on the real corpus.
 import { describe, it, expect, beforeAll } from 'vitest'
 import { getChartBlocksMap } from '../../scripts/compute-chart-blocks.mjs'
-import { buildClusters } from './chart-clustering'
+import { cadenceRegions } from './chart-clustering'
 import type { ChartBlock } from './chart-model'
 
-// Mirror WorkoutChart's layout pass at the gallery's desktop width: each
-// block gets width proportional to its share of total session time.
-const DESKTOP_W = 680
-const DESKTOP_THRESHOLD = 20 // WorkoutChart: non-narrow clusterThresholdPx
-
-function layoutAt(blocks: ChartBlock[], width: number) {
-  const total = blocks.reduce((s, b) => s + b.dur, 0)
-  const pxPerSec = width / total
-  let cursor = 0
-  return blocks.map((b) => {
-    const w = b.dur * pxPerSec
-    const g = { x: cursor, w, b }
-    cursor += w
-    return g
-  })
-}
-
+// "Short" = at most SHORT_REST_SHARE of the session's length (PowerProfile).
 function clusterCount(blocks: ChartBlock[]): number {
-  return buildClusters(blocks, layoutAt(blocks, DESKTOP_W), DESKTOP_THRESHOLD)
-    .length
+  return cadenceRegions(blocks).length
 }
 
 describe('cadence clustering on real .zwo data (req-4 sanity table)', () => {
@@ -36,7 +19,7 @@ describe('cadence clustering on real .zwo data (req-4 sanity table)', () => {
     map = await getChartBlocksMap()
   })
 
-  it('Threshold 5×5 → 5 marks (2:30 rests, ~28 px at 680 px, too long to merge)', () => {
+  it('Threshold 5×5 → 5 marks (2:30 rests, 4% of the session, too long to merge)', () => {
     expect(
       clusterCount(map['High Torque - Library/Threshold_5x5_95pct.zwo'].blocks),
     ).toBe(5)

@@ -1,32 +1,49 @@
-import { Fragment } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 
-const NAV: { path: string; label: string }[] = [
-  { path: '/', label: 'Workouts' },
+const TABS: { path: string; label: string }[] = [
+  { path: '/', label: 'Plan' },
+  { path: '/library', label: 'Library' },
   { path: '/rationale', label: 'Rationale' },
   { path: '/about', label: 'About' },
 ]
 
-export default function Header() {
+interface Props {
+  // Where the rider is in the plan, e.g. "Build week 3"; shown on wide screens.
+  status: string
+}
+
+// One bar of tabs with a blue underline on the page you're on.
+export default function Header({ status }: Props) {
   const { pathname } = useLocation()
-  const others = NAV.filter((n) => n.path !== pathname)
+  const current = pathname.replace(/\/$/, '') || '/'
 
   return (
-    <header className="sticky top-0 z-10 border-b border-slate-800 bg-slate-950/90 backdrop-blur-sm">
-      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8 py-3 flex items-baseline justify-between gap-3">
-        <Link to="/" className="font-bold text-base sm:text-lg text-slate-100 no-underline hover:text-white truncate">
-          High Torque Training
+    <header className="sticky top-0 z-20 border-b border-neutral-300 bg-neutral-100/95 backdrop-blur-sm">
+      <div className="mx-auto max-w-[1440px] px-3 sm:px-6 lg:px-8 flex items-stretch gap-3 sm:gap-8">
+        <Link to="/" className="flex items-center gap-2 no-underline text-neutral-900 flex-shrink-0" aria-label="High Torque Training: the plan">
+          <img src="/favicon-small.svg" alt="" width="22" height="22" className="rounded-[3px]" />
+          <span className="hidden sm:inline font-semibold text-[15px] tracking-tight">High Torque</span>
         </Link>
-        <nav className="flex items-baseline gap-2 sm:gap-3 flex-shrink-0 text-sm">
-          {others.map((n, i) => (
-            <Fragment key={n.path}>
-              {i > 0 && <span className="text-slate-600" aria-hidden="true">·</span>}
-              <Link to={n.path} className="inline-block py-3 -my-3 px-1 -mx-1 text-slate-400 no-underline hover:text-slate-200">
-                {n.label}
+        <nav aria-label="Pages" className="flex items-stretch min-w-0 overflow-x-auto">
+          {TABS.map((t) => {
+            const active = t.path === current
+            return (
+              <Link
+                key={t.path}
+                to={t.path}
+                aria-current={active ? 'page' : undefined}
+                className={`flex items-center px-2.5 sm:px-4 h-12 text-sm no-underline border-b-2 whitespace-nowrap ${
+                  active
+                    ? 'border-accent text-accent font-medium'
+                    : 'border-transparent text-neutral-600 hover:text-neutral-900 hover:border-neutral-400'
+                }`}
+              >
+                {t.label}
               </Link>
-            </Fragment>
-          ))}
+            )
+          })}
         </nav>
+        <span className="hidden md:flex items-center ml-auto text-sm text-neutral-600 whitespace-nowrap">{status}</span>
       </div>
     </header>
   )

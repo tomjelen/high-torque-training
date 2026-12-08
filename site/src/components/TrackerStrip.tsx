@@ -24,7 +24,7 @@ export default function TrackerStrip({ dayMap }: Props) {
 
   return (
     <div className="mb-4 md:mb-0">
-      <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2 m-0">
+      <p className="text-xs text-neutral-500 mb-2 m-0">
         Last 30 days
       </p>
       <div className="flex gap-px" style={{ height: '20px' }}>
@@ -37,8 +37,8 @@ export default function TrackerStrip({ dayMap }: Props) {
                 kind === 'too-close'
                   ? 'bg-amber-500'
                   : kind === 'session'
-                    ? 'bg-green-600'
-                    : 'bg-slate-800'
+                    ? 'bg-green-700'
+                    : 'bg-neutral-200'
               }`}
               title={kind === 'too-close' ? `${day}: too close to another session` : day}
             />
@@ -46,9 +46,9 @@ export default function TrackerStrip({ dayMap }: Props) {
         })}
       </div>
       <div className="flex justify-between items-start gap-3 mt-1.5">
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-neutral-600">
           <span className="flex items-center gap-1">
-            <span className="inline-block w-2 h-2 rounded-sm bg-green-600" />
+            <span className="inline-block w-2 h-2 rounded-sm bg-green-700" />
             session
           </span>
           <span className="flex items-center gap-1">
@@ -56,7 +56,7 @@ export default function TrackerStrip({ dayMap }: Props) {
             too close: same or next day as another session
           </span>
         </div>
-        <span className="text-xs text-slate-500 flex-shrink-0">today →</span>
+        <span className="text-xs text-neutral-500 flex-shrink-0">today →</span>
       </div>
     </div>
   )

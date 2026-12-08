@@ -81,15 +81,6 @@ describe('chart data join (Workout.file → parsed .zwo blocks)', () => {
     expect(durationMinFor(threshold)).toBe(60)
   })
 
-  it('the how-to example workout id (te-4x8) still exists', () => {
-    // PlanPanel hardcodes this id for the "how to read the chart"
-    // example; a rename would silently drop the example chart. Guard it here.
-    expect(
-      ALL_WORKOUTS.find((w) => w.id === 'te-4x8'),
-      'PlanPanel HOW_TO_CHART id te-4x8 not found in data.ts',
-    ).toBeDefined()
-  })
-
   it('cadence flag and label agree in both directions (req. 3)', () => {
     for (const w of ALL_WORKOUTS) {
       const chart = chartWorkoutFor(w)!

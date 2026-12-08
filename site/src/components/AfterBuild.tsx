@@ -1,0 +1,49 @@
+import { Link } from 'react-router-dom'
+import Cite from './Cite'
+
+// "After the build": the two ways to go on, the mixing hint, where the
+// evidence ends, and the every-session reminder. Wording follows the
+// research doc's "After the build" and the calendar.
+export default function AfterBuild() {
+  return (
+    <div id="after-build" className="scroll-mt-16 text-sm text-neutral-800">
+      <h3 className="m-0 mb-2 text-base font-medium text-neutral-900">Now what? Choose one:</h3>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mb-3">
+        <div className="border border-neutral-300 rounded-sm p-3">
+          <p className="m-0 mb-1 font-medium text-neutral-900">Maintain: about one torque session a month</p>
+          <p className="m-0 text-neutral-700">
+            EVOQ gives 1–2 a month in season; I use it as the maintenance option.
+            <Cite sourceKey="evoq" />
+          </p>
+        </div>
+        <div className="border border-neutral-300 rounded-sm p-3">
+          <p className="m-0 mb-1 font-medium text-neutral-900">Keep going: 1–2 sessions a week, never on consecutive days</p>
+          <p className="m-0 text-neutral-700">
+            Combined from three coaches: Jim Rutberg of the coaching company CTS says to separate these workouts "by at
+            least a full day"; coach Neal Henderson does "about one of these sessions a week at most two"; the coaching
+            company EVOQ says to start with one a week and work up to two.
+            <Cite sourceKey="ctsRutberg" />
+            <Cite sourceKey="henderson" />
+            <Cite sourceKey="evoq" />
+          </p>
+        </div>
+      </div>
+      <div className="flex flex-col gap-2">
+        <p className="m-0">
+          <strong className="font-medium text-neutral-900">Free choice from the library.</strong> No rotation, no "next
+          session". A hint of mine: mix moderate sessions (Torque Endurance, Threshold) with above-threshold ones
+          (TorqueMax, Rüegg, HIIT, SIT).{' '}
+          <Link to="/library" className="text-accent hover:underline">
+            Go to the library →
+          </Link>
+        </p>
+        <p className="m-0">
+          <strong className="font-medium text-neutral-900">Where the evidence ends.</strong> The research backs particular
+          workouts (Hebisz: HIIT and SIT; de Pablos: near-maximal efforts), each tested inside its own multi-week
+          program. No study tested this site's arrangement. After the build no source says what order to ride things in.
+          Each workout keeps its own source label.
+        </p>
+      </div>
+    </div>
+  )
+}

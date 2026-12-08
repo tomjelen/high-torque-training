@@ -1,4 +1,4 @@
-// Cadence-accent clustering for WorkoutChart. Kept separate from the
+// Cadence-accent clustering for the workout chart (PowerProfile). Kept separate from the
 // component (like chart-model.ts) so fast-refresh stays happy and so the
 // req-4 clustering sanity table can be regression-tested on real parsed
 // .zwo data without importing the component.
@@ -68,4 +68,19 @@ export function buildClusters(
     const last = layout[idxs[idxs.length - 1]]
     return { x: first.x, w: last.x + last.w - first.x, blockIdxs: idxs }
   })
+}
+
+// The low-cadence regions of a whole workout, in seconds: the same grouping
+// rule, with "short" meaning at most 3% of the session's length (the old
+// 20 px at 680 px, as a share). Used by PowerProfile.
+export const SHORT_REST_SHARE = 0.03
+
+export function cadenceRegions(blocks: ChartBlock[]): { start: number; dur: number }[] {
+  let t = 0
+  const layout: LaidOutBlock[] = blocks.map((b) => {
+    const g = { x: t, w: b.dur, b }
+    t += b.dur
+    return g
+  })
+  return buildClusters(blocks, layout, t * SHORT_REST_SHARE).map((c) => ({ start: c.x, dur: c.w }))
 }

@@ -10,7 +10,7 @@ Site and workout files by Tom Jelen. The training protocols belong to the resear
 
 JavaScript is needed to render the pages, therefore plain-text versions for agents or llms are available as markdown files.
 
-- The plan (adaptation + build) and workout library (home): https://high-torque.jelen.dk/ or https://high-torque.jelen.dk/content/workouts.md
+- The plan (adaptation + build) and workout library: https://high-torque.jelen.dk/ (the plan) and https://high-torque.jelen.dk/library (the library and a session log), or both as https://high-torque.jelen.dk/content/workouts.md
 - The science and rationale: https://high-torque.jelen.dk/rationale or https://high-torque.jelen.dk/content/rationale.md
 - About the author: https://high-torque.jelen.dk/about or https://high-torque.jelen.dk/content/about.md
 
