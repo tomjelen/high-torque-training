@@ -85,7 +85,7 @@ Superseded by this block: the "All 12 weeks" text list, the standalone tracker p
 
 **Estimated TSS on library cards.** Computed from the `.zwo` (power is already a fraction of FTP). Why: a per-session load number at pick time. 2026-04-15 RD §4.5.2. Kept in NOV.
 
-**Knee-safety warning prominent in the build/adaptation panel, a short reminder in the library.** Why: Tom had knee pain in an early adaptation week and would have pushed through without the warning. 2026-04-15 RD §4.4, §4.5. Still in force; its form changed 2026-11-06 (one amber line plus the Done dialog, see "The plan panel").
+**Knee-safety warning prominent in the build/adaptation panel, a short reminder in the library.** Why: an ache at low cadence is easy to explain away as fatigue; the rule to stop has to be in front of the rider. 2026-04-15 RD §4.4, §4.5. Still in force; its form changed 2026-11-06 (one amber line plus the Done dialog, see "The plan panel").
 
 **Scaled workouts are marked where the source is shown.** IS used an asterisk and a tooltip. 2026-03-28 IS Task 7. The principle stands (root `CLAUDE.md`); NOV writes the scaling into the source label itself, e.g. "EVOQ / Housler (scaled: 3 reps instead of 4)".
 
