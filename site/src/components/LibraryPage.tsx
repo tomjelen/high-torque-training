@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import Cite from './Cite'
+import KneeRules from './KneeRules'
 import PowerProfile, { ProfileLegend } from './PowerProfile'
 import SessionLog from './SessionLog'
 import PrivacyPopover from './PrivacyPopover'
@@ -58,6 +59,7 @@ export default function LibraryPage({ state, setState }: Props) {
   )
   const last = newest[0]
   const daysSince = last ? calcGap(last.timestamp, null, today) : null
+  const twoToday = newest.filter((e) => dayOf(e.timestamp) === today).length > 1
   const lastRidden = useMemo(() => {
     const m = new Map<string, string>()
     for (const e of newest) if (!m.has(e.workoutId)) m.set(e.workoutId, e.timestamp)
@@ -92,11 +94,13 @@ export default function LibraryPage({ state, setState }: Props) {
             <PrivacyPopover />
           </div>
         </div>
-        {daysSince !== null && daysSince <= 1 && (
+        {/* Before the next ride: yesterday's session, or two on one day. Not
+            after every log (a warning on every click becomes wallpaper). */}
+        {(daysSince === 1 || twoToday) && (
           <p className="m-0 px-4 py-2 border-t border-amber-300 bg-amber-50 text-sm text-amber-900">
             <span aria-hidden="true">▲ </span>
-            {daysSince === 0 ? 'You logged a session today.' : 'Your last session was yesterday.'} Leave at least a
-            full day between high-torque sessions.
+            {twoToday ? 'Two sessions logged today.' : 'Your last session was yesterday.'} Leave at least a full day
+            between high-torque sessions.
             <Cite sourceKey="ctsRutberg" />
           </p>
         )}
@@ -108,11 +112,11 @@ export default function LibraryPage({ state, setState }: Props) {
         about one a month to maintain, or 1–2 a week to keep going, never on consecutive days.{' '}
         <Link to="/rationale#after" className="text-accent hover:underline">
           Why →
-        </Link>{' '}
-        <span className="text-neutral-600">
-          Every session: seated · warm up first · stop the interval if your knees ache.
-        </span>
+        </Link>
       </p>
+      <div className="mb-4 max-w-4xl">
+        <KneeRules />
+      </div>
 
       <section aria-labelledby="library-heading" className="border border-neutral-300 rounded-sm mb-5 bg-white">
         <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-4 py-2.5 bg-neutral-100 border-b border-neutral-300">
@@ -181,7 +185,7 @@ function LibraryRow({ workout: w, lastRidden, onRode }: { workout: Workout; last
           {!allOut && ' FTP'}
           {hasMax && ' + max sprints'}
         </span>
-        <span className="text-rpm">{cadenceLabelFor(w)}</span>
+        <span className="text-rpm">{cadenceLabelFor(w)}, seated</span>
         {min !== undefined && <span>{formatDur(min * 60)}</span>}
         {w.tss !== undefined && <span>TSS {w.tss}</span>}
       </p>

@@ -132,9 +132,9 @@ export default function PlanIntro({ started }: { started: boolean }) {
             professional).
           </Fact>
           <Fact term="When">
-            Coaches put most of this work before the racing season (EVOQ: the bulk in base, 1–2 sessions a month in
-            season; CTS: low-cadence work for a few weeks in the build). The plan takes {BUILD_LENGTH} weeks, more if you
-            repeat a week: count back from when your season starts.
+            Coaches run this work in a stretch of weeks or with a seasonal emphasis (CTS: low-cadence work for a few weeks in the
+            build; EVOQ: year-round, the bulk in base, 1–2 sessions a month in season). The plan takes {BUILD_LENGTH}{' '}
+            weeks, more if you repeat a week. My suggestion: count back from when your season starts.
           </Fact>
           <Fact term="Progress">
             No dates: progress is your place in the plan, so a skipped week doesn't put you behind. Saved in this browser

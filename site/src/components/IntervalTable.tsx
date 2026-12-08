@@ -29,7 +29,9 @@ export default function IntervalTable({ rows, cadenceLabel }: { rows: IntervalRo
                 {r.count > 1 && <span className="text-neutral-600">{r.count}× </span>}
                 {r.cadence && <span className="inline-block w-2.5 h-2.5 mr-1.5 align-middle" style={HATCH_STYLE} aria-hidden="true" />}
                 <span className={r.kind === 'recovery' ? 'text-neutral-600' : 'text-neutral-900'}>
-                  {NAME[r.kind]}
+                  {/* Under 60% FTP: easy spin, as the calendar calls it; the ~65%
+                      between HIIT and SIT efforts: recovery. */}
+                  {r.kind === 'recovery' && r.power! >= 0.6 ? 'Recovery' : NAME[r.kind]}
                   {r.cadence && ', seated'}
                   {r.max && ', max effort'}
                 </span>

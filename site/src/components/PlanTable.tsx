@@ -110,7 +110,7 @@ function WeekRow({ week, progress }: { week: BuildWeek; progress: number }) {
         <div className="md:hidden flex flex-wrap gap-x-3 mt-1 text-xs text-neutral-700">
           <span>{effortsLabel(rows)}</span>
           <span>{step.torqueLabel} FTP</span>
-          <span className="text-rpm">{cadenceLabelFor(w)}</span>
+          <span className="text-rpm">{cadenceLabelFor(w)}, seated</span>
           <StatusText status={status} />
         </div>
       </div>

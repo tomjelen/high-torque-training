@@ -1,4 +1,5 @@
 import AfterBuild from './AfterBuild'
+import KneeRules from './KneeRules'
 import { BUILD_WEEKS, workoutById } from '../data'
 import { durationMinFor } from './chart-data'
 import { formatDur } from '../utils/session-shape'
@@ -26,6 +27,9 @@ export default function PlanDone({ onBackOneWeek }: { onBackOneWeek: () => void 
       </div>
       <div className="px-4 py-4">
         <AfterBuild />
+        <div className="mt-3">
+          <KneeRules />
+        </div>
         <button
           type="button"
           onClick={onBackOneWeek}
