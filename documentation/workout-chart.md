@@ -1,6 +1,6 @@
-# WorkoutChart — the workout visualization
+# PowerProfile — the workout visualization
 
-`site/src/components/WorkoutChart.tsx` (+ `chart-model.ts`) draws one Zwift
+`site/src/components/PowerProfile.tsx` (+ `chart-model.ts`, `chart-clustering.ts`) draws one Zwift
 workout as a single picture so a rider can grasp the shape of a session at a
 glance — and, above all, **see where the high-torque (prescribed-cadence) work
 is**. That last point is the whole reason this component exists and is not a
@@ -98,8 +98,8 @@ Any reimplementation must keep all of these true. They are stated in terms of
    chrome) and *standalone* as a self-explanatory "how to read this" example
    (it must then carry enough labelling — title, a key for the marks — to be
    understood alone). The labelling in the standalone case may be provided by
-   the *host context* (e.g. `ChartLegend showZones` placed below the SVG by
-   `PlanPanel`) rather than baked into the SVG itself — what matters is
+   the *host context* (e.g. the `ProfileLegend` line placed under the chart
+   by `NextSession`) rather than baked into the SVG itself — what matters is
    that the page view as a whole is self-explanatory, not that the SVG is
    self-contained. The exact contents of each mode are negotiable; the
    no-duplication-when-embedded and self-explanatory-when-standalone properties
@@ -228,7 +228,7 @@ Steady blocks are coloured by `zoneForPower` in `compute-chart-blocks.mjs`,
 using Zwift's own power zones, names and colours (Zwift support, "Using the
 Heads Up Display when Cycling" and "Zwift Fitness Tracking"; evidence file
 Z1), so the chart matches what the rider sees in Zwift. Colours live in
-`ZONE_FILL` in `chart-model.ts`; labels in `ChartLegend.tsx`.
+`ZONE_FILL` in `chart-model.ts`.
 
 | Zone | Zwift name | Colour | % FTP | `zoneForPower` rule |
 |---|---|---|---|---|
@@ -247,58 +247,39 @@ library: 80% = green, 90–95% = yellow, 110% = orange, ~120% = red.
 
 ## Integration surface — where the chart lives in the app
 
-The component is consumed in three places. None of them is incidental; if you
-move the chart elsewhere, preserve the embedded/standalone split (req. 7) and
-the data-join contract below.
+(Redesign of 2026-12-08: `PowerProfile` replaced `WorkoutChart`, which drew
+one fixed-aspect SVG per card.) It comes in two sizes:
 
-**On every workout card (minimal mode):**
+- **`row`**: a fixed-height strip, no labels, for tables: the 12 week rows
+  of the plan (`PlanTable.tsx`) and the library rows (`LibraryPage.tsx`).
+  With `scaleSec`, the strip's width is the session's share of that length,
+  so every row of a table is on **one time scale** and the plan visibly gets
+  longer and harder from top to bottom. The host row shows the name, power
+  and cadence (req. 7, no duplication).
+- **`session`**: the big chart of the next session (`NextSession.tsx`): %FTP
+  labels (50%, 100%, FTP), a dashed FTP line, time ticks every 10 minutes, a
+  pale band behind each low-cadence effort and a label per effort (duration,
+  %FTP, cadence label from `data.ts`; only its number when narrow or on a
+  phone). The interval table under it (`IntervalTable.tsx`, from
+  `utils/session-shape.ts`) reads the same parsed blocks.
 
-- `site/src/components/CollectionCard.tsx` (the library cards)
-- `site/src/components/BuildWeekCard.tsx` (the current week's card in the plan panel: adaptation, then build)
+**How it's drawn.** The bars are an SVG stretched to its box
+(`preserveAspectRatio="none"`, viewBox in seconds × %FTP). Everything with
+text or a pattern (labels, axes, the hatched strip) is HTML positioned in
+percentages over it, so text stays readable and the hatch keeps its angle at
+any width. Ramps are the neutral grey at reduced opacity (req. 5); blocks are
+drawn a little narrower than their slot, leaving a gap (req. 6).
 
-Both pass `mode="minimal"` and `showAxisLabels={false}`. Minimal mode suppresses
-the chart's title and axis labels because the surrounding card already shows
-the workout name, the intensity prescription, and the cadence label — repeating
-them in the SVG would violate req. 7 (no-duplication-when-embedded).
+**The cadence mark** is the hatched strip under the bars: one mark per set,
+from `cadenceRegions()` in `chart-clustering.ts`, where "short rest" means at
+most 3% of the session (`SHORT_REST_SHARE`). The req-4 sanity table runs
+against it in `workout-chart-clustering.test.ts`. `HATCH_STYLE` in
+`chart-model.ts` is the hatch as CSS, shared by the strip, the legend and the
+interval table; the hatch colours stay data colours (req. 10).
 
-**One full-mode "how to read" example in the build-plan panel:**
-
-`site/src/components/PlanPanel.tsx` renders a collapsible "What is the
-high-torque block?" block containing a full-mode chart of the Torque Endurance
-4×8 workout (four clearly separate marks). It is collapsed by default on return
-visits (persisted as `panels.chartExplainer` in app state) and expanded for new
-users. The choice is hardcoded by site id (`te-4x8`); `chart-data.test.ts`
-guards that id so a rename fails the build instead of silently dropping the
-example. The library panel (`CollectionPanel`) contains no explainer block — it
-shows only the `ChartLegend` strip.
-
-**One chart key per section:**
-
-`site/src/components/ChartLegend.tsx` is a static HTML legend with two modes,
-controlled by a `showZones` prop (default `false`):
-
-- **Compact (`showZones=false`):** amber swatch + "High-torque block — where
-  you drop to the low-cadence target." Used in the library panel above the
-  workout grid.
-- **Expanded (`showZones=true`):** amber swatch + pipe separator + all six
-  power-zone swatches (Zwift's names: Recovery, Endurance, Tempo, Threshold,
-  VO2 Max, Anaerobic) on a single line. Used inside the build-plan panel's collapsible
-  explainer block, directly below the example chart.
-
-The build-plan panel renders no standalone `ChartLegend` strip above
-its week card — the only legend there is the expanded one inside the
-explainer.
-
-The cadence swatch is its own component, `CadenceHatchSwatch.tsx`, so any
-future surface that needs the swatch in isolation can drop it in without
-redefining the hatch. The hatch colours (`CADENCE_HATCH_LINE`, `CADENCE_HATCH_BG`)
-live in `chart-model.ts` alongside the zone palette and are imported by both
-`WorkoutChart`'s accent bars and `CadenceHatchSwatch` — these are *data* colours
-and are deliberately not tokenised (req. 10).
-
-`WorkoutChart` no longer renders its own internal SVG legend row. The
-full-mode chart relies on the host context (`PlanPanel`) to supply the
-key via `<ChartLegend showZones />` placed below the SVG.
+**The key** is `ProfileLegend` (in `PowerProfile.tsx`): the hatch, the FTP
+line, the warm-up/cool-down grey, and "colours: Zwift's power zones". It sits
+under the plan's session chart, the plan table and the library table.
 
 ### The data join — `chart-data.ts`
 
@@ -324,36 +305,17 @@ edit that drifts from `data.ts` (or vice versa) fails this test.
 
 ### Sizing and SSR
 
-The chart renders at a fixed design `width={680}` everywhere on the site and
-scales to the host card via CSS — the SVG carries
-`style={{ width: '100%', height: 'auto', maxWidth: svgW }}` and a fixed
-`viewBox`. This is the simplest path that keeps every requirement true:
+No `ResizeObserver`, no `useEffect`, no measured width: everything is sized
+in percentages of the host box, so `PowerProfile` stays a pure function of its
+props (req. 9) and prerenders identically on server and client (see
+`prerendering.md`). Clustering is computed in seconds, not pixels, so it does
+not depend on the rendered width.
 
-- Cluster geometry (req. 4) is computed at the design width, so the cluster
-  counts on live cards match `workout-chart-clustering.test.ts` (also at 680px)
-  *by construction*. A future change that varies the runtime width per card
-  must ensure cluster counts still match the sanity table at every used width.
-- No `ResizeObserver`, no `useEffect`, no measured width. `WorkoutChart` stays
-  a pure function of its props (req. 9) and prerenders identically on server
-  and client (see `prerendering.md`).
-- `maxWidth: svgW` prevents upscaling past the design width — the chart never
-  blurs by stretching beyond its native resolution on a wide container.
+### Theme and print
 
-The narrow-width branch in `WorkoutChart` (`width < 380` → tighter clustering,
-axis labels drop) is preserved as an incidental capability for any caller that
-chooses to pass a narrow width directly; the in-tree consumers all pass 680.
-
-### Print
-
-`site/src/index.css` adds an `@media print` block that flips the four
-`--color-*` chart-chrome variables to a dark-on-light palette so axis labels
-and baselines read on white paper. The chart's *data* colours (zone palette
-and the amber cadence accent) are intentionally untouched — req. 10 mandates
-theme-invariance so a printed workout looks the same as the on-screen one
-where it matters. The surrounding card chrome (Tailwind `bg-slate-*` /
-`text-slate-*` utilities) is *not* covered by this override; printing converts
-the chart correctly but leaves the surrounding card in its dark theme. That's
-the current scope, deliberately narrow.
+The site is light (white page). The chart chrome (axis text, FTP line) uses
+the `--color-text-*` variables in `index.css`; the data colours (zones,
+hatch) are fixed (req. 10).
 
 ## How to tell if a change is a regression
 
@@ -373,7 +335,7 @@ If all yes, the change is safe however different it looks. If any no, it's a
 regression even if it looks nicer.
 
 The fastest mechanical checks: `chart-data.test.ts` covers the data-layer
-contract (the join, the three-layer read, the how-to id, flag↔label agreement);
+contract (the join, the three-layer read, flag↔label agreement);
 `workout-chart-clustering.test.ts` covers the req-4 sanity table on real
 parsed data; the rest is a browser eyeball at a normal desktop width plus one
 narrow (mobile) check. Run all of `npm run lint && npm run build && npm test`

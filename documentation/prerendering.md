@@ -24,9 +24,10 @@ Any refactor must keep these properties true:
    ```
 
 2. **No user-visible flash of default state on first paint** when the
-   user has persisted state in `localStorage`. A returning user with
-   collapsed panels must see them collapsed throughout the load —
-   never a moment where they appear expanded.
+   user has persisted state in `localStorage`. A returning rider must
+   never see first-visit content (the open intro, the install steps,
+   week 1) on screen and then watch it disappear: content that depends
+   on saved state may only *appear* during the load.
 
 3. **Each route carries its own `<title>`, `<noscript>` block, and
    off-screen agent anchor** pointing at its primary markdown
@@ -44,8 +45,8 @@ Any refactor must keep these properties true:
    against the regression mode we most fear: a future change that
    breaks SSR or template assumptions but ships green.
 
-5. **Both `dist/rationale.html` and `dist/rationale/index.html` are
-   written.** GitHub Pages' trailing-slash behaviour for path-style
+5. **Both `dist/<route>.html` and `dist/<route>/index.html` are
+   written** for `/library`, `/rationale` and `/about`. GitHub Pages' trailing-slash behaviour for path-style
    URLs varies by config; writing both files makes either form work
    without depending on the host.
 
@@ -106,41 +107,28 @@ cover that case. The two title strings (entry-server's `ROUTE_META`
 and the route components' `useEffect`) are duplicated by hand; if you
 add a third route, dedupe via a shared module.
 
-### 3. Two-phase hydration in `AppShell` (SSR-collapsed + layout effect)
+### 3. Two-phase hydration (SSR-closed + layout effect)
 
-**What.** Two pieces working together:
+**What.** Two pieces working together (since the Dec 2026 redesign):
 
-- **SSR / first hydrate render uses `PRERENDER_STATE`** — a constant
-  in `storage.ts` that's structurally `DEFAULT_STATE` but with every
-  panel `collapsed: true`. So the prerendered HTML and the client's
-  first render both have all `<details>` rendered *without* the
-  `open` attribute.
-- **`useIsomorphicLayoutEffect` then calls `loadState()` and
-  `setState(...)`** synchronously before paint of subsequent React
-  renders. For returning users, this brings in their persisted state.
-  For first-time visitors, `loadState()` returns `DEFAULT_STATE`
-  (panels expanded), and the layout effect applies it.
+- **SSR and the first hydrate render use `PRERENDER_STATE`** (=
+  `DEFAULT_STATE`) **and `loaded = false`** (state in `App.tsx`). While
+  `loaded` is false the plan page renders its progress-dependent parts
+  in a safe form: the intro as its one-line summary (the full text is
+  still in the HTML, `hidden`), no install steps, the next-session card
+  `invisible` (it keeps its space and its HTML, but it may be the wrong
+  week), and no plan status in the header.
+- **`useIsomorphicLayoutEffect` then calls `loadState()`, `setState(...)`
+  and `setLoaded(true)`** before the first client paint. First-time
+  visitors then get the full intro and the install steps; everyone gets
+  their own next session.
 
-**Why.** This is what guarantees outcome 2 (no flash). The mechanism
-specifically addresses the SSR painting problem:
-
-- The browser paints SSR HTML *before* the JS bundle loads. If the
-  SSR HTML had panels open (per `DEFAULT_STATE`) and the user has
-  collapsed panels in `localStorage`, the user would see panels
-  open-then-closed when JS finally hydrates — a jarring
-  content-disappears flash.
-- Rendering panels collapsed by default in SSR means the worst-case
-  flash flips direction: first-time visitors see panels closed, then
-  they open as the layout effect runs. That "reveal" direction is
-  psychologically benign — content appears, doesn't disappear.
-- `useLayoutEffect` (via the isomorphic wrapper) runs before *the
-  next* paint after React commits, so the reveal happens in one
-  paint cycle once JS is ready.
-
-Returning users with all panels collapsed see zero flash. Returning
-users with mixed state see only the panels they had open reveal.
-First-time visitors see all panels reveal. The trade-off was
-deliberate (see the rejected alternative below).
+**Why.** The browser paints the SSR HTML before the JS bundle loads.
+Rendering the safe form there means the only change on load is
+content appearing (the intro opening for a first visit, the card
+showing up), never content a returning rider can see vanishing. The
+SSR and first client render are identical (both `loaded = false`), so
+hydration stays clean.
 
 A subtle implementation detail that's load-bearing for performance:
 `loadState()` returns the *same `DEFAULT_STATE` reference* (not a
@@ -155,11 +143,10 @@ Any refactor that swaps SSR frameworks must reproduce this pattern
 that won't flash for the common returning-user case, then load the
 real state pre-paint on the client).
 
-**What does still flash:** the tracker entries and adaptation card
-completion states populate via the layout effect after hydration.
-For returning users with logged sessions or completed adaptation
-weeks, those bits of personal content "appear" rather than being
-present in the prerender. This is acceptable: it's a reveal of
+**What does still change on load:** the plan table's done/next marks
+and the library page's log and "last session" numbers populate via the
+layout effect after hydration. For returning riders those bits of
+personal content "appear" rather than being present in the prerender. This is acceptable: it's a reveal of
 user-specific data, which feels like progressive enhancement, not a
 chrome glitch. Eliminating it would require either server-side
 state (impossible on static hosting) or a much larger refactor of

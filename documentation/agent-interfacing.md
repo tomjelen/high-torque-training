@@ -69,8 +69,8 @@ For each piece: **what** it is and **why** it's there. Listed roughly in order o
 
 **What.** A build-time step (`site/scripts/prerender.mjs`, invoked from
 `postbuild`) that emits route-specific HTML — `dist/index.html` for the
-home (workouts) page, and both `dist/rationale.html` and
-`dist/rationale/index.html` for the rationale page. Each carries its
+home (plan) page, and both `dist/<route>.html` and
+`dist/<route>/index.html` for `/library` (primary markdown: `workouts.md`), `/rationale` and `/about`. Each carries its
 own `<title>`, `<noscript>` block, and off-screen agent anchor pointing
 at its primary markdown counterpart.
 
@@ -94,7 +94,7 @@ breaking anything.
 
 ### 8. `.claude/skills/site-consistency/` — drift detector
 
-**What.** A project skill that Claude runs in-session (no API key). It builds the site, serves it with `vite preview`, views `/`, `/rationale` and `/about` at desktop and phone width with `playwright-cli`, reads the rendered text, and compares it against `research/*.md`, `llms.txt` and the served markdown under `/content/`. It reports each contradiction with file:line and a screenshot path. Documented in root `CLAUDE.md` → "Consistency check". The exact facts (file list, durations, sources, seated/knee text) are checked deterministically by `site/src/content-consistency.test.ts` in `npm test`; the skill covers meaning in the prose.
+**What.** A project skill that Claude runs in-session (no API key). It builds the site, serves it with `vite preview`, views `/`, `/library`, `/rationale` and `/about` at desktop and phone width with `playwright-cli`, reads the rendered text, and compares it against `research/*.md`, `llms.txt` and the served markdown under `/content/`. It reports each contradiction with file:line and a screenshot path. Documented in root `CLAUDE.md` → "Consistency check". The exact facts (file list, durations, sources, seated/knee text) are checked deterministically by `site/src/content-consistency.test.ts` in `npm test`; the skill covers meaning in the prose.
 
 It replaced `site/scripts/check-consistency.mjs` (2026-11-04), a Playwright + Claude Sonnet vision script that needed `ANTHROPIC_API_KEY` and was never run.
 

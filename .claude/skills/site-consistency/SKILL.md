@@ -1,6 +1,6 @@
 ---
 name: site-consistency
-description: Use after changes to research/ or site/src/, and before a release, to check that the rendered site (home, /rationale, /about) tells the same story as the research documents, llms.txt and the served markdown. Claude runs it in-session; no API key needed.
+description: Use after changes to research/ or site/src/, and before a release, to check that the rendered site (home, /library, /rationale, /about) tells the same story as the research documents, llms.txt and the served markdown. Claude runs it in-session; no API key needed.
 ---
 
 # Site consistency check
@@ -11,7 +11,7 @@ description: Use after changes to research/ or site/src/, and before a release, 
 
 1. **Build.** `cd site && npm run build` (the prebuild copies `research/*.md` to `public/content/`, so the served markdown is current).
 2. **Serve.** `npx vite preview --port 4173 --strictPort` in the background (from `site/`). If the port is taken, pick another (e.g. 4180); don't kill a server you didn't start.
-3. **View the pages** with the `playwright-cli` skill. For each of `/`, `/rationale` and `/about`, at desktop (`open --browser=chromium`, then `resize 1440 900`) and phone (`open --mobile --browser=chromium`). Pass `--browser=chromium`: the CLI's default browser may not be installed.
+3. **View the pages** with the `playwright-cli` skill. For each of `/`, `/library`, `/rationale` and `/about`, at desktop (`open --browser=chromium`, then `resize 1440 900`) and phone (`open --mobile --browser=chromium`). Pass `--browser=chromium`: the CLI's default browser may not be installed.
    - `playwright-cli goto http://localhost:4173<path>`
    - `playwright-cli screenshot --full-page --filename=.playwright-cli/site-consistency/<page>-<width>.png` (at the repo root; `.playwright-cli/` is gitignored)
    - read the rendered text: `playwright-cli --raw eval "document.querySelector('main')?.innerText ?? document.body.innerText"`. Open collapsed panels (`<details>`, "show more", the install panel) before reading, so hidden text is checked too.
