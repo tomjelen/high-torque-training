@@ -96,5 +96,7 @@ test.describe('The plan', () => {
     await expect(finish).toBeInViewport()
     await expect(next(page)).toHaveCount(0)
     expect((await storedState(page)).buildProgress).toBe(12)
+    await page.getByRole('link', { name: 'Go to the library →' }).click()
+    await expect(page).toHaveURL(/\/library$/)
   })
 })

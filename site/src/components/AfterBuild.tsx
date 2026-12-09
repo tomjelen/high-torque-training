@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import Cite from './Cite'
 
 // "After the build": the two ways to go on, the mixing hint, where the
-// evidence ends, and the every-session reminder. Wording follows the
+// evidence ends, and the way on to the library. Wording follows the
 // research doc's "After the build" and the calendar.
 export default function AfterBuild() {
   return (
@@ -31,11 +31,8 @@ export default function AfterBuild() {
       <div className="flex flex-col gap-2">
         <p className="m-0">
           <strong className="font-medium text-neutral-900">Free choice from the library.</strong> No rotation, no "next
-          session". A hint of mine: mix moderate sessions (Torque Endurance, Threshold) with above-threshold ones
-          (TorqueMax, Rüegg, HIIT, SIT).{' '}
-          <Link to="/library" className="text-accent hover:underline">
-            Go to the library →
-          </Link>
+          session". A hint of mine: mix medium sessions (Torque Endurance, Threshold) with hard ones (TorqueMax,
+          Rüegg, HIIT, SIT).
         </p>
         <p className="m-0">
           <strong className="font-medium text-neutral-900">Where the evidence ends.</strong> The research backs particular
@@ -44,6 +41,12 @@ export default function AfterBuild() {
           Each workout keeps its own source label.
         </p>
       </div>
+      <Link
+        to="/library"
+        className="inline-flex items-center mt-4 min-h-11 px-4 rounded-sm bg-accent hover:bg-accent-hover text-white text-base no-underline"
+      >
+        Go to the library →
+      </Link>
     </div>
   )
 }

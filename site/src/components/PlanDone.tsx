@@ -1,15 +1,17 @@
 import AfterBuild from './AfterBuild'
-import KneeRules from './KneeRules'
 import { BUILD_WEEKS, workoutById } from '../data'
 import { durationMinFor } from './chart-data'
-import { formatDur } from '../utils/session-shape'
 
-// The 12 weeks as ridden once each: total ride time and estimated TSS.
+// The 12 weeks as ridden once each, rounded (so repeated weeks don't need a
+// footnote): ride time to the hour, estimated TSS to the hundred.
 const WORKOUTS = BUILD_WEEKS.map((w) => workoutById(w.workoutIds[0])!)
 const TOTAL_MIN = WORKOUTS.reduce((s, w) => s + (durationMinFor(w) ?? 0), 0)
 const TOTAL_TSS = WORKOUTS.reduce((s, w) => s + (w.tss ?? 0), 0)
+const ABOUT_HOURS = Math.round(TOTAL_MIN / 60)
+const ABOUT_TSS = Math.round(TOTAL_TSS / 100) * 100
 
-// The end of the build: a real moment, then "now what?".
+// The end of the build: a real moment, then "now what?". No knee line here:
+// rides after the plan start from the library, which shows it (Tom, 2026-12-09).
 export default function PlanDone({ onBackOneWeek }: { onBackOneWeek: () => void }) {
   return (
     <section id="plan-done" aria-labelledby="plan-done-heading" className="scroll-mt-16 border border-green-700/40 rounded-sm mb-5 bg-white">
@@ -21,19 +23,15 @@ export default function PlanDone({ onBackOneWeek }: { onBackOneWeek: () => void 
           </h2>
         </div>
         <p className="m-0 text-sm text-neutral-700 text-right">
-          12 weeks · {formatDur(TOTAL_MIN * 60)} of riding · TSS {TOTAL_TSS} (est.)
-          <span className="block text-xs text-neutral-500">if each week was ridden once</span>
+          12 weeks · ~{ABOUT_HOURS} hours of riding · TSS ~{ABOUT_TSS}
         </p>
       </div>
       <div className="px-4 py-4">
         <AfterBuild />
-        <div className="mt-3">
-          <KneeRules />
-        </div>
         <button
           type="button"
           onClick={onBackOneWeek}
-          className="mt-4 min-h-11 sm:min-h-0 text-xs text-accent hover:underline cursor-pointer"
+          className="block mt-4 min-h-11 sm:min-h-0 text-xs text-accent hover:underline cursor-pointer"
         >
           ← Back one week <span className="text-neutral-500">(clicked by mistake)</span>
         </button>
