@@ -89,7 +89,8 @@ export default function PlanTable({ progress, onRestart }: Props) {
               return (
                 <Fragment key={week.week}>
                   {drop && (
-                    <li className="px-4 py-1 text-xs text-neutral-600 bg-neutral-50 border-b border-neutral-200">
+                    // A note, not a week: kept out of the list's item count.
+                    <li role="presentation" className="px-4 py-1 text-xs text-neutral-600 bg-neutral-50 border-b border-neutral-200">
                       <span aria-hidden="true">↓ </span>Same session, lower cadence:{' '}
                       <span className="text-rpm">{drop.to}</span> (was {drop.from})
                     </li>

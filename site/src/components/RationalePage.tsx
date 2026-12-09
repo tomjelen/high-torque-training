@@ -13,7 +13,14 @@ export default function RationalePage({ lastReviewed }: { lastReviewed: string }
   // the anchor by itself.
   const { hash, key } = useLocation()
   useEffect(() => {
-    if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView({ block: 'start' })
+    if (!hash) return
+    let id = hash.slice(1)
+    try {
+      id = decodeURIComponent(id)
+    } catch {
+      // A malformed hand-typed hash ("#100%"): look it up as it is.
+    }
+    document.getElementById(id)?.scrollIntoView({ block: 'start' })
   }, [hash, key])
 
   return (

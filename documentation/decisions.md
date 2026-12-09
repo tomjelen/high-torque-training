@@ -85,6 +85,7 @@ Superseded by this block: the "All 12 weeks" text list, the standalone tracker p
   - **"Suggestion", not "rule", in rider-facing copy.** "Rule" reads as telling an adult how to behave. "Rules for the plan" became "Using the plan"; "Moving on (my rule)" became "(my suggestion)"; the amber line's "Knee rules" became "Knee safety". The rationale keeps its own term, "the move-on rule".
   - **The 8-week build is the main thing,** and the adaptation is its lead-in. Don't split the two into more widgets.
   - **The header status** ("Next: Build week 3", a link to the card) appears only once the plan has started; "Plan done ✓" at the end.
+  - **"Not for" is EVOQ's words only** ("riders with a history of overuse injuries, particularly knee pain"). Removing my reading of it (patellar tendinopathy, patellofemoral pain, "check with a professional") was deliberate: readers wouldn't follow it. The knee line and the Done dialog still say to see a professional when knee pain keeps coming back.
   - **"Saved in this browser only" is said once:** in the library strip, whose "?" popup covers plan progress and the log.
   - **The next-session header** is the week ("Adaptation · week 1 of 4"). In the adaptation it is followed by a teaser drawn from the calendar's "How it should feel", then the session name.
   - **The interval table** has no start-time column.
