@@ -81,6 +81,19 @@ Superseded by this block: the "All 12 weeks" text list, the standalone tracker p
 - *Plan page.* The intro in full on a first visit, then one line that opens it; the install steps open on a first visit at a computer, afterwards (and on phones) one "Workout files" row, at the top when the files changed. Then the next session (header, six numbers, the big chart, interval table, why this shape, knee rules, Done), then the 12-week table: a TSS-per-week strip over the two parts, and one row per week with its shape on one time scale, then the rules. Finishing scrolls to "Plan done" with Maintain / Keep going. Restart is in a small Options menu.
 - *The chart* is now `PowerProfile` (`documentation/workout-chart.md`).
 - *Words.* No "block" in copy; "high torque" in titles.
+- *Plan page review (Tom, 2026-12-09).* Tom marked up the page in the browser; the fixes:
+  - **"Suggestion", not "rule", in rider-facing copy.** "Rule" reads as telling an adult how to behave. "Rules for the plan" became "Using the plan"; "Moving on (my rule)" became "(my suggestion)"; the amber line's "Knee rules" became "Knee safety". The rationale keeps its own term, "the move-on rule".
+  - **The 8-week build is the main thing,** and the adaptation is its lead-in. Don't split the two into more widgets.
+  - **The header status** ("Next: Build week 3", a link to the card) appears only once the plan has started; "Plan done ✓" at the end.
+  - **"Saved in this browser only" is said once:** in the library strip, whose "?" popup covers plan progress and the log.
+  - **The next-session header** is the week ("Adaptation · week 1 of 4"). In the adaptation it is followed by a teaser drawn from the calendar's "How it should feel", then the session name.
+  - **The interval table** has no start-time column.
+  - **The 12-week table:**
+    - The TSS strip has no numbers on the bars; it shows plain week numbers per part.
+    - A thin row marks a same-session cadence drop: "↓ Same session, lower cadence: 50–60 rpm (was 60–65)", between adaptation weeks 2 and 3.
+  - **The move-on text is a list.** Its sources sit one click away, through "Why →" to the rationale's `#move-on`.
+  - **The install steps say sorry** that copying the files is manual.
+  - **In-app links to a rationale anchor, and the header's `/#next`, scroll to their target.**
 
 **Voice and plain wording (2026-11-05, Tom).** The site speaks as "I / my": "mine" marks the author's own call where no study or coach gives an answer (the intro and the rationale explain who "I" is). The home page is plain: advice is credited by name and role ("coach Neal Henderson", "the coaching company CTS"), "mine" only on real choices, no source-format tags; the full trail (machine transcript, written, abstract only, trust categories) stays on the rationale page. Library cards show their scaling/pick/estimate note as a visible line. The `.zwo` text events use the same voice. Why: two first-time-visitor reviews (one with no project context) found "ours / we" and the inline tags read as insider language.
 
