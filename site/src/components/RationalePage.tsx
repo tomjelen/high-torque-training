@@ -139,10 +139,8 @@ function renderBody(id: string) {
           </table>
           </div>
           <p>
-            Some coach statements exist only as audio. Two labels mark them: <strong>machine transcript</strong> (my own speech-to-text transcription of the audio: Wakefield on That Triathlon Show, Henderson on Fast Talk) and{' '}
-            <strong>auto-captions</strong> (YouTube's automatic captions: the CTS/Pulford video, the EVOQ podcast,
-            Roadman). Both are weaker than written text, especially for numbers and for who is speaking;
-            auto-captions are the weaker of the two.
+            Some coach quotes come from podcasts and videos, transcribed from the audio, so the exact wording may
+            contain small errors.
           </p>
           <p>
             Zwift facts (zones, workout intensity, ERG behaviour) come from Zwift's own support pages. They are product
@@ -406,7 +404,7 @@ function renderBody(id: string) {
               <Cite sourceKey="evoq" />
             </li>
             <li>
-              <strong>CTS (Adam Pulford, video, auto-captions):</strong> low cadence at lower power "doesn't make you
+              <strong>CTS (Adam Pulford, video):</strong> low cadence at lower power "doesn't make you
               stronger"; go harder than zone 2 to see a benefit.<Cite sourceKey="ctsPulford" />
             </li>
             <li>
@@ -414,7 +412,7 @@ function renderBody(id: string) {
               at about 50–55 rpm.<Cite sourceKey="ctsRutberg" />
             </li>
             <li>
-              <strong>Henderson:</strong> riders just starting do tempo at 75–85% of threshold (machine transcript).
+              <strong>Henderson:</strong> riders just starting do tempo at 75–85% of threshold.
               <Cite sourceKey="henderson" />
             </li>
           </ul>
@@ -432,7 +430,7 @@ function renderBody(id: string) {
           <p>
             Torque intervals are not strength training. Even in "torque training", pedal force stays below about 54%
             of the rider's maximum (abstract only, n = 11).<Cite sourceKey="barrancoGil2024" /> Henderson describes
-            long big-gear efforts as "truly a muscular endurance type of thing" (machine transcript; speaker inferred
+            long big-gear efforts as "truly a muscular endurance type of thing" (speaker inferred
             from context).<Cite sourceKey="henderson" />
           </p>
           <p>The coaches pair torque work with lifting, in different ways:</p>
@@ -443,7 +441,7 @@ function renderBody(id: string) {
               theoretical".<Cite sourceKey="evoq" />
             </li>
             <li>
-              <strong>CTS (Pulford, video, auto-captions):</strong> heavy lifting in base, then low-cadence torque
+              <strong>CTS (Pulford, video):</strong> heavy lifting in base, then low-cadence torque
               intervals in the build to "transfer" the strength to the bike. A sequence, not both at once.
               <Cite sourceKey="ctsPulford" />
             </li>
@@ -452,7 +450,7 @@ function renderBody(id: string) {
               the bike in season.<Cite sourceKey="ef" />
             </li>
             <li>
-              <strong>Henderson (machine transcript):</strong> "a firm believer in an appropriate strength and
+              <strong>Henderson:</strong> "a firm believer in an appropriate strength and
               conditioning program"; "if you haven't done the gym work, well, this might be too much for you".
               <Cite sourceKey="henderson" />
             </li>
@@ -481,7 +479,7 @@ function renderBody(id: string) {
               patellar tendinopathy and patellofemoral pain (mine; check with a professional).
             </li>
             <li>
-              <strong>Henderson (machine transcript):</strong> "And if it hurts, stop doing it." Riders with
+              <strong>Henderson:</strong> "And if it hurts, stop doing it." Riders with
               limitations go to a higher cadence ("70 rpm rather than the 50") and stay seated (less joint
               compression).<Cite sourceKey="henderson" />
             </li>
@@ -490,8 +488,8 @@ function renderBody(id: string) {
           <h4>Knee rules</h4>
           <ol>
             <li>
-              <strong>All low-cadence intervals are seated.</strong> Henderson's reason is less joint compression
-              (machine transcript). My added reason: standing lets body weight push the pedal down, which bypasses
+              <strong>All low-cadence intervals are seated.</strong> Henderson's reason is less joint compression. My
+              added reason: standing lets body weight push the pedal down, which bypasses
               the muscular effort the session is for (mine).
             </li>
             <li>
@@ -535,15 +533,14 @@ function renderBody(id: string) {
                 <td>Adaptation 1–2</td>
                 <td>4 × 4 min @ 80% FTP (inside the coaches' 80–85%), 60–65 rpm, 4 min easy spin</td>
                 <td>Wakefield (cadence, 4 × 4, rest = rep: recovery as long as the interval); 80% my pick inside Henderson's 75–85% and Schep's 80–85%</td>
-                <td>Composite, mine. Wakefield: machine transcript. Schep: written. Henderson: machine transcript.</td>
+                <td>Composite, mine.</td>
               </tr>
               <tr>
                 <td>Adaptation 3–4</td>
                 <td>4 × 4 min @ 80% FTP (inside the coaches' 80–85%), 50–60 rpm, 4 min easy spin</td>
                 <td>Henderson (cadence, 75–85%); Schep (80–85%, ~15 min of work); Wakefield (4 × 4, rest = rep)</td>
                 <td>
-                  Composite, mine. Henderson: machine transcript. Schep: written. Wakefield: machine transcript. 16 min
-                  of work is a little under Henderson's "20 or so".
+                  Composite, mine. 16 min of work is a little under Henderson's "20 or so".
                 </td>
               </tr>
               <tr>
@@ -556,7 +553,7 @@ function renderBody(id: string) {
                 <td>Build 3–4</td>
                 <td>Threshold 5 × 5 min @ 95% FTP, 50–60 rpm, 2:30 easy spin</td>
                 <td>Henderson (5 × 5 @ 95%, 50–60 rpm); 2:30 is Henderson's half-time rule (recover for half the interval time), applied by me</td>
-                <td>Machine transcript. Derivation mine.</td>
+                <td>Derivation mine.</td>
               </tr>
               <tr>
                 <td>Build 5–6</td>
@@ -586,7 +583,7 @@ function renderBody(id: string) {
           </p>
           <ul>
             <li>
-              <strong>Weeks 1–2</strong> rest on John Wakefield (That Triathlon Show #465, machine transcript): riders
+              <strong>Weeks 1–2</strong> rest on John Wakefield (That Triathlon Show #465): riders
               new to torque work start at "around 60, 65" rpm, do "four by fours" the first time, rest as long as the
               rep, and stay "below thresholds".<Cite sourceKey="wakefieldTts465" /> Wakefield gives no %FTP. 80% is
               my pick inside Henderson's 75–85% and Schep's 80–85%. Peter Schep's written entry session ("Begin with
@@ -623,12 +620,12 @@ function renderBody(id: string) {
               Why: 4 × 8 would double the time under load in one step (16 → 32 min) while power rises from 80% to 95%. 3 × 8 = 24 min of work, between CTS's ~20 min (beginner) and ~30 min (intermediate) time at
               intensity, and CTS says to progress "by adding intervals" (Rutberg, written).
               <Cite sourceKey="ctsRutberg" /> Wakefield's long-interval range starts at three reps ("three or five by
-              tens", machine transcript). Peak torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
-              time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast
-              (auto-captions); Bobo didn't coin it.<Cite sourceKey="evoqPodcast" />
+              tens"). Peak torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
+              time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast;
+              Bobo didn't coin it.<Cite sourceKey="evoqPodcast" />
             </li>
             <li>
-              <strong>Build weeks 3–4, Threshold 5 × 5.</strong> Henderson (machine transcript): "move into threshold, say
+              <strong>Build weeks 3–4, Threshold 5 × 5.</strong> Henderson: "move into threshold, say
               five by five minutes at say 95% of FTP at that same 50 to 60 rpm". That passage gives no recovery. In
               another passage he gives threshold efforts of 3–6 min at 50–60 rpm "with typically about half time
               recovery". Half of 5 min is 2:30: Henderson's half-time rule, applied by me.
@@ -660,7 +657,7 @@ function renderBody(id: string) {
             </li>
             <li>
               <strong>EVOQ (Bobo, written):</strong> do the lower-intensity torque intervals before TorqueMax.
-              <Cite sourceKey="evoq" /> <strong>EVOQ podcast (auto-captions):</strong> if you're new, start with torque
+              <Cite sourceKey="evoq" /> <strong>EVOQ podcast:</strong> if you're new, start with torque
               endurance, then "sprinkle in" TorqueMax.<Cite sourceKey="evoqPodcast" />
             </li>
             <li>
@@ -668,12 +665,12 @@ function renderBody(id: string) {
               <Cite sourceKey="housler" />
             </li>
             <li>
-              <strong>Henderson (machine transcript):</strong> tempo → threshold → VO2max power,{' '}
+              <strong>Henderson:</strong> tempo → threshold → VO2max power,{' '}
               <strong>for sustained efforts</strong>. In a full block he puts short seated and standing big-gear starts{' '}
               <strong>first</strong>, so he is not a source for "maximal efforts last".<Cite sourceKey="henderson" />
             </li>
             <li>
-              <strong>CTS (Pulford, video, auto-captions):</strong> low-cadence zone 3–4 work first, then high-force
+              <strong>CTS (Pulford, video):</strong> low-cadence zone 3–4 work first, then high-force
               zone 5–6 work later in the build.<Cite sourceKey="ctsPulford" />
             </li>
             <li>
@@ -696,9 +693,9 @@ function renderBody(id: string) {
           </ol>
           <p>
             Any "no" → repeat last week's session. The rule is mine. The nearest sources are the Roadman Cycling
-            Podcast's "push down towards that 50 rpm if your joints feel good" (media relay, auto-captions; the speaker
+            Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; the speaker
             is presumed to be host Anthony Walsh)<Cite sourceKey="roadman" /> and Henderson's "if it hurts, stop doing
-            it" (machine transcript).<Cite sourceKey="henderson" />
+            it".<Cite sourceKey="henderson" />
           </p>
 
           <h4>After a break</h4>
@@ -722,7 +719,7 @@ function renderBody(id: string) {
             <li>
               <strong>Keep going:</strong> 1–2 sessions a week, <strong>never on consecutive days</strong> (mine,
               combining these). CTS (Jim Rutberg, written): beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day"; "Experienced and/or advanced riders can often do MuscleTension
-              intervals on back-to-back days".<Cite sourceKey="ctsRutberg" /> Henderson (machine transcript):
+              intervals on back-to-back days".<Cite sourceKey="ctsRutberg" /> Henderson:
               "Generally I do about one of these sessions a week at most two", because it is "a bit more stressful
               from a muscular skeletal standpoint"; he has never asked anyone to do two days in a row, though he adds
               "maybe it could work".<Cite sourceKey="henderson" /> EVOQ (written): start with one day a week and work
@@ -784,7 +781,7 @@ function renderBody(id: string) {
           <p>The coach sources run torque work as a block or with a seasonal emphasis:</p>
           <ul>
             <li>
-              <strong>CTS (Pulford, video, auto-captions):</strong> "Everything has a season including torque
+              <strong>CTS (Pulford, video):</strong> "Everything has a season including torque
               training": heavy lifting in base, low-cadence zone 3–4 work for a few weeks in the build, then a block of
               zone 5–6 low-cadence work.<Cite sourceKey="ctsPulford" />
             </li>
@@ -812,7 +809,7 @@ function renderBody(id: string) {
         <>
           <p>
             <strong>The %FTP numbers are the sources' own.</strong> They are already prescribed at low cadence, so I
-            don't lower them further. (On the EVOQ podcast, auto-captions only, the coaches say low-cadence threshold is
+            don't lower them further. (On the EVOQ podcast the coaches say low-cadence threshold is
             "most likely going to be lower" than at normal cadence; the source numbers already allow for that.)
             <Cite sourceKey="evoqPodcast" /> HIIT at ~120% is the exception: it is my estimate, so it is the most
             uncertain.
@@ -841,7 +838,7 @@ function renderBody(id: string) {
           <p>
             <strong>Riding by feel is a fine alternative.</strong> CTS (Rutberg, written) prefers "level" or
             "resistance" mode to ERG for these intervals, and says ERG can help beginners focus on cadence.
-            <Cite sourceKey="ctsRutberg" /> On the EVOQ podcast (auto-captions only) the advice is to ride by effort or
+            <Cite sourceKey="ctsRutberg" /> On the EVOQ podcast the advice is to ride by effort or
             a torque number: "ignore the watts a little bit and just make it hard".<Cite sourceKey="evoqPodcast" />
           </p>
         </>
@@ -887,7 +884,7 @@ function renderBody(id: string) {
             </li>
             <li>
               <strong>Neal Henderson</strong>: head of sports science at Wahoo at the time of Fast Talk episode 125
-              (August 2020); coaches elite and WorldTour athletes (host intro, machine transcript). Source for the adaptation weeks 3–4 cadence and intensity, Threshold 5×5 and the half-time rule.<Cite sourceKey="henderson" />
+              (August 2020); coaches elite and WorldTour athletes (host intro). Source for the adaptation weeks 3–4 cadence and intensity, Threshold 5×5 and the half-time rule.<Cite sourceKey="henderson" />
             </li>
           </ul>
           <h4>Coaching business</h4>
@@ -908,7 +905,7 @@ function renderBody(id: string) {
               sessions by a full day, resistance mode vs ERG).<Cite sourceKey="ctsRutberg" />
             </li>
             <li>
-              <strong>Adam Pulford</strong> (CTS): the CTS video on torque training (auto-captions): the intensity
+              <strong>Adam Pulford</strong> (CTS): the CTS video on torque training: the intensity
               floor, lifting in base, and the seasonal arrangement.<Cite sourceKey="ctsPulford" />
             </li>
           </ul>
@@ -974,7 +971,7 @@ const CONFIDENCE_ROWS: [string, string, string][] = [
   ],
   [
     'Zone 2 low-cadence work is too easy to count',
-    'Medium: EVOQ (written), CTS (Pulford, auto-captions), my torque arithmetic; no trial',
+    'Medium: EVOQ (written), CTS (Pulford, video), my torque arithmetic; no trial',
     'A study showing Zone 2 low-cadence work improves performance',
   ],
   [
@@ -989,7 +986,7 @@ const CONFIDENCE_ROWS: [string, string, string][] = [
   ],
   [
     'Seated only',
-    'Henderson (machine transcript): seated, for less joint compression; making it a rule for every interval is mine',
+    'Henderson: seated, for less joint compression; making it a rule for every interval is mine',
     'Evidence that standing low-cadence work is as safe and as useful',
   ],
   [
@@ -999,7 +996,7 @@ const CONFIDENCE_ROWS: [string, string, string][] = [
   ],
   [
     'The build order (moderate → threshold → above threshold)',
-    'Medium: Schep and EVOQ (written), Henderson for sustained efforts (machine transcript), CTS/Pulford (auto-captions)',
+    'Medium: Schep and EVOQ (written), Henderson for sustained efforts (podcast), CTS/Pulford (video)',
     'Coach sources that order it differently, or a study',
   ],
   [
@@ -1014,7 +1011,7 @@ const CONFIDENCE_ROWS: [string, string, string][] = [
   ],
   [
     '1–2 sessions a week, not on consecutive days',
-    'Medium: CTS (Rutberg, written), EVOQ (written), Henderson (machine transcript); no trial',
+    'Medium: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial',
     'A dose-response study',
   ],
   [

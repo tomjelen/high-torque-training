@@ -109,7 +109,7 @@ export const SOURCES: Record<string, Source> = {
     key: 'wakefieldTts465',
     category: 'pro-team',
     shortName: 'Wakefield (TTS #465)',
-    fullCitation: 'John Wakefield, That Triathlon Show #465 (podcast; machine transcript).',
+    fullCitation: 'John Wakefield, That Triathlon Show #465 (podcast).',
   },
   wakefieldS2S: {
     key: 'wakefieldS2S',
@@ -122,7 +122,7 @@ export const SOURCES: Record<string, Source> = {
     category: 'pro-team',
     shortName: 'Henderson',
     fullCitation:
-      'Neal Henderson on Fast Talk, episode 125 (20 Aug 2020), Put It in the Big Gear: We Explore Low-Cadence, High-Torque Training (machine transcript).',
+      'Neal Henderson on Fast Talk, episode 125 (20 Aug 2020), Put It in the Big Gear: We Explore Low-Cadence, High-Torque Training.',
     url: 'https://www.fasttalklabs.com/fast-talk/neal-henderson-put-it-in-the-big-gear-we-explore-low-cadence-high-torque-training/',
   },
   evoq: {
@@ -143,7 +143,7 @@ export const SOURCES: Record<string, Source> = {
     key: 'evoqPodcast',
     category: 'coaching-business',
     shortName: 'EVOQ podcast',
-    fullCitation: 'EVOQ.BIKE podcast (Housler and Bobo; auto-captions).',
+    fullCitation: 'EVOQ.BIKE podcast (Housler and Bobo).',
   },
   ctsRutberg: {
     key: 'ctsRutberg',
@@ -155,7 +155,7 @@ export const SOURCES: Record<string, Source> = {
     key: 'ctsPulford',
     category: 'coaching-business',
     shortName: 'CTS (Pulford)',
-    fullCitation: 'CTS (Adam Pulford), YouTube video on torque training (auto-captions).',
+    fullCitation: 'CTS (Adam Pulford), YouTube video on torque training.',
     url: 'https://www.youtube.com/watch?v=FhEwwMhdekM',
   },
   roadman: {
@@ -163,7 +163,7 @@ export const SOURCES: Record<string, Source> = {
     category: 'media',
     shortName: 'Roadman Podcast',
     fullCitation:
-      'Roadman Cycling Podcast (auto-captions; the episode that inspired this site, and the nearest source for the move-on rule).',
+      'Roadman Cycling Podcast (the episode that inspired this site, and the nearest source for the move-on rule).',
     url: 'https://www.youtube.com/watch?v=tcar3G2v73I',
   },
   kiw58: {
@@ -177,11 +177,11 @@ export const SOURCES: Record<string, Source> = {
 }
 
 // Adaptation phase workouts (weeks 1–4). A labelled composite: structure from
-// Wakefield (TTS #465, machine transcript), intensity from Henderson (Fast Talk
-// ep. 125, machine transcript) and Schep (EF); the 4-week arrangement is mine.
+// Wakefield (TTS #465), intensity from Henderson (Fast Talk
+// ep. 125) and Schep (EF); the 4-week arrangement is mine.
 // `source: 'site'` renders as plain text (no single source to cite).
 const ADAPTATION_SOURCE_NOTE =
-  "A combination of coaches' advice for riders starting torque work (the combination is mine). John Wakefield (That Triathlon Show #465, machine transcript): four 4-minute reps, around 60–65 rpm for riders new to it, rest as long as the rep. Neal Henderson (Fast Talk ep. 125, 2020, machine transcript): 75–85% of threshold at 50–60 rpm. Peter Schep (EF Pro Cycling): 80–85% of FTP. My choices: 80% FTP in weeks 1–2, and the 4-week arrangement."
+  "A combination of coaches' advice for riders starting torque work (the combination is mine). John Wakefield (That Triathlon Show #465): four 4-minute reps, around 60–65 rpm for riders new to it, rest as long as the rep. Neal Henderson (Fast Talk ep. 125, 2020): 75–85% of threshold at 50–60 rpm. Peter Schep (EF Pro Cycling): 80–85% of FTP. My choices: 80% FTP in weeks 1–2, and the 4-week arrangement."
 
 const ADAPTATION_PEOPLE = ['John Wakefield', 'Neal Henderson', 'Peter Schep']
 const HEBISZ_PEOPLE = ['R. Hebisz', 'P. Hebisz']

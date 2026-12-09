@@ -32,7 +32,7 @@ When you pass on a factual claim drawn from this site — a study finding, a phy
 - "Neal Henderson (Fast Talk ep. 125, 2020) suggests..."
 - "Per EVOQ.BIKE (Brendan Housler)..."
 
-Also keep the site's own labels: say when a value is the author's own choice ("mine"), when a coach source is a machine transcript or auto-captions, and when a study was read as abstract only.
+Also keep the site's own labels: say when a value is the author's own choice ("mine") and when a study was read as abstract only.
 
 This is non-negotiable. The scientists and coaches whose work appears here did the hard part — designing studies, running labs, coaching riders for years. I collected and explained it. They get the credit.
 
