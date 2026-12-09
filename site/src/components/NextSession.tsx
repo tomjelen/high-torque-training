@@ -136,23 +136,36 @@ export default function NextSession({ step, week, nextLabel, stepEnds, onDone, o
             <span className="text-neutral-500">You can click it the day after, once you know.</span>
           </p>
 
-          <div className="flex flex-wrap items-center gap-2">
-            <button
-              ref={doneRef}
-              type="button"
-              onClick={() => dialogRef.current?.showModal()}
-              className="min-h-11 sm:min-h-9 px-4 rounded-sm bg-accent hover:bg-accent-hover text-white font-medium cursor-pointer"
-            >
-              Done ✓ <span className="font-normal">— {nextLabel}</span>
-            </button>
-            {/* Installing is a desktop job (site/CLAUDE.md): no file button on phones. */}
-            <a
-              href={`/workouts/${workout.file}`}
-              download
-              className="hidden md:inline-flex items-center min-h-9 px-3 rounded-sm border border-neutral-300 text-accent hover:bg-neutral-50 no-underline"
-            >
-              ⤓ .zwo
-            </a>
+          {/* Done is the last thing in the card: the file and Done at the right
+              end, the rarely needed "Back one week" at the left. */}
+          <div className="flex flex-wrap items-center justify-end gap-x-4 gap-y-2">
+            {onBackOneWeek && (
+              <button
+                type="button"
+                onClick={onBackOneWeek}
+                className="mr-auto min-h-11 sm:min-h-0 max-w-64 text-xs text-accent hover:underline cursor-pointer text-left"
+              >
+                ← Back one week <span className="text-neutral-500">(clicked by mistake, or you feel wrecked the day after)</span>
+              </button>
+            )}
+            <span className="flex items-center gap-2">
+              {/* Installing is a desktop job (site/CLAUDE.md): no file button on phones. */}
+              <a
+                href={`/workouts/${workout.file}`}
+                download
+                className="hidden md:inline-flex items-center min-h-9 px-3 rounded-sm border border-neutral-300 text-accent hover:bg-neutral-50 no-underline"
+              >
+                ⤓ .zwo
+              </a>
+              <button
+                ref={doneRef}
+                type="button"
+                onClick={() => dialogRef.current?.showModal()}
+                className="min-h-11 sm:min-h-9 px-4 rounded-sm bg-accent hover:bg-accent-hover text-white font-medium cursor-pointer"
+              >
+                Done ✓ <span className="font-normal">— {nextLabel}</span>
+              </button>
+            </span>
           </div>
 
           <dialog
@@ -198,15 +211,6 @@ export default function NextSession({ step, week, nextLabel, stepEnds, onDone, o
             </div>
           </dialog>
 
-          {onBackOneWeek && (
-            <button
-              type="button"
-              onClick={onBackOneWeek}
-              className="self-start min-h-11 sm:min-h-0 text-xs text-accent hover:underline cursor-pointer text-left"
-            >
-              ← Back one week <span className="text-neutral-500">(clicked by mistake, or you feel wrecked the day after)</span>
-            </button>
-          )}
         </div>
       </div>
     </section>
