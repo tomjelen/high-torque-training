@@ -3,6 +3,8 @@ import { workoutById } from '../data'
 import { calcGap, formatGapTitle, isTooClose, todayLocalIso } from '../utils/tracker'
 import TrackerStrip, { type DayKind } from './TrackerStrip'
 import TrackerLog, { type AnnotatedEntry } from './TrackerLog'
+import PrivacyPopover from './PrivacyPopover'
+import Cite from './Cite'
 import type { AppState, LogEntry } from '../types'
 
 interface Props {
@@ -24,8 +26,9 @@ function formatDateLabel(isoTimestamp: string): string {
   return new Date(y, m - 1, d).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
 }
 
-// The log of library sessions: the last 30 days and the entries, which can
-// be re-dated or deleted. Library rows add entries; the plan never does.
+// The log of library sessions, at the top of the library page: the last 30
+// days and the newest entries, which can be re-dated or deleted. Library rows
+// add entries; the plan never does.
 export default function SessionLog({ entries: sortedLog, setState }: Props) {
   const todayIso = todayLocalIso()
 
@@ -58,6 +61,12 @@ export default function SessionLog({ entries: sortedLog, setState }: Props) {
     return map
   }, [sortedLog, todayIso])
 
+  // Before the next ride: yesterday's session, or two on one day. Not after
+  // every log (a warning on every click becomes wallpaper).
+  const last = sortedLog[0]
+  const yesterday = last !== undefined && calcGap(last.timestamp, null, todayIso) === 1
+  const twoToday = sortedLog.filter((e) => dayOf(e.timestamp) === todayIso).length > 1
+
   const annotated = useMemo((): AnnotatedEntry[] => {
     return sortedLog.map((entry, i) => {
       const nextEntry = i === 0 ? null : sortedLog[i - 1]
@@ -82,12 +91,26 @@ export default function SessionLog({ entries: sortedLog, setState }: Props) {
 
   return (
     <section id="log" aria-labelledby="log-heading" className="scroll-mt-16 border border-neutral-300 rounded-sm mb-5 bg-white">
-      <div className="flex flex-wrap items-baseline gap-x-3 px-4 py-2.5 bg-neutral-100 border-b border-neutral-300">
-        <h2 id="log-heading" className="m-0 text-base font-medium text-neutral-900">
-          Log
-        </h2>
-        <span className="text-xs text-neutral-600">library sessions · tap a date to change it</span>
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 py-2.5 bg-neutral-100 border-b border-neutral-300">
+        <div className="flex flex-wrap items-baseline gap-x-3">
+          <h2 id="log-heading" className="m-0 text-base font-medium text-neutral-900">
+            Log
+          </h2>
+          <span className="text-xs text-neutral-600">library sessions · tap a date to change it</span>
+        </div>
+        <div className="flex items-center gap-2 text-xs text-neutral-600">
+          Saved in this browser only.
+          <PrivacyPopover />
+        </div>
       </div>
+      {(yesterday || twoToday) && (
+        <p className="m-0 px-4 py-2 border-b border-amber-300 bg-amber-50 text-sm text-amber-900">
+          <span aria-hidden="true">▲ </span>
+          {twoToday ? 'Two sessions logged today.' : 'Your last session was yesterday.'} Leave at least a full day
+          between high-torque sessions.
+          <Cite sourceKey="ctsRutberg" />
+        </p>
+      )}
       <div className="px-4 py-3 md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:gap-x-8">
         <TrackerStrip dayMap={dayMap} />
         <TrackerLog entries={annotated} onDeleteEntry={onDeleteEntry} onSetEntryDate={onSetEntryDate} />

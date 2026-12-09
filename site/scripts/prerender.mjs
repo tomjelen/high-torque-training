@@ -89,7 +89,7 @@ const ROUTES = [
   {
     path: '/library',
     outputs: ['dist/library.html', 'dist/library/index.html'],
-    marker: 'Rode it today',
+    marker: 'Log ride',
     primaryMd: '/content/workouts.md',
     primaryDescription: 'the workout library and training calendar (what to do)',
     secondaryMd: '/content/rationale.md',

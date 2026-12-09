@@ -1,8 +1,10 @@
 import { test, expect, type Page } from '@playwright/test'
 import type { AppState } from '../src/types'
 
+// "Log ride" opens a box with today's date; Log saves it.
 async function logFirstWorkout(page: Page) {
-  await page.getByRole('button', { name: '✓ Rode it today' }).first().click()
+  await page.getByRole('button', { name: '✓ Log ride' }).first().click()
+  await page.getByRole('button', { name: 'Log', exact: true }).click()
 }
 
 async function seedLog(page: Page, log: AppState['log']) {
@@ -148,13 +150,39 @@ test.describe('Session tracker — delete and edit date', () => {
 
     await expect(log.getByRole('button', { name: /view full log/ })).toBeVisible()
 
-    // Delete two entries → 4 remain → toggle hides.
-    for (let i = 0; i < 2; i++) {
+    // Delete three entries → 3 remain (all shown) → toggle hides.
+    for (let i = 0; i < 3; i++) {
       await log.getByRole('button', { name: 'Delete entry' }).first().click()
       await log.getByRole('button', { name: 'Confirm delete' }).click()
     }
-    await expect(log.getByRole('listitem')).toHaveCount(4)
+    await expect(log.getByRole('listitem')).toHaveCount(3)
     await expect(log.getByRole('button', { name: /view full log/ })).not.toBeVisible()
+  })
+
+  test('log ride: the box opens on today; another date can be picked before logging', async ({ page }) => {
+    const todayIso = await page.evaluate(() => {
+      const d = new Date()
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+    })
+    await page.getByRole('button', { name: '✓ Log ride' }).first().click()
+    const date = page.getByLabel('Date ridden')
+    await expect(date).toHaveValue(todayIso)
+    await expect(date).toHaveAttribute('max', todayIso)
+
+    await date.fill('2026-04-28')
+    await page.getByRole('button', { name: 'Log', exact: true }).click()
+
+    const log = page.getByRole('region', { name: 'Session tracker log' })
+    await expect(log.getByRole('listitem')).toHaveCount(1)
+    await expect(log.getByText('Apr 28')).toBeVisible()
+    await expect(page.getByLabel('Date ridden')).toHaveCount(0)
+  })
+
+  test('log ride: Escape closes the box without logging', async ({ page }) => {
+    await page.getByRole('button', { name: '✓ Log ride' }).first().click()
+    await page.keyboard.press('Escape')
+    await expect(page.getByLabel('Date ridden')).toHaveCount(0)
+    await expect(page.getByText('No sessions logged yet.')).toBeVisible()
   })
 
   test('consecutive days: the newer session (the one that came too soon) shows the warning', async ({ page }) => {

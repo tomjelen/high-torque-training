@@ -14,7 +14,7 @@ export interface AnnotatedEntry {
   isFirst: boolean
 }
 
-const INITIAL_SHOW = 5
+const INITIAL_SHOW = 3
 
 interface Props {
   entries: AnnotatedEntry[]
