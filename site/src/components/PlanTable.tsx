@@ -61,12 +61,13 @@ export default function PlanTable({ progress, onRestart }: Props) {
 
       <LoadStrip progress={progress} />
 
-      <div className="hidden md:grid grid-cols-[5.5rem_minmax(0,1fr)_7rem_5rem_7rem_6rem] gap-x-3 px-4 py-1.5 text-xs text-neutral-500 border-y border-neutral-300">
+      <div className="hidden lg:grid grid-cols-[5.5rem_minmax(0,1fr)_7rem_5rem_7rem_6rem_6rem] gap-x-3 px-4 py-1.5 text-xs text-neutral-500 border-y border-neutral-300">
         <span>Week</span>
         <span>Session: power over time</span>
         <span>Efforts</span>
         <span>Power</span>
         <span>Cadence</span>
+        <span>Time · TSS</span>
         <span>Status</span>
       </div>
 
@@ -115,37 +116,39 @@ function WeekRow({ week, progress }: { week: BuildWeek; progress: number }) {
   return (
     <li
       aria-current={next ? 'step' : undefined}
-      className={`grid grid-cols-[3rem_minmax(0,1fr)] md:grid-cols-[5.5rem_minmax(0,1fr)_7rem_5rem_7rem_6rem] gap-x-3 items-center px-4 py-2 border-b border-neutral-200 ${
+      className={`grid grid-cols-[3rem_minmax(0,1fr)] lg:grid-cols-[5.5rem_minmax(0,1fr)_7rem_5rem_7rem_6rem_6rem] gap-x-3 items-center px-4 py-2 border-b border-neutral-200 ${
         next ? 'bg-accent-soft shadow-[inset_3px_0_0_var(--color-accent)]' : ''
       }`}
     >
-      <div className="self-start md:self-center">
+      <div className="self-start lg:self-center">
         <div className="text-xs text-neutral-500">{week.phase === 'adaptation' ? 'Adapt.' : 'Build'}</div>
         <div className="text-xl leading-none text-neutral-900">{phaseWeek(week)}</div>
       </div>
       <div className="min-w-0">
-        <div className="flex flex-wrap items-baseline gap-x-2 text-xs mb-1">
-          {min !== undefined && <span className="font-medium text-neutral-900">{formatDur(min * 60)}</span>}
-          {w.tss !== undefined && <span className="text-neutral-600">TSS {w.tss}</span>}
-          <span className="text-neutral-600 truncate">{stepTitle(step)}</span>
-        </div>
+        <div className="text-xs text-neutral-600 truncate mb-1">{stepTitle(step)}</div>
         {chart && <PowerProfile workout={{ ...chart, title: w.name }} scaleSec={SCALE_SEC} />}
-        {/* Phones: the numbers on one line under the shape. */}
-        <div className="md:hidden flex flex-wrap gap-x-3 mt-1 text-xs text-neutral-700">
+        {/* Phones and tablets: the numbers on one line under the shape. */}
+        <div className="lg:hidden flex flex-wrap gap-x-3 mt-1 text-xs text-neutral-700">
           <span>{effortsLabel(rows)}</span>
           <span>{step.torqueLabel} FTP</span>
           <span className="text-rpm">{cadenceLabelFor(w)}, seated</span>
+          {min !== undefined && <span>{formatDur(min * 60)}</span>}
+          {w.tss !== undefined && <span>TSS {w.tss}</span>}
           <StatusText status={status} />
         </div>
       </div>
-      <div className="hidden md:block text-sm text-neutral-900">{effortsLabel(rows)}</div>
-      <div className="hidden md:block text-sm text-neutral-900">
+      <div className="hidden lg:block text-sm text-neutral-900">{effortsLabel(rows)}</div>
+      <div className="hidden lg:block text-sm text-neutral-900">
         {step.torqueLabel} <span className="text-xs text-neutral-500">FTP</span>
       </div>
-      <div className="hidden md:block text-sm text-rpm">
+      <div className="hidden lg:block text-sm text-rpm">
         {cadenceLabelFor(w)} <span className="block text-xs text-neutral-500">seated</span>
       </div>
-      <div className="hidden md:block text-sm">
+      <div className="hidden lg:block text-sm text-neutral-900">
+        {min !== undefined && formatDur(min * 60)}
+        {w.tss !== undefined && <span className="block text-xs text-neutral-500">TSS {w.tss}</span>}
+      </div>
+      <div className="hidden lg:block text-sm">
         <StatusText status={status} />
       </div>
     </li>
