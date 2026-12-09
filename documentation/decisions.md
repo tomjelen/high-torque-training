@@ -38,7 +38,7 @@ Source abbreviations: **IS** = `site-specification/completed-tasks/0_initial-sit
 
 **Log import/export: deferred, not rejected.** If asked for via the footer feedback line, add two small buttons reading/writing a JSON file. No sync, no cloud. 2026-04-15 RD §2, §5.4.
 
-**Log entries carry timestamps, not only dates; edited dates are saved at noon UTC.** "✓ Rode it today" (originally "Did this today") writes the current timestamp. Editing an entry's date stores `YYYY-MM-DDT12:00:00.000Z`, which lands on the same calendar day in every populated time zone. 2026-04-15 RD §4.5.3; 2026-05-02 ST.
+**Log entries carry timestamps, not only dates; edited dates are saved at noon UTC.** "✓ Rode it today" (originally "Did this today"; since 2026-12-09 "✓ Log ride" with a date box) writes the current timestamp. Editing an entry's date stores `YYYY-MM-DDT12:00:00.000Z`, which lands on the same calendar day in every populated time zone. 2026-04-15 RD §4.5.3; 2026-05-02 ST.
 
 **Tracker edits: inline two-step delete, clickable date to edit.** First click on ✕ turns the row into "delete? · cancel"; no native dialog. Clicking the date label opens an inline date input with save/cancel; save is disabled when empty. 2026-05-02 ST.
 
@@ -95,6 +95,11 @@ Superseded by this block: the "All 12 weeks" text list, the standalone tracker p
   - **The move-on text is a list.** Its sources sit one click away, through "Why →" to the rationale's `#move-on`.
   - **The install steps say sorry** that copying the files is manual.
   - **In-app links to a rationale anchor, and the header's `/#next`, scroll to their target.**
+- *Library page review (Tom, 2026-12-09).*
+  - **The log is at the top of the library.** The 30-day strip and the newest 3 entries ("view full log" opens the rest). It replaced a "Last session / Workout / Logged" strip that repeated the log. "Saved in this browser only (?)" and the yesterday / two-today warning sit in the log's header.
+  - **"✓ Log ride" opens a small box** with the date (today unless changed) and a Log button. Why: rides are often logged days later, and changing the date afterwards was easy to miss. Not the browser's own date picker: it differs per browser, and in Chrome picking an already-set date does nothing.
+  - **Intensity in plain words, no coloured dot:** medium (Torque Endurance, Threshold), hard (TorqueMax, Rüegg, HIIT), very hard (SIT). The groups are the research doc's split; the dot's colours read as a key to the zone colours in the shapes.
+  - **The plan's 12-week table has a "Time · TSS" column,** as the library has. Both tables show their columns from `lg` up; below that the numbers sit on one line under the shape.
 
 **Voice and plain wording (2026-11-05, Tom).** The site speaks as "I / my": "mine" marks the author's own call where no study or coach gives an answer (the intro and the rationale explain who "I" is). The home page is plain: advice is credited by name and role ("coach Neal Henderson", "the coaching company CTS"), "mine" only on real choices, no source-format tags; the full trail (machine transcript, written, abstract only, trust categories) stays on the rationale page. Library cards show their scaling/pick/estimate note as a visible line. The `.zwo` text events use the same voice. Why: two first-time-visitor reviews (one with no project context) found "ours / we" and the inline tags read as insider language.
 
