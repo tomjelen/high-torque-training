@@ -36,6 +36,11 @@ export function Stat({ label, value, unit, rpm }: { label: string; value: string
   )
 }
 
+// What the adaptation is for, and how it should feel (the calendar's "How it
+// should feel": controlled, steady, below threshold; heavy legs are normal).
+const ADAPTATION_TEASER =
+  'Getting your legs and knees used to torque, below threshold. Steady and controlled; heavy legs are normal.'
+
 // The next session: what it is, its shape, why it's shaped like that, the
 // knee rules, and one Done button. Done asks the move-on checks in a dialog,
 // which you may only be able to answer the day after; "Yes" moves on, "Not
@@ -59,10 +64,12 @@ export default function NextSession({ step, week, nextLabel, stepEnds, onDone, o
         }`}
       >
         <div className="min-w-0">
-          <p className="m-0 text-xs text-neutral-600">
-            Next · {phaseName(week.phase)} · week {phaseWeek(week)} of {phaseLength(week.phase)}
-          </p>
-          <h2 className="m-0 text-xl sm:text-2xl font-normal text-neutral-900">{stepTitle(step)}</h2>
+          <p className="m-0 text-xs text-neutral-600">Next session</p>
+          <h2 className="m-0 text-xl sm:text-2xl font-normal text-neutral-900">
+            {phaseName(week.phase)} · week {phaseWeek(week)} of {phaseLength(week.phase)}
+          </h2>
+          {adapt && <p className="m-0 mt-0.5 text-sm text-neutral-700">{ADAPTATION_TEASER}</p>}
+          <p className="m-0 mt-1 text-base font-medium text-neutral-900">{stepTitle(step)}</p>
         </div>
         <div className="text-right flex-shrink-0">
           <div className="text-lg sm:text-xl text-neutral-900 whitespace-nowrap">
@@ -190,8 +197,6 @@ export default function NextSession({ step, week, nextLabel, stepEnds, onDone, o
               </button>
             </div>
           </dialog>
-
-          {adapt && <p className="m-0 text-neutral-600">Controlled: steady, below your threshold. Heavy legs are normal.</p>}
 
           {onBackOneWeek && (
             <button

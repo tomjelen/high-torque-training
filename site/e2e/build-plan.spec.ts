@@ -17,7 +17,7 @@ async function done(page: Page, times = 1) {
 }
 
 async function expectWeek(page: Page, text: string) {
-  await expect(next(page).getByText(`Next · ${text}`)).toBeVisible()
+  await expect(next(page).getByRole('heading', { level: 2, name: text })).toBeVisible()
 }
 
 async function restart(page: Page, which: 'adaptation' | 'build') {
@@ -40,7 +40,18 @@ test.describe('The plan', () => {
   test('a first visit shows the intro and adaptation week 1', async ({ page }) => {
     await expect(page.getByRole('heading', { name: 'A free 12-week high-torque plan for Zwift' })).toBeVisible()
     await expectWeek(page, 'Adaptation · week 1 of 4')
-    await expect(next(page).getByRole('heading', { name: '4×4 @ 60–65 rpm' })).toBeVisible()
+    await expect(next(page).getByText('4×4 @ 60–65 rpm', { exact: true })).toBeVisible()
+  })
+
+  test('the header shows the next week only once the plan has started', async ({ page }) => {
+    const status = page.getByRole('banner').getByRole('link', { name: /^Next:/ })
+    await expect(status).toHaveCount(0)
+    await done(page)
+    await expect(status).toHaveText('Next: Adaptation week 2')
+  })
+
+  test('the table marks the cadence drop between adaptation weeks 2 and 3', async ({ page }) => {
+    await expect(page.getByText('Same session, lower cadence: 50–60 rpm (was 60–65)')).toBeVisible()
   })
 
   test('the first ride asks one check, the second asks three', async ({ page }) => {
@@ -60,7 +71,7 @@ test.describe('The plan', () => {
   test('four weeks done → build week 1, Torque Endurance 3×8; the log stays empty', async ({ page }) => {
     await done(page, 4)
     await expectWeek(page, 'Build · week 1 of 8')
-    await expect(next(page).getByRole('heading', { name: 'Torque Endurance 3×8' })).toBeVisible()
+    await expect(next(page).getByText('Torque Endurance 3×8', { exact: true })).toBeVisible()
     expect((await storedState(page)).log).toEqual([])
   })
 

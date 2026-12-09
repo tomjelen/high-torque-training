@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { Fragment, useEffect, useRef, useState } from 'react'
 import PowerProfile, { ProfileLegend } from './PowerProfile'
 import { chartWorkoutFor, cadenceLabelFor, durationMinFor } from './chart-data'
 import { BUILD_WEEKS } from '../data'
@@ -24,7 +24,23 @@ const PHASE_NOTE: Record<BuildWeek['phase'], string> = {
   build: `power rises ${powerSteps('build')} FTP`,
 }
 
-const short = (week: BuildWeek) => `${week.phase === 'adaptation' ? 'A' : 'B'}${phaseWeek(week)}`
+const sessionOf = (week: BuildWeek) => {
+  const w = stepOf(week).workout
+  const chart = chartWorkoutFor(w)
+  return { power: stepOf(week).torqueLabel, efforts: effortsLabel(chart ? intervalRows(chart.blocks) : []), cadence: cadenceLabelFor(w) ?? '' }
+}
+const lowestRpm = (cadence: string) => Math.min(...(cadence.match(/\d+/g) ?? []).map(Number))
+
+// Where a week rides the same session as the week before at a lower cadence
+// (adaptation weeks 2 → 3), the rows look identical: say so between them.
+function cadenceDrop(week: BuildWeek): { from: string; to: string } | null {
+  const prev = BUILD_WEEKS.find((w) => w.week === week.week - 1 && w.phase === week.phase)
+  if (!prev || stepOf(prev) === stepOf(week)) return null
+  const a = sessionOf(prev)
+  const b = sessionOf(week)
+  if (a.power !== b.power || a.efforts !== b.efforts || !(lowestRpm(b.cadence) < lowestRpm(a.cadence))) return null
+  return { from: a.cadence.replace(/ rpm$/, ''), to: b.cadence }
+}
 
 interface Props {
   progress: number
@@ -68,9 +84,20 @@ export default function PlanTable({ progress, onRestart }: Props) {
             <strong className="font-medium">{phaseName(phase)}</strong> · {phaseLength(phase)} weeks · {PHASE_NOTE[phase]}
           </p>
           <ol className="m-0 p-0 list-none">
-            {BUILD_WEEKS.filter((w) => w.phase === phase).map((week) => (
-              <WeekRow key={week.week} week={week} progress={progress} />
-            ))}
+            {BUILD_WEEKS.filter((w) => w.phase === phase).map((week) => {
+              const drop = cadenceDrop(week)
+              return (
+                <Fragment key={week.week}>
+                  {drop && (
+                    <li className="px-4 py-1 text-xs text-neutral-600 bg-neutral-50 border-b border-neutral-200">
+                      <span aria-hidden="true">↓ </span>Same session, lower cadence:{' '}
+                      <span className="text-rpm">{drop.to}</span> (was {drop.from})
+                    </li>
+                  )}
+                  <WeekRow week={week} progress={progress} />
+                </Fragment>
+              )
+            })}
           </ol>
         </div>
       ))}
@@ -145,7 +172,7 @@ function LoadStrip({ progress }: { progress: number }) {
   return (
     <div className="px-4 pt-3 pb-3" aria-hidden="true">
       <div className="text-xs text-neutral-500 mb-1">TSS (est.) per week</div>
-      <div className="grid grid-cols-12 gap-0.5 items-end h-16">
+      <div className="grid grid-cols-12 gap-0.5 items-end h-12">
         {BUILD_WEEKS.map((week) => {
           const tss = stepOf(week).workout.tss ?? 0
           const status = weekStatus(week, progress)
@@ -154,10 +181,9 @@ function LoadStrip({ progress }: { progress: number }) {
             status === 'done' ? (adapt ? 'bg-adapt' : 'bg-build') : adapt ? 'bg-adapt/25' : 'bg-build/25'
           return (
             <div key={week.week} className="flex flex-col justify-end h-full">
-              <span className="text-[10px] text-center text-neutral-500">{tss}</span>
               <div
                 className={`${fill} ${status === 'current' ? 'outline-2 outline-accent outline-offset-1' : ''}`}
-                style={{ height: `${(tss / MAX_TSS) * 70}%` }}
+                style={{ height: `${(tss / MAX_TSS) * 100}%` }}
               />
             </div>
           )
@@ -166,7 +192,7 @@ function LoadStrip({ progress }: { progress: number }) {
       <div className="grid grid-cols-12 gap-0.5 mt-1">
         {BUILD_WEEKS.map((week) => (
           <span key={week.week} className={`text-[10px] text-center ${weekStatus(week, progress) === 'current' ? 'text-accent font-medium' : 'text-neutral-500'}`}>
-            {short(week)}
+            {phaseWeek(week)}
           </span>
         ))}
       </div>

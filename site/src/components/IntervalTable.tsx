@@ -1,5 +1,5 @@
 import { HATCH_STYLE } from './chart-model'
-import { formatClock, formatDur, pct, type IntervalRow } from '../utils/session-shape'
+import { formatDur, pct, type IntervalRow } from '../utils/session-shape'
 
 const NAME: Record<IntervalRow['kind'], string> = {
   'warm-up': 'Warm-up',
@@ -16,7 +16,6 @@ export default function IntervalTable({ rows, cadenceLabel }: { rows: IntervalRo
         <thead>
           <tr className="text-left text-xs text-neutral-500 border-b border-neutral-300">
             <th className="font-normal py-1.5 pr-3">Part</th>
-            <th className="hidden sm:table-cell font-normal py-1.5 pr-3 text-right">Start</th>
             <th className="font-normal py-1.5 pr-3 text-right">Time</th>
             <th className="font-normal py-1.5 pr-3 text-right">Power</th>
             <th className="font-normal py-1.5">Cadence</th>
@@ -36,7 +35,6 @@ export default function IntervalTable({ rows, cadenceLabel }: { rows: IntervalRo
                   {r.max && ', max effort'}
                 </span>
               </td>
-              <td className="hidden sm:table-cell py-1.5 pr-3 text-right text-neutral-500">{formatClock(r.start)}</td>
               <td className="py-1.5 pr-3 text-right">{formatDur(r.dur)}</td>
               <td className="py-1.5 pr-3 text-right whitespace-nowrap">
                 {r.max ? 'all out' : r.power !== undefined ? pct(r.power) : `${pct(r.from!)} → ${pct(r.to!)}`}
