@@ -4,7 +4,7 @@ import PlanPage from './components/PlanPage'
 import LibraryPage from './components/LibraryPage'
 import RationalePage from './components/RationalePage'
 import AboutPage from './components/AboutPage'
-import Header from './components/Header'
+import Header, { type PlanStatus } from './components/Header'
 import Footer from './components/Footer'
 import { loadState, saveState, PRERENDER_STATE } from './storage'
 import useIsomorphicLayoutEffect from './lib/useIsomorphicLayoutEffect'
@@ -69,10 +69,12 @@ function LibraryRoute({ state, setState }: { state: AppState; setState: SetState
   )
 }
 
-// "Build week 3", for the header.
-function planStatus(progress: number): string {
+// For the header: the next week ("Build week 3"), or done. Nothing before
+// the first ride, when it means nothing yet.
+function planStatus(progress: number): PlanStatus | null {
+  if (progress === 0) return null
   const week = currentWeek(progress)
-  return week ? `${phaseName(week.phase)} week ${phaseWeek(week)}` : 'Plan done'
+  return week ? { next: `${phaseName(week.phase)} week ${phaseWeek(week)}` } : { done: true }
 }
 
 function RationaleRoute() {
@@ -123,7 +125,7 @@ function App() {
 
   return (
     <div className="min-h-screen bg-white text-neutral-800">
-      <Header status={loaded ? planStatus(state.buildProgress) : ''} />
+      <Header status={loaded ? planStatus(state.buildProgress) : null} />
       <Routes>
         <Route path="/" element={<HomePage state={state} setState={setState} loaded={loaded} />} />
         <Route path="/library" element={<LibraryRoute state={state} setState={setState} />} />

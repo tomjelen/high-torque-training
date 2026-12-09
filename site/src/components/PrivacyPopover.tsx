@@ -33,13 +33,13 @@ export default function PrivacyPopover() {
       {open && (
         <div className="absolute right-0 top-11 sm:top-8 w-72 max-w-[calc(100vw-2rem)] bg-white border border-neutral-300 rounded-sm p-4 shadow-xl z-20 text-sm text-neutral-800 space-y-3">
           <p>
-            Your session log lives in <strong className="text-neutral-900">this browser only</strong>.
+            Your place in the plan and your session log live in <strong className="text-neutral-900">this browser only</strong>.
             No account, no server — I don't want to run (or pay for) a backend, and nobody should
             need to identify themselves to use this site.
           </p>
           <p className="text-neutral-600">
-            Practical consequence: log on the device you check the log from. If you log on the
-            phone after a ride and then open the site on a laptop, the laptop won't see those entries.
+            Practical consequence: use one device for the site. If you click Done or log a ride on
+            the phone and then open the site on a laptop, the laptop won't see it.
           </p>
           <button
             type="button"

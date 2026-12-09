@@ -7,9 +7,11 @@ const TABS: { path: string; label: string }[] = [
   { path: '/about', label: 'About' },
 ]
 
+export type PlanStatus = { next: string } | { done: true }
+
 interface Props {
-  // Where the rider is in the plan, e.g. "Build week 3"; shown on wide screens.
-  status: string
+  // Where the rider is in the plan; null before the first ride. Wide screens only.
+  status: PlanStatus | null
 }
 
 // One bar of tabs with a blue underline on the page you're on.
@@ -43,7 +45,14 @@ export default function Header({ status }: Props) {
             )
           })}
         </nav>
-        <span className="hidden md:flex items-center ml-auto text-sm text-neutral-600 whitespace-nowrap">{status}</span>
+        {status &&
+          ('done' in status ? (
+            <span className="hidden md:flex items-center ml-auto text-sm text-neutral-600 whitespace-nowrap">Plan done ✓</span>
+          ) : (
+            <Link to="/#next" className="hidden md:flex items-center ml-auto text-sm text-neutral-600 no-underline whitespace-nowrap">
+              Next:&nbsp;<span className="text-accent hover:underline">{status.next}</span>
+            </Link>
+          ))}
       </div>
     </header>
   )

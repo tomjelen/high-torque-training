@@ -128,21 +128,20 @@ export default function PlanIntro({ started }: { started: boolean }) {
           </Fact>
           <Fact term="Not for">
             <strong className="font-medium text-neutral-900">Riders with a history of overuse injuries, particularly knee pain</strong>
-            <Cite sourceKey="evoq" />. I read that as including patellar tendinopathy and patellofemoral pain (check with a
-            professional).
+            <Cite sourceKey="evoq" />.
           </Fact>
           <Fact term="When">
             Coaches run this work in a stretch of weeks or with a seasonal emphasis (CTS: low-cadence work for a few weeks in the
             build; EVOQ: year-round, the bulk in base, 1–2 sessions a month in season). The plan takes {BUILD_LENGTH}{' '}
-            weeks, more if you repeat a week. My suggestion: count back from when your season starts.
+            weeks, more if you repeat a week. My suggestion: count back from when your season starts, or use the plan to get
+            dialled in on high-torque work, then keep 1–2 sessions a week in your normal training.
           </Fact>
           <Fact term="Progress">
-            No dates: progress is your place in the plan, so a skipped week doesn't put you behind. Saved in this browser
-            only.
+            No dates: progress is your place in the plan, so a skipped week doesn't put you behind.
           </Fact>
           <Fact term="Who's behind it">
-            I'm Tom, a cyclist, not a coach. Everything here comes from named studies and coaches; where none of them
-            gives an answer, I've made the call myself and say so.{' '}
+            I'm Tom, a cyclist, not a coach. I want this grounded in studies and named coaches, not bro-science, so
+            everything points to its source. Where none of them gives an answer, I've made the call myself and say so.{' '}
             <Link to="/about" className={link}>
               About →
             </Link>

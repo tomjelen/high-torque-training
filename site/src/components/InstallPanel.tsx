@@ -35,45 +35,51 @@ function ZipButton({ onDownload, small }: { onDownload: () => void; small?: bool
 
 function Steps({ onDownload }: { onDownload: () => void }) {
   return (
-    <div className="md:grid md:grid-cols-2 text-sm">
-      <ol className="m-0 px-4 py-3 pl-9 space-y-2 list-decimal text-neutral-800 md:border-r border-neutral-200">
-        <li>
-          Download all {ALL_WORKOUTS.length} workouts as one zip.
-          <div className="mt-2 flex flex-wrap items-center gap-3">
-            <ZipButton onDownload={onDownload} />
-            <span className="text-xs text-neutral-500">{ALL_WORKOUTS.length} .zwo files · 2 folders</span>
-          </div>
-        </li>
-        <li>
-          Unzip it. It contains two folders, High Torque - Adaptation and High Torque - Library. Copy both into your Zwift
-          workout folder (right).
-        </li>
-        <li>Restart Zwift. The folders appear under Custom Workouts in the workout selection screen.</li>
-        <li className="text-neutral-600">Each workout can also be downloaded on its own wherever it appears (⤓ .zwo).</li>
-      </ol>
-      <div className="px-4 py-3 border-t md:border-t-0 border-neutral-200">
-        <table className="w-full text-sm border-collapse">
-          <tbody>
-            <tr className="border-b border-neutral-200">
-              <th scope="row" className="py-1.5 pr-3 text-left font-normal text-neutral-500 align-top">Windows</th>
-              <td className="py-1.5"><code className="text-xs break-all">%localAppData%\Zwift\Workouts\[your_user_id]\</code></td>
-            </tr>
-            <tr className="border-b border-neutral-200">
-              <th scope="row" className="py-1.5 pr-3 text-left font-normal text-neutral-500 align-top">macOS</th>
-              <td className="py-1.5"><code className="text-xs break-all">~/Documents/Zwift/Workouts/[your_user_id]/</code></td>
-            </tr>
-            <tr className="border-b border-neutral-200">
-              <th scope="row" className="py-1.5 pr-3 text-left font-normal text-neutral-500 align-top whitespace-nowrap">iOS / Android</th>
-              <td className="py-1.5 text-neutral-800">Not supported for custom workouts: use a PC or Mac.</td>
-            </tr>
-          </tbody>
-        </table>
-        <p className="m-0 mt-2 text-xs text-neutral-600">
-          All power targets are a fraction of your FTP (e.g. <code>0.88</code> = 88% FTP). Keep your FTP up to date in
-          Zwift for accurate targets.
-        </p>
+    <>
+      <p className="m-0 px-4 pt-3 text-sm text-neutral-600">
+        Sorry, this part is manual: there's no way for this site to put workouts straight into your Zwift, so you copy
+        the files in yourself, once.
+      </p>
+      <div className="md:grid md:grid-cols-2 text-sm">
+        <ol className="m-0 px-4 py-3 pl-9 space-y-2 list-decimal text-neutral-800 md:border-r border-neutral-200">
+          <li>
+            Download all {ALL_WORKOUTS.length} workouts as one zip.
+            <div className="mt-2 flex flex-wrap items-center gap-3">
+              <ZipButton onDownload={onDownload} />
+              <span className="text-xs text-neutral-500">{ALL_WORKOUTS.length} .zwo files · 2 folders</span>
+            </div>
+          </li>
+          <li>
+            Unzip it. It contains two folders, High Torque - Adaptation and High Torque - Library. Copy both into your Zwift
+            workout folder (right).
+          </li>
+          <li>Restart Zwift. The folders appear under Custom Workouts in the workout selection screen.</li>
+          <li className="text-neutral-600">Each workout can also be downloaded on its own wherever it appears (⤓ .zwo).</li>
+        </ol>
+        <div className="px-4 py-3 border-t md:border-t-0 border-neutral-200">
+          <table className="w-full text-sm border-collapse">
+            <tbody>
+              <tr className="border-b border-neutral-200">
+                <th scope="row" className="py-1.5 pr-3 text-left font-normal text-neutral-500 align-top">Windows</th>
+                <td className="py-1.5"><code className="text-xs break-all">%localAppData%\Zwift\Workouts\[your_user_id]\</code></td>
+              </tr>
+              <tr className="border-b border-neutral-200">
+                <th scope="row" className="py-1.5 pr-3 text-left font-normal text-neutral-500 align-top">macOS</th>
+                <td className="py-1.5"><code className="text-xs break-all">~/Documents/Zwift/Workouts/[your_user_id]/</code></td>
+              </tr>
+              <tr className="border-b border-neutral-200">
+                <th scope="row" className="py-1.5 pr-3 text-left font-normal text-neutral-500 align-top whitespace-nowrap">iOS / Android</th>
+                <td className="py-1.5 text-neutral-800">Not supported for custom workouts: use a PC or Mac.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p className="m-0 mt-2 text-xs text-neutral-600">
+            All power targets are a fraction of your FTP (e.g. <code>0.88</code> = 88% FTP). Keep your FTP up to date in
+            Zwift for accurate targets.
+          </p>
+        </div>
       </div>
-    </div>
+    </>
   )
 }
 
