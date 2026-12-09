@@ -1,12 +1,16 @@
 # TODOs
 
+## Next (Tom, 2026-12-09)
+
+- [ ] Deploy the redesign: branch `redesign-b` → `main`, then release. Page reviews done (plan, library, rationale layout, about, "Plan done"); decisions in `documentation/decisions.md`.
+- [ ] Check the audio-only sources by ear (Tom, 2026-12-09): 25 items with links and timestamps in `explorations/2026-12-audio-source-check.md` (git-ignored, local only). Includes the old Fast Talk speaker checks (69:24, 70:14, and the co-host lines). When P1 and P2 match, drop the rationale's "may contain small errors" note and the confirmed "speaker inferred" notes.
+- [ ] Re-read the rationale page for content (Tom, 2026-12-09). The layout is approved; this is a read-through of what it says.
+
 ## After the v2 release (released 2026-11-05)
 
 - [ ] Ride-test the new and changed workouts in Zwift (TE 3×15 and the SIT files can wait until after the build).
 - [ ] Re-download the workout zip: all 12 `.zwo` files changed on 2026-11-11 (text events now in a coach voice).
 - [ ] Ride weeks 1–2 again next week with the new text events and note anything that still feels off on the bike (the 2026-11-11 review notes are in `explorations/2026-11-text-event-review-adapt-w1-2.md`, which is git-ignored and local only).
-- [ ] Check the audio-only sources by ear (Tom, 2026-12-09): 25 items with links and timestamps in `explorations/2026-12-audio-source-check.md` (git-ignored, local only). Includes the old Fast Talk speaker checks (69:24, 70:14, and the co-host lines). When P1 and P2 match, drop the rationale's "may contain small errors" note and the confirmed "speaker inferred" notes.
-- [ ] Re-read the rationale page for content (Tom, 2026-12-09). The layout is approved; this is a read-through of what it says.
 - [ ] Vet the 16 remaining proposed text events in `research/text-event-candidates.md` (#1 approved and in use, 2026-11-11). Several still carry capture labels or asides inside the message itself (#3, #8, #12, #17); reword them into the coach voice when approved. Approved ones get encoded into the `.zwo` files as a separate step.
 - [ ] ERG bias review (Tom, 2026-11-11). The site and workouts assume ERG mode is on, because Tom's trainer turns it on automatically for workouts. Riding with ERG off (hitting the targets yourself, by gear and cadence) is an option, maybe a better one for torque work, and a way out of the ERG spiral. Go through the text events ("In ERG mode, just drop to this cadence…", the can't-hold-the-power tip), `workouts/README.md`, the install panel and the rationale's "Riding it in Zwift" section, and present ERG off as a real choice, not only an emergency exit. Already sourced: CTS (Rutberg, written) prefers level/resistance mode to ERG for these intervals and says ERG can help beginners focus on cadence (research doc, "Riding by feel is a fine alternative"). Ride-test ERG off before deciding what to recommend.
 - [ ] Delete `explorations/archive-unverified/` (Tom decides when).
