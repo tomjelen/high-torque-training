@@ -9,7 +9,8 @@ interface FooterProps {
 export default function Footer({ lastUpdated, lastUpdatedTooltip }: FooterProps) {
   return (
     <footer className="border-t border-neutral-300 mt-10 pt-5 pb-8">
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between sm:gap-6 text-sm text-neutral-600">
+      {/* Equal side columns, so the middle text sits in the actual centre. */}
+      <div className="flex flex-col gap-4 sm:grid sm:grid-cols-[1fr_minmax(0,28rem)_1fr] sm:items-start sm:gap-6 text-sm text-neutral-600">
         <div>
           <div className="font-medium text-neutral-900 mb-1">Tom Jelen</div>
           <div className="flex justify-between gap-4 sm:justify-start">
@@ -48,13 +49,13 @@ export default function Footer({ lastUpdated, lastUpdatedTooltip }: FooterProps)
           </div>
         </div>
 
-        <p className="text-neutral-600 text-sm m-0 sm:flex-1 sm:max-w-md">
+        <p className="text-neutral-600 text-sm m-0">
           Spotted bad info, a study I've missed, or an idea? Email me — I want to know.
           If your input shapes the rationale, I'll credit you there.
         </p>
 
         <div
-          className="text-neutral-500 text-xs text-right whitespace-nowrap cursor-help"
+          className="sm:justify-self-end text-neutral-500 text-xs text-right whitespace-nowrap cursor-help"
           title={lastUpdatedTooltip}
         >
           Last updated<br />

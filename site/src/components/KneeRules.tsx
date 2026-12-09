@@ -16,7 +16,7 @@ export default function KneeRules() {
           ache · not below 50 rpm · not on consecutive days
         </span>
         <span className="flex-shrink-0 text-xs text-accent whitespace-nowrap">
-          Knee rules <span className="inline-block group-open/knee:rotate-180 transition-transform">▾</span>
+          Knee safety <span className="inline-block group-open/knee:rotate-180 transition-transform">▾</span>
         </span>
       </summary>
       <div className="px-3 pb-3 pt-1 border-t border-amber-200">
