@@ -127,7 +127,7 @@ export default function PlanIntro({ started }: { started: boolean }) {
             intervals. Not a beginner, but not a full-time athlete either.
           </Fact>
           <Fact term="Not for">
-            <strong className="font-medium text-neutral-900">Riders with a history of overuse injuries, particularly knee pain</strong>
+            Riders with a history of overuse injuries, particularly knee pain
             <Cite sourceKey="evoq" />.
           </Fact>
           <Fact term="When">
