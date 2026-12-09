@@ -1,5 +1,4 @@
-import { useEffect } from 'react'
-import { Link, useLocation } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import { RATIONALE_SECTIONS, SOURCES } from '../data'
 import Cite from './Cite'
 import SourcesList from './SourcesList'
@@ -9,20 +8,6 @@ import SourcesList from './SourcesList'
 // Reading layout: a numbered contents list beside a narrow text column on
 // wide screens (sticky), above it on phones.
 export default function RationalePage({ lastReviewed }: { lastReviewed: string }) {
-  // In-app links such as "/rationale#move-on": the router doesn't scroll to
-  // the anchor by itself.
-  const { hash, key } = useLocation()
-  useEffect(() => {
-    if (!hash) return
-    let id = hash.slice(1)
-    try {
-      id = decodeURIComponent(id)
-    } catch {
-      // A malformed hand-typed hash ("#100%"): look it up as it is.
-    }
-    document.getElementById(id)?.scrollIntoView({ block: 'start' })
-  }, [hash, key])
-
   return (
     <div className="lg:grid lg:grid-cols-[15rem_minmax(0,46rem)] lg:gap-10 lg:justify-center">
       <nav aria-label="Contents" className="mb-6 lg:mb-0">

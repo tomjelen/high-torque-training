@@ -14,6 +14,8 @@ interface Props {
   status: PlanStatus | null
 }
 
+const STATUS = 'hidden md:flex items-center ml-auto text-sm text-neutral-600 whitespace-nowrap'
+
 // One bar of tabs with a blue underline on the page you're on.
 export default function Header({ status }: Props) {
   const { pathname } = useLocation()
@@ -47,9 +49,9 @@ export default function Header({ status }: Props) {
         </nav>
         {status &&
           ('done' in status ? (
-            <span className="hidden md:flex items-center ml-auto text-sm text-neutral-600 whitespace-nowrap">Plan done ✓</span>
+            <span className={STATUS}>Plan done ✓</span>
           ) : (
-            <Link to="/#next" className="hidden md:flex items-center ml-auto text-sm text-neutral-600 no-underline whitespace-nowrap">
+            <Link to="/#next" className={`${STATUS} no-underline`}>
               Next:&nbsp;<span className="text-accent hover:underline">{status.next}</span>
             </Link>
           ))}

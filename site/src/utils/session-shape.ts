@@ -24,7 +24,7 @@ export function formatDur(sec: number): string {
   return `${s}s`
 }
 
-// "0:15", "1:05" (h:mm), for start times and the chart's time axis.
+// "0:15", "1:05" (h:mm), for the chart's time axis.
 export function formatClock(sec: number): string {
   const totalMin = Math.round(sec / 60)
   return `${Math.floor(totalMin / 60)}:${String(totalMin % 60).padStart(2, '0')}`
@@ -38,8 +38,6 @@ export interface IntervalRow {
   kind: 'warm-up' | 'cool-down' | 'effort' | 'recovery'
   // How many times this exact block occurs (effort rows: the reps).
   count: number
-  // Start of its first occurrence, in seconds.
-  start: number
   dur: number
   // Steady blocks: one power. Ramps: from → to.
   power?: number
@@ -58,13 +56,11 @@ const RECOVERY_BELOW = 0.76
 export function intervalRows(blocks: ChartBlock[]): IntervalRow[] {
   const rows: IntervalRow[] = []
   const byKey = new Map<string, IntervalRow>()
-  let t = 0
   blocks.forEach((b, i) => {
     if (b.kind === 'ramp') {
       rows.push({
         kind: i === 0 ? 'warm-up' : 'cool-down',
         count: 1,
-        start: t,
         dur: b.dur,
         from: b.fromPower,
         to: b.toPower,
@@ -79,7 +75,6 @@ export function intervalRows(blocks: ChartBlock[]): IntervalRow[] {
         const row: IntervalRow = {
           kind: !b.cadence && b.power < RECOVERY_BELOW ? 'recovery' : 'effort',
           count: 1,
-          start: t,
           dur: b.dur,
           power: b.power,
           cadence: !!b.cadence,
@@ -89,7 +84,6 @@ export function intervalRows(blocks: ChartBlock[]): IntervalRow[] {
         rows.push(row)
       }
     }
-    t += b.dur
   })
   return rows
 }

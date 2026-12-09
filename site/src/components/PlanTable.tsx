@@ -1,8 +1,8 @@
 import { Fragment, useEffect, useRef, useState } from 'react'
 import PowerProfile, { ProfileLegend } from './PowerProfile'
-import { chartWorkoutFor, cadenceLabelFor, durationMinFor } from './chart-data'
+import { chartWorkoutFor, cadenceLabelFor, cadenceRangeFor, durationMinFor } from './chart-data'
 import { BUILD_WEEKS } from '../data'
-import { BUILD_STEPS, STEPS_BY_PHASE, phaseLength, phaseName, phaseStart, phaseWeek, stepTitle, weekStatus } from '../utils/build-steps'
+import { BUILD_STEPS, STEPS_BY_PHASE, type BuildStep, phaseLength, phaseName, phaseStart, phaseWeek, stepTitle, weekStatus } from '../utils/build-steps'
 import { ADAPTATION_LENGTH } from '../utils/build-plan'
 import { effortsLabel, formatDur, intervalRows, totalSec } from '../utils/session-shape'
 import type { BuildWeek } from '../types'
@@ -24,22 +24,18 @@ const PHASE_NOTE: Record<BuildWeek['phase'], string> = {
   build: `power rises ${powerSteps('build')} FTP`,
 }
 
-const sessionOf = (week: BuildWeek) => {
-  const w = stepOf(week).workout
-  const chart = chartWorkoutFor(w)
-  return { power: stepOf(week).torqueLabel, efforts: effortsLabel(chart ? intervalRows(chart.blocks) : []), cadence: cadenceLabelFor(w) ?? '' }
-}
-const lowestRpm = (cadence: string) => Math.min(...(cadence.match(/\d+/g) ?? []).map(Number))
-
-// Where a week rides the same session as the week before at a lower cadence
-// (adaptation weeks 2 → 3), the rows look identical: say so between them.
-function cadenceDrop(week: BuildWeek): { from: string; to: string } | null {
-  const prev = BUILD_WEEKS.find((w) => w.week === week.week - 1 && w.phase === week.phase)
-  if (!prev || stepOf(prev) === stepOf(week)) return null
-  const a = sessionOf(prev)
-  const b = sessionOf(week)
-  if (a.power !== b.power || a.efforts !== b.efforts || !(lowestRpm(b.cadence) < lowestRpm(a.cadence))) return null
-  return { from: a.cadence.replace(/ rpm$/, ''), to: b.cadence }
+// Where a session has the same blocks (power, length, order) as the one
+// before it in the same part, at a lower cadence (adaptation weeks 2 → 3), the
+// rows look identical: a note goes between them. Keyed by the first week of
+// the later session.
+const rangeLabel = ([lo, hi]: [number, number]) => (lo === hi ? `${lo}` : `${lo}–${hi}`)
+const blocksOf = (s: BuildStep) => JSON.stringify(chartWorkoutFor(s.workout)?.blocks)
+const CADENCE_DROP = new Map<BuildWeek, { from: string; to: string }>()
+for (const s of BUILD_STEPS) {
+  const prev = BUILD_STEPS[s.index - 1]
+  const [a, b] = [prev && cadenceRangeFor(prev.workout), cadenceRangeFor(s.workout)]
+  if (prev?.phase === s.phase && a && b && b[0] < a[0] && blocksOf(prev) === blocksOf(s))
+    CADENCE_DROP.set(s.weeks[0], { from: rangeLabel(a), to: `${rangeLabel(b)} rpm` })
 }
 
 interface Props {
@@ -85,7 +81,7 @@ export default function PlanTable({ progress, onRestart }: Props) {
           </p>
           <ol className="m-0 p-0 list-none">
             {BUILD_WEEKS.filter((w) => w.phase === phase).map((week) => {
-              const drop = cadenceDrop(week)
+              const drop = CADENCE_DROP.get(week)
               return (
                 <Fragment key={week.week}>
                   {drop && (
@@ -181,12 +177,11 @@ function LoadStrip({ progress }: { progress: number }) {
           const fill =
             status === 'done' ? (adapt ? 'bg-adapt' : 'bg-build') : adapt ? 'bg-adapt/25' : 'bg-build/25'
           return (
-            <div key={week.week} className="flex flex-col justify-end h-full">
-              <div
-                className={`${fill} ${status === 'current' ? 'outline-2 outline-accent outline-offset-1' : ''}`}
-                style={{ height: `${(tss / MAX_TSS) * 100}%` }}
-              />
-            </div>
+            <div
+              key={week.week}
+              className={`${fill} ${status === 'current' ? 'outline-2 outline-accent outline-offset-1' : ''}`}
+              style={{ height: `${(tss / MAX_TSS) * 100}%` }}
+            />
           )
         })}
       </div>

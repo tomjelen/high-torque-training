@@ -9,6 +9,7 @@ import Footer from './components/Footer'
 import { loadState, saveState, PRERENDER_STATE } from './storage'
 import useIsomorphicLayoutEffect from './lib/useIsomorphicLayoutEffect'
 import useGoatCounterPageviews from './lib/useGoatCounterPageviews'
+import useHashScroll from './lib/useHashScroll'
 import { currentWeek } from './utils/build-plan'
 import { phaseName, phaseWeek } from './utils/build-steps'
 import type { AppState } from './types'
@@ -109,6 +110,7 @@ function App() {
   // sees the first-visit page flash past (documentation/prerendering.md).
   const [loaded, setLoaded] = useState(false)
   useGoatCounterPageviews()
+  useHashScroll(loaded)
 
   useIsomorphicLayoutEffect(() => {
     setState(loadState())

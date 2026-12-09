@@ -1,5 +1,4 @@
 import { useEffect, useRef } from 'react'
-import { useLocation } from 'react-router-dom'
 import PlanIntro from './PlanIntro'
 import InstallPanel from './InstallPanel'
 import NextSession from './NextSession'
@@ -37,14 +36,6 @@ export default function PlanPage({ state, setState, loaded }: Props) {
   const done = isBuildDone(progress)
   const fresh = loaded && progress === 0 && state.workoutsDownloadedDate === null
   const updated = shouldShowUpdateBadge(state.workoutsDownloadedDate, __ZWO_WORKOUTS_LAST_UPDATED__)
-
-  // Arriving at "/#next" (the header's status link): scroll once the saved
-  // progress is in, since the page above the card changes with it.
-  // The key changes on every click, also when the hash is already #next.
-  const { hash, key } = useLocation()
-  useEffect(() => {
-    if (loaded && hash === '#next') scrollToId('next')
-  }, [loaded, hash, key])
 
   // After Done (or undo), show the session you're now on, or the finish.
   const moved = useRef(false)

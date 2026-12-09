@@ -19,6 +19,12 @@ export function cadenceLabelFor(workout: Workout): string | undefined {
   return workout.params.find((p) => p.label === 'Cadence')?.value
 }
 
+// The same cadence as numbers, lowest and highest: "50–60 rpm" → [50, 60].
+export function cadenceRangeFor(workout: Workout): [number, number] | undefined {
+  const rpm = (cadenceLabelFor(workout)?.match(/\d+/g) ?? []).map(Number)
+  return rpm.length ? [Math.min(...rpm), Math.max(...rpm)] : undefined
+}
+
 // Total ride time, rounded to the nearest 5 minutes — a glanceable
 // "more or less than an hour" figure, not a precise duration. Summed from the
 // parsed .zwo block durations (the same blocks the chart scales its width to,

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Stat } from './NextSession'
-import { cadenceLabelFor, durationMinFor } from './chart-data'
+import { cadenceRangeFor, durationMinFor } from './chart-data'
 import { SOURCES } from '../data'
 import { BUILD_STEPS } from '../utils/build-steps'
 import { BUILD_LENGTH } from '../utils/build-plan'
@@ -10,7 +10,7 @@ import Cite from './Cite'
 // Ride-time and cadence ranges of the plan, read from its sessions.
 const minutes = BUILD_STEPS.map((s) => durationMinFor(s.workout) ?? 0)
 const RIDE_TIME = `${Math.min(...minutes)}–${Math.max(...minutes)}`
-const rpm = BUILD_STEPS.flatMap((s) => (cadenceLabelFor(s.workout)?.match(/\d+/g) ?? []).map(Number))
+const rpm = BUILD_STEPS.flatMap((s) => cadenceRangeFor(s.workout) ?? [])
 const CADENCE = `${Math.min(...rpm)}–${Math.max(...rpm)}`
 
 const link = 'text-accent hover:underline'
