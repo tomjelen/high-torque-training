@@ -2,8 +2,6 @@
 
 ## Next (Tom, 2026-12-09)
 
-- [x] Deploy the redesign: branch `redesign-b` → `main`, then release. Deployed 2026-12-09 (also bumped fast-xml-parser to 5.12.1 for a new advisory that blocked the deploy's audit). Page reviews done (plan, library, rationale layout, about, "Plan done"); decisions in `documentation/decisions.md`.
-- [x] Check the audio-only sources by ear (Tom, 2026-12-09/12): all 25 matched; the small-errors and speaker notes are gone (`explorations/2026-12-audio-source-check.md`).
 - [ ] Re-read the rationale page for content (Tom, 2026-12-09). The layout is approved; this is a read-through of what it says.
 - [ ] Small, open from the review: where the knee line sits on the plan page (deferred item 10 in `explorations/2026-12-review-plan-page.md`), and whether the rationale and research doc drop the word "block" as the site did. Can come with the rationale read-through.
 
@@ -14,16 +12,3 @@
 - [ ] ERG bias review (Tom, 2026-11-11). The site and workouts assume ERG mode is on, because Tom's trainer turns it on automatically for workouts. Riding with ERG off (hitting the targets yourself, by gear and cadence) is an option, maybe a better one for torque work, and a way out of the ERG spiral. Go through the text events ("In ERG mode, just drop to this cadence…", the can't-hold-the-power tip), `workouts/README.md`, the install panel and the rationale's "Riding it in Zwift" section, and present ERG off as a real choice, not only an emergency exit. Already sourced: CTS (Rutberg, written) prefers level/resistance mode to ERG for these intervals and says ERG can help beginners focus on cadence (research doc, "Riding by feel is a fine alternative"). Ride-test ERG off before deciding what to recommend.
 - [ ] Delete `explorations/archive-unverified/` (Tom decides when).
 - [ ] Merged local branches `feat/workout-chart`, `prerender`, `review-2026-09` can go (Tom decides).
-
-## UI/UX (open)
-
-- [x] Done in the Nov 2026 UX review: About and Rationale reading column centred; build panel overview; after-the-build card; tracker placement; plain wording and "I / my" voice. See `documentation/decisions.md`.
-
-## Follow-ups (not blocking)
-
-- [x] The dev server logs "Hydration failed" on every load (it did this before the rewrite too): `main.tsx` hydrates an empty `#root` in dev. Switch to `createRoot` when `#root` is empty.
-- [x] The `activitySaveName` format is a little inconsistent across the 12 `.zwo` files (`x`/`×`, `-`/`–`).
-- [x] The `workouts/README.md` cadence notes say "choose the right gear", which clashes with ERG mode ("just drop to this cadence").
-- [x] Knee rule 6 ("not on consecutive days") is labelled "ours, anchored on CTS/Rutberg" in the build panel, but not in the research doc (around line 170) or on the Rationale page (around line 464). Make all three match.
-- [x] Naming drift: the site calls the adaptation sessions "Weeks 1–2 — 4×4 @ 60–65 rpm", while the calendar and `.zwo` files say "Adaptation weeks 1–2". The weeks 3–4 card shows "80–85% FTP" without the calendar's "(file holds 80%)".
-- [x] Test gap: old saved state is only unit-tested. Nothing tests the production path (prerendered page, then hydrate with old localStorage) end to end.
