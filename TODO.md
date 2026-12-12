@@ -3,7 +3,7 @@
 ## Next (Tom, 2026-12-09)
 
 - [x] Deploy the redesign: branch `redesign-b` → `main`, then release. Deployed 2026-12-09 (also bumped fast-xml-parser to 5.12.1 for a new advisory that blocked the deploy's audit). Page reviews done (plan, library, rationale layout, about, "Plan done"); decisions in `documentation/decisions.md`.
-- [ ] Check the audio-only sources by ear (Tom, 2026-12-09): 25 items with links and timestamps in `explorations/2026-12-audio-source-check.md` (git-ignored, local only). Includes the old Fast Talk speaker checks (69:24, 70:14, and the co-host lines). When P1 and P2 match, drop the rationale's "may contain small errors" note and the confirmed "speaker inferred" notes.
+- [x] Check the audio-only sources by ear (Tom, 2026-12-09/12): all 25 matched; the small-errors and speaker notes are gone (`explorations/2026-12-audio-source-check.md`).
 - [ ] Re-read the rationale page for content (Tom, 2026-12-09). The layout is approved; this is a read-through of what it says.
 - [ ] Small, open from the review: where the knee line sits on the plan page (deferred item 10 in `explorations/2026-12-review-plan-page.md`), and whether the rationale and research doc drop the word "block" as the site did. Can come with the rationale read-through.
 
