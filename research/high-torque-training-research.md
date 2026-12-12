@@ -2,7 +2,7 @@
 
 **A 4-week adaptation and an 8-week build, then your choice**
 
-Last reviewed: November 2026
+Last reviewed: December 2026
 
 ---
 
@@ -24,8 +24,6 @@ Every source in this document carries one of four trust categories:
 | **Elite / pro-team coach** | Coaches who work with elite and WorldTour riders. | Peter Schep (EF Pro Cycling), John Wakefield (Red Bull – BORA – hansgrohe), Neal Henderson |
 | **Coaching business** | Established coaching companies that publish their methods. | EVOQ.BIKE (Landry Bobo, Brendan Housler), CTS (Jim Rutberg, Adam Pulford) |
 | **Media relay** | Outlets that report on other people's work: shows and newsletters where the host or writer relays what coaches and studies say. I follow them to their own sources and never use them as the basis for a number. A podcast where the coach speaks (Fast Talk with Henderson, That Triathlon Show with Wakefield, the EVOQ podcast) counts as that coach's source, not as media relay. | Roadman Cycling Podcast, Knowledge is Watt |
-
-Some coach quotes come from podcasts and videos, transcribed from the audio, so the exact wording may contain small errors.
 
 Zwift facts (zones, workout intensity, ERG behaviour) come from Zwift's own support pages. They are product documentation, not training advice, so they sit outside the four categories.
 
@@ -139,7 +137,7 @@ So every session in the plan is at 80% FTP or above. Why not start with Zone 2 l
 
 ## Torque intervals and the gym
 
-Torque intervals are not strength training. Even in "torque training", pedal force stays below about 54% of the rider's maximum [Barranco-Gil 2024, research, abstract only, n = 11]. Henderson describes long big-gear efforts as "truly a muscular endurance type of thing" (Fast Talk ep. 125; speaker inferred from context).
+Torque intervals are not strength training. Even in "torque training", pedal force stays below about 54% of the rider's maximum [Barranco-Gil 2024, research, abstract only, n = 11]. Henderson describes long big-gear efforts as "truly a muscular endurance type of thing" (Fast Talk ep. 125).
 
 The coaches pair torque work with lifting, in different ways:
 
@@ -190,7 +188,7 @@ This is the main practical concern.
 
 **Goal:** get the knees, tendons and legs used to low-cadence force at a controlled, below-threshold effort before the build sessions.
 
-- **Weeks 1–2** rest on John Wakefield (That Triathlon Show #465): riders new to torque work start at "around 60, 65" rpm, do "four by fours" the first time, rest as long as the rep, and stay "below thresholds". Wakefield gives no %FTP. 80% is my pick inside Henderson's 75–85% and Schep's 80–85%. Peter Schep's written entry session ("Begin with strength training sessions at 60 rpms at 80 to 85% of your FTP for 15 minutes") is almost the same session: the strongest single anchor for weeks 1–2.
+- **Weeks 1–2** rest on John Wakefield (That Triathlon Show #465): riders new to torque work start "at 60–65 rpm", do "four repetitions of four minutes each" the first time, take "equal rest", and stay "below threshold". Wakefield gives no %FTP. 80% is my pick inside Henderson's 75–85% and Schep's 80–85%. Peter Schep's written entry session ("Begin with strength training sessions at 60 rpms at 80 to 85% of your FTP for 15 minutes") is almost the same session: the strongest single anchor for weeks 1–2.
 - **Weeks 3–4** lower the cadence to 50–60 rpm, Henderson's cadence for riders just starting (tempo efforts of 3–5 min at 75–85% of threshold, 3–4 min recovery, about 20 min of work).
 - **Wakefield's written version differs.** His Science to Sport article (2026) has a 3-week Phase 1 at 55–60 rpm, 5 × 4 min or 3 × 10 min, 8 min rest, RPE 7/10, ~90 min with a 30-min warm-up and cool-down, on a 6%+ climb. My weeks 1–2 follow his podcast, not the article.
 - **How it should feel:** controlled, steady, below your threshold. Heavy legs are normal. Wakefield rates his written session 7/10, so it isn't meant to feel easy (my wording, based on his inputs).
@@ -198,7 +196,7 @@ This is the main practical concern.
 
 ### Build (8 weeks)
 
-- **Build weeks 1–2, Torque Endurance 3 × 8.** Brendan Housler (EVOQ, written): "Start off with 4 x 8m @ 95% at 60-70rpm. Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP." I start with one rep fewer (scaled: 3 reps instead of 4), same intensity. Why: 4 × 8 would double the time under load in one step (16 → 32 min) while power rises from 80% to 95%. 3 × 8 = 24 min of work, between CTS's ~20 min (beginner) and ~30 min (intermediate) time at intensity, and CTS says to progress "by adding intervals" (Rutberg, written). Wakefield's long-interval range starts at three reps ("three or five by tens"). Peak torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast; Bobo didn't coin it.
+- **Build weeks 1–2, Torque Endurance 3 × 8.** Brendan Housler (EVOQ, written): "Start off with 4 x 8m @ 95% at 60-70rpm. Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP." I start with one rep fewer (scaled: 3 reps instead of 4), same intensity. Why: 4 × 8 would double the time under load in one step (16 → 32 min) while power rises from 80% to 95%. 3 × 8 = 24 min of work, between CTS's ~20 min (beginner) and ~30 min (intermediate) time at intensity, and CTS says to progress "by adding intervals" (Rutberg, written). Wakefield's ten-minute intervals start at three reps ("between three and five repetitions"). Peak torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast; Bobo didn't coin it.
 - **Build weeks 3–4, Threshold 5 × 5.** Henderson: "move into threshold, say five by five minutes at say 95% of FTP at that same 50 to 60 rpm". That passage gives no recovery. In another passage he gives threshold efforts of 3–6 min at 50–60 rpm "with typically about half time recovery". Half of 5 min is 2:30: Henderson's half-time rule, applied by me. EVOQ's written progression for its 5 × 5 staple ("increase power up to threshold") also supports 95%. Peak torque ~41 Nm.
 - **Build weeks 5–6, TorqueMax.** EVOQ (Bobo, written): "around 2-3 minutes at 105-110% of FTP and around 50-60 rpm", "starting with six repetitions and working up to eight". EVOQ warns: "There is an increased risk of injury with these intervals", so do the lower-intensity torque intervals first. TorqueMax is EVOQ's extension of the Hebisz study to a new format; **no study has tested it.** "TorqueMax" is EVOQ's term ("we have dubbed"). The workout: 6 × 2.5 min at 110% (the top of EVOQ's range), 55 rpm, 4 min recovery (mine). Peak torque ~48 Nm.
 - **Build weeks 7–8, HIIT 4 × 4.** The Hebisz HIIT session at its weeks 1–4 volume: 4 × 4 min at 60–70 rpm, 8 min active rest. At ~120% FTP (my estimate, see above) it is much harder on the lungs. Peak torque depends on cadence: ~41–48 Nm at 70–60 rpm (~44 Nm at 65 rpm). Ridden indoors at a %FTP target, not outdoors uphill as in the study.
@@ -206,7 +204,7 @@ This is the main practical concern.
 ### Why this order
 
 - **Peter Schep (EF, written):** start at 60 rpm and 80–85% FTP; "If those go well, move on to threshold sessions and then go above threshold". The clearest written support for moderate → threshold → above threshold.
-- **EVOQ (Bobo, written):** do the lower-intensity torque intervals before TorqueMax. **EVOQ podcast:** if you're new, start with torque endurance, then "sprinkle in" TorqueMax.
+- **EVOQ (Bobo, written):** do the lower-intensity torque intervals before TorqueMax. **EVOQ podcast:** if you're new, start with torque endurance, then add TorqueMax a little at a time.
 - **Housler (written):** the Torque Endurance ladder starts at 4 × 8.
 - **Henderson:** tempo → threshold → VO2max power, **for sustained efforts**. In a full block he puts short seated and standing big-gear starts **first**, so he is not a source for "maximal efforts last".
 - **CTS (Pulford, video):** low-cadence zone 3–4 work first, then high-force zone 5–6 work later in the build.
@@ -224,7 +222,7 @@ After the second session of a two-week block, move on to the next block only if 
 2. You held the cadence.
 3. You weren't wrecked the next day.
 
-Any "no" → repeat last week's session. The rule is mine. The nearest sources are the Roadman Cycling Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; the speaker is presumed to be host Anthony Walsh) and Henderson's "if it hurts, stop doing it".
+Any "no" → repeat last week's session. The rule is mine. The nearest sources are the Roadman Cycling Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; host Anthony Walsh) and Henderson's "if it hurts, stop doing it".
 
 ### After a break
 
@@ -288,18 +286,18 @@ What each source actually prescribes. Every workout in the library traces back t
 
 Science to Sport coach and co-founder; Director of Coaching, Sports Science and Technical Development at Red Bull – BORA – hansgrohe; previously 4 years at UAE Team Emirates (his own author bio).
 
-**That Triathlon Show #465 (podcast):**
-- Riders new to torque work: "around 60, 65" rpm, lower as they get used to it.
-- First time: "four by fours"; later up to six or eight × 4 min, or three or five × 10 min.
-- Rest equals rep length: "if I do four minutes, I like a four-minute rest".
-- Intensity: "you want to be below thresholds", on his own zone model. **No %FTP.** (The split "upper zone 2 for the 10-minute, middle zone 3 for the 4-minute" is the host's paraphrase. Converting Wakefield's zones to %FTP would be an inference across two interviews; I don't print one.)
-- He prefers riders outdoors on a 4–7% climb.
+**That Triathlon Show #465 (podcast; quotes from the episode page's write-up, which is in his voice):**
+- Riders new to torque work: "starting at 60–65 rpm and progressively lowering it as they adapt".
+- First time: "four repetitions of four minutes each"; later "a maximum of six or eight repetitions"; ten-minute intervals: "between three and five repetitions".
+- Rest equals rep length: "equal rest" for both the four- and the ten-minute intervals.
+- Intensity: "below threshold", on his own zone model. **No %FTP.** (Which zone goes with which interval length is unclear: on air the host sums it up as upper zone 2 for the 10-minute and middle zone 3 for the 4-minute; the episode page gives it the other way round. Converting Wakefield's zones to %FTP would be an inference across two interviews; I don't print one.)
+- He prefers riders outdoors, "on a climb with a gradient of around 4–7%".
 
 **Science to Sport article (written, 6 Feb 2026, updated 18 Feb 2026):** Phase 1: 3 weeks, 1 session a week, 55–60 rpm, 5 × 4 min or 3 × 10 min, 8 min rest, RPE 7/10, ~90 min session with a 30-min warm-up and cool-down, on a 6%+ climb, ridden to a torque target. Differs from the podcast on cadence and rest; my weeks 1–2 follow the podcast.
 
 ### Neal Henderson (elite coach)
 
-Head of sports science at Wahoo at the time of the episode; coaches elite and WorldTour athletes (host intro). **Fast Talk podcast ep. 125, 20 Aug 2020** (speakers inferred from context).
+Head of sports science at Wahoo at the time of the episode; coaches elite and WorldTour athletes (host intro). **Fast Talk podcast ep. 125, 20 Aug 2020**.
 
 - **Just starting:** tempo efforts of 3–5 min at "75 to 85% of threshold power at say 50 to 60 rpm", 3–4 min recovery, about 20 min of work in total.
 - **Threshold:** efforts of 3–6 min at 50–60 rpm "with typically about half time recovery".
@@ -350,7 +348,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 
 ### Media relay
 
-- **Roadman Cycling Podcast** (the speaker is presumed to be host Anthony Walsh): an eight-week progression, twice a week; "push down towards that 50 rpm if your joints feel good". The nearest source for my move-on rule only. It is also the podcast that got this site started.
+- **Roadman Cycling Podcast** (host Anthony Walsh): an eight-week progression, twice a week; "push down towards that 50 rpm if your joints feel good". The nearest source for my move-on rule only. It is also the podcast that got this site started.
 - **Knowledge is Watt #58** (newsletter commentary on Hebisz 2024): background reading only. The HIIT intensity comes from my own derivation from the paper, and the pedal-force and benefit questions from Barranco-Gil 2024 and Hansen & Rønnestad 2017.
 
 ---
@@ -397,7 +395,7 @@ How solid each claim is, and what would change it.
 **Elite / pro-team coaches**
 
 10. EF Pro Cycling, *Pro Workouts: Torque Efforts with Noemi Rueegg* (Noemi Rüegg's session; progression advice from Peter Schep, EF Pro Cycling Head of Performance). https://www.efprocycling.com/tips-recipes/noemi-rueegg-torque-workouts/
-11. John Wakefield, That Triathlon Show #465 (podcast).
+11. John Wakefield, That Triathlon Show #465 (podcast). https://scientifictriathlon.com/tts465/
 12. John Wakefield, Science to Sport article, 6 Feb 2026 (updated 18 Feb 2026).
 13. Neal Henderson on Fast Talk, episode 125 (20 Aug 2020), *Put It in the Big Gear: We Explore Low-Cadence, High-Torque Training*. https://www.fasttalklabs.com/fast-talk/neal-henderson-put-it-in-the-big-gear-we-explore-low-cadence-high-torque-training/
 

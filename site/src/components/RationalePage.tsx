@@ -139,10 +139,6 @@ function renderBody(id: string) {
           </table>
           </div>
           <p>
-            Some coach quotes come from podcasts and videos, transcribed from the audio, so the exact wording may
-            contain small errors.
-          </p>
-          <p>
             Zwift facts (zones, workout intensity, ERG behaviour) come from Zwift's own support pages. They are product
             documentation, not training advice, so they sit outside the four categories.
           </p>
@@ -430,8 +426,7 @@ function renderBody(id: string) {
           <p>
             Torque intervals are not strength training. Even in "torque training", pedal force stays below about 54%
             of the rider's maximum (abstract only, n = 11).<Cite sourceKey="barrancoGil2024" /> Henderson describes
-            long big-gear efforts as "truly a muscular endurance type of thing" (speaker inferred
-            from context).<Cite sourceKey="henderson" />
+            long big-gear efforts as "truly a muscular endurance type of thing".<Cite sourceKey="henderson" />
           </p>
           <p>The coaches pair torque work with lifting, in different ways:</p>
           <ul>
@@ -584,8 +579,8 @@ function renderBody(id: string) {
           <ul>
             <li>
               <strong>Weeks 1–2</strong> rest on John Wakefield (That Triathlon Show #465): riders
-              new to torque work start at "around 60, 65" rpm, do "four by fours" the first time, rest as long as the
-              rep, and stay "below thresholds".<Cite sourceKey="wakefieldTts465" /> Wakefield gives no %FTP. 80% is
+              new to torque work start "at 60–65 rpm", do "four repetitions of four minutes each" the first time, take
+              "equal rest", and stay "below threshold".<Cite sourceKey="wakefieldTts465" /> Wakefield gives no %FTP. 80% is
               my pick inside Henderson's 75–85% and Schep's 80–85%. Peter Schep's written entry session ("Begin with
               strength training sessions at 60 rpms at 80 to 85% of your FTP for 15 minutes") is almost the same
               session: the strongest single anchor for weeks 1–2.<Cite sourceKey="ef" />
@@ -619,8 +614,8 @@ function renderBody(id: string) {
               <Cite sourceKey="housler" /> I start with one rep fewer (scaled: 3 reps instead of 4), same intensity.
               Why: 4 × 8 would double the time under load in one step (16 → 32 min) while power rises from 80% to 95%. 3 × 8 = 24 min of work, between CTS's ~20 min (beginner) and ~30 min (intermediate) time at
               intensity, and CTS says to progress "by adding intervals" (Rutberg, written).
-              <Cite sourceKey="ctsRutberg" /> Wakefield's long-interval range starts at three reps ("three or five by
-              tens"). Peak torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
+              <Cite sourceKey="ctsRutberg" /> Wakefield's ten-minute intervals start at three reps ("between three
+              and five repetitions"). Peak torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
               time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast;
               Bobo didn't coin it.<Cite sourceKey="evoqPodcast" />
             </li>
@@ -658,7 +653,7 @@ function renderBody(id: string) {
             <li>
               <strong>EVOQ (Bobo, written):</strong> do the lower-intensity torque intervals before TorqueMax.
               <Cite sourceKey="evoq" /> <strong>EVOQ podcast:</strong> if you're new, start with torque
-              endurance, then "sprinkle in" TorqueMax.<Cite sourceKey="evoqPodcast" />
+              endurance, then add TorqueMax a little at a time.<Cite sourceKey="evoqPodcast" />
             </li>
             <li>
               <strong>Housler (written):</strong> the Torque Endurance ladder starts at 4 × 8.
@@ -693,8 +688,8 @@ function renderBody(id: string) {
           </ol>
           <p>
             Any "no" → repeat last week's session. The rule is mine. The nearest sources are the Roadman Cycling
-            Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; the speaker
-            is presumed to be host Anthony Walsh)<Cite sourceKey="roadman" /> and Henderson's "if it hurts, stop doing
+            Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; host
+            Anthony Walsh)<Cite sourceKey="roadman" /> and Henderson's "if it hurts, stop doing
             it".<Cite sourceKey="henderson" />
           </p>
 

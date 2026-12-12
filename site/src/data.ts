@@ -110,6 +110,7 @@ export const SOURCES: Record<string, Source> = {
     category: 'pro-team',
     shortName: 'Wakefield (TTS #465)',
     fullCitation: 'John Wakefield, That Triathlon Show #465 (podcast).',
+    url: 'https://scientifictriathlon.com/tts465/',
   },
   wakefieldS2S: {
     key: 'wakefieldS2S',
