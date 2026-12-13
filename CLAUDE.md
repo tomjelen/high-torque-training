@@ -34,7 +34,7 @@ This is the most important principle in the project: **every session, every rule
 
 - The research document is the single source of truth for *why* the training works. The workouts and calendar implement it.
 - When adding or modifying a workout, the research document should already contain (or be updated to contain) the justification.
-- The confidence table in the research document tracks how solid each claim is and what would change it. Keep it current.
+- The confidence table in the research document tracks how solid each claim is. Keep it current.
 - Text events inside ZWO files should include brief context on *why* an interval is structured the way it is — not just what to do. The rider should be able to understand the reasoning mid-session.
 - The goal is that any session or recommendation can be challenged and updated when new research or coaching knowledge emerges. Nothing should be "just because."
 

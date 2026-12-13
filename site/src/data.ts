@@ -17,7 +17,7 @@ export const RATIONALE_SECTIONS: RationaleSection[] = [
   { id: 'after', heading: 'After the build' },
   { id: 'zwift', heading: 'Riding it in Zwift: ERG and adapting to the day' },
   { id: 'people', heading: 'Who this comes from' },
-  { id: 'confidence', heading: "What would change my mind" },
+  { id: 'confidence', heading: 'How solid each claim is' },
 ]
 
 

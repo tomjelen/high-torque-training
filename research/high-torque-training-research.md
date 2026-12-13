@@ -353,29 +353,27 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 
 ---
 
-## What would change my mind
+## How solid each claim is
 
-How solid each claim is, and what would change it.
-
-| Claim | Confidence | What would change it |
-|---|---|---|
-| Low cadence beat free cadence for VO2max and Pmax in HIIT and SIT (Hebisz 2024) | Low-medium: one small study of young women; the free-cadence group's VO2max-per-kg and Pmax changes were not significant | Replication in larger, mixed-gender, recreational groups |
-| The best evidence is for high intensity at low cadence | Medium: Hebisz positive; de Pablos HIGH-Load positive but not significantly better than LOW-Load; Nimmerichter small positive at threshold | A trial comparing moderate and high intensity at low cadence head to head, with cadence and %FTP reported |
-| Moderate, threshold-level torque sessions help | Low: thin and mixed (Nimmerichter 2012 small positive; Kristoffersen 2014 null at 40 rpm; de Pablos LOW-Load no significant within-group change but beat control on Wingate mean power) | The de Pablos full text (cadence, %FTP); a larger trial of threshold torque intervals |
-| Adding torque sessions to normal training helps | Low-medium: de Pablos 2026 tested exactly this (2 a week added, abstract only) | The full paper; replication |
-| Zone 2 low-cadence work is too easy to count | Medium: EVOQ (written), CTS (Pulford, video), my torque arithmetic; no trial | A study showing Zone 2 low-cadence work improves performance |
-| Torque intervals are not strength training | Medium: Barranco-Gil 2024 (abstract only, n = 11) | Full text; force data from other groups |
-| Knee load rises at low cadence | Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only), Johnston 2017 review of small studies; 50–60 rpm is an extrapolation (no source); Hebisz 2024 did not monitor injuries | Knee-force or injury data at 50–60 rpm |
-| Seated only | Henderson: seated, for less joint compression; making it a rule for every interval has no source | Evidence that standing low-cadence work is as safe and as useful |
-| The 4-week adaptation is enough | Low: no source; an arrangement of coach sessions (Wakefield, Henderson, Schep) | Injury data from structured torque programs; a study of gradual vs fast introduction |
-| Riders used to torque work can start at the build | Low: no source (the coaches' entry sessions are for riders new to torque work; none says who can skip one) | A coach source on when to skip an entry phase; knee reports from riders who started at the build |
-| The build order (moderate → threshold → above threshold) | Medium: Schep and EVOQ (written), Henderson for sustained efforts (podcast), CTS/Pulford (video) | Coach sources that order it differently, or a study |
-| Two weeks per workout, and the move-on rule | Low: no source | Rider feedback; a coach source that gives block lengths |
-| HIIT at ~120% FTP | Low: estimated from the paper's Table 2, no source (FTP ≈ VT2 assumed) | A study or coach that maps Pmax from a 3-min step test to FTP |
-| 1–2 sessions a week, not on consecutive days | Medium: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial | A dose-response study |
-| About one session a month maintains the gains | Low-medium: EVOQ (written, about the race season); no trial | A detraining or maintenance study |
-| What to ride after the build | None: no source says what to ride | A study or coach source on sequencing after a build |
-| Applies to recreational male riders | Unknown: Hebisz studied young competitive women; de Pablos well-trained men | Studies in non-elite, mixed-gender or masters riders |
+| Claim | Confidence |
+|---|---|
+| Low cadence beat free cadence for VO2max and Pmax in HIIT and SIT (Hebisz 2024) | Low-medium: one small study of young women; the free-cadence group's VO2max-per-kg and Pmax changes were not significant |
+| The best evidence is for high intensity at low cadence | Medium: Hebisz positive; de Pablos HIGH-Load positive but not significantly better than LOW-Load; Nimmerichter small positive at threshold |
+| Moderate, threshold-level torque sessions help | Low: thin and mixed (Nimmerichter 2012 small positive; Kristoffersen 2014 null at 40 rpm; de Pablos LOW-Load no significant within-group change but beat control on Wingate mean power) |
+| Adding torque sessions to normal training helps | Low-medium: de Pablos 2026 tested exactly this (2 a week added, abstract only) |
+| Zone 2 low-cadence work is too easy to count | Medium: EVOQ (written), CTS (Pulford, video), my torque arithmetic; no trial |
+| Torque intervals are not strength training | Medium: Barranco-Gil 2024 (abstract only, n = 11) |
+| Knee load rises at low cadence | Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only), Johnston 2017 review of small studies; 50–60 rpm is an extrapolation (no source); Hebisz 2024 did not monitor injuries |
+| Seated only | Henderson: seated, for less joint compression; making it a rule for every interval has no source |
+| The 4-week adaptation is enough | Low: no source; an arrangement of coach sessions (Wakefield, Henderson, Schep) |
+| Riders used to torque work can start at the build | Low: no source (the coaches' entry sessions are for riders new to torque work; none says who can skip one) |
+| The build order (moderate → threshold → above threshold) | Medium: Schep and EVOQ (written), Henderson for sustained efforts (podcast), CTS/Pulford (video) |
+| Two weeks per workout, and the move-on rule | Low: no source |
+| HIIT at ~120% FTP | Low: estimated from the paper's Table 2, no source (FTP ≈ VT2 assumed) |
+| 1–2 sessions a week, not on consecutive days | Medium: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial |
+| About one session a month maintains the gains | Low-medium: EVOQ (written, about the race season); no trial |
+| What to ride after the build | None: no source says what to ride |
+| Applies to recreational male riders | Unknown: Hebisz studied young competitive women; de Pablos well-trained men |
 
 ---
 
