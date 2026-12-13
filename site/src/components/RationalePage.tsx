@@ -544,7 +544,7 @@ function renderBody(id: string) {
               <tr>
                 <td>Build 3–4</td>
                 <td>Threshold 5 × 5 min @ 95% FTP, 50–60 rpm, 2:30 easy spin</td>
-                <td>Henderson (5 × 5 @ 95%, 50–60 rpm); 2:30 is Henderson's half-time rule (recover for half the interval time), applied by me</td>
+                <td>Henderson (5 × 5 @ 95%, 50–60 rpm); 2:30 calculated from Henderson's half-time rule (recover for half the interval time)</td>
                 <td>Calculated from his half-time rule (his 5 × 5 passage gives no recovery).</td>
               </tr>
               <tr>
@@ -625,7 +625,7 @@ function renderBody(id: string) {
               <strong>Build weeks 3–4, Threshold 5 × 5.</strong> Henderson: "move into threshold, say
               five by five minutes at say 95% of FTP at that same 50 to 60 rpm". That passage gives no recovery. In
               another passage he gives threshold efforts of 3–6 min at 50–60 rpm "with typically about half time
-              recovery". Half of 5 min is 2:30: Henderson's half-time rule, applied by me.
+              recovery". Half of 5 min is 2:30 (calculated from his half-time rule).
               <Cite sourceKey="henderson" /> EVOQ's written progression for its 5 × 5 staple ("increase power up to
               threshold") also supports 95%.<Cite sourceKey="evoq" /> Torque ~41 Nm.
             </li>

@@ -275,7 +275,7 @@ const LIBRARY_BASE: Workout[] = [
       { label: 'Cadence', value: '50–60 rpm' },
     ],
     source: 'henderson',
-    sourceNote: "2:30 easy spin: Henderson's rule of thumb of recovering for half the interval time, applied by me.",
+    sourceNote: "2:30 easy spin: calculated from Henderson's rule of thumb of recovering for half the interval time.",
     file: 'High Torque - Library/Threshold_5x5_95pct.zwo',
     people: ['Neal Henderson'],
     kind: 'moderate',
