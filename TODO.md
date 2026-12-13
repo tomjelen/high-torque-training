@@ -1,9 +1,5 @@
 # TODOs
 
-## Next (Tom, 2026-12-09)
-
-- [ ] Paywalled full texts (Tom: library login or email the authors), then upgrade the "abstract only" labels: de Pablos 2026 trial (confirms the protocols now taken from the authors' review), Whitty 2016 (its cadence, about 74 rpm or 50, decides whether it goes in), Barranco-Gil 2024 (basis for "not strength training"). Lower value: Barranco-Gil 2025, Bini & Hume 2013, Nimmerichter 2012. Drop PDFs in `explorations/2026-09-review-sources/`. Open items are in `explorations/2026-11-evidence.md`, "Still to verify".
-
 ## After the v2 release (released 2026-11-05)
 
 - [ ] Vet the 16 remaining proposed text events in `research/text-event-candidates.md` (#1 approved and in use, 2026-11-11). Several still carry capture labels or asides inside the message itself (#3, #8, #12, #17); reword them into the coach voice when approved. Approved ones get encoded into the `.zwo` files as a separate step.
