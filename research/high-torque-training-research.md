@@ -75,7 +75,7 @@ A 2017 systematic review of seven studies found "no strong evidence for a benefi
 
 Values from Hebisz & Hebisz (2024), Table 2. The often-quoted "+8.7% vs +4.6%" is absolute VO2max (litres of oxygen per minute), not VO2max per kg of body weight.
 
-The difference between the groups was significant for Pmax (η² = 0.18, p = 0.03), VO2max per kg (η² = 0.23, p = 0.02) and maximal ventilation (VEmax; η² = 0.17, p = 0.04), but not for absolute VO2max; η² of 0.14 or more is usually called a large effect. In the free-cadence group only absolute VO2max (litres per minute) rose significantly. Gross efficiency did not change in either group. VT2 (the second ventilatory threshold, roughly FTP) was only tested within each group.
+The difference between the groups was significant for Pmax (η² = 0.18, p = 0.03), VO2max per kg (η² = 0.23, p = 0.02) and maximal ventilation (VEmax; η² = 0.17, p = 0.04), but not for absolute VO2max; η² of 0.14 or more is usually called a large effect. In the free-cadence group only absolute VO2max (litres per minute) rose significantly. Gross efficiency did not change in either group. VT2 (the second ventilatory threshold, roughly FTP) was only tested within each group: it rose 17.5% in the low-cadence group (197.7 → 232.3 W, p = 0.001) and 3.7% in the free-cadence group (195.7 → 203.0 W, not significant, p = 0.132). VT1 rose 21.8% in the low-cadence group (p = 0.002) and 7.9% in the free-cadence group (not significant), but the paper reports no significant difference between the groups for VT1.
 
 **Limits.** One small study of young women. The paper reports no monitoring of knee pain or injuries. And every hard session was at low cadence for 8 weeks, which is not the same as adding one torque session a week to normal training.
 
@@ -112,7 +112,7 @@ The abstract gives no cadence, %FTP or rep count for either group, so I cannot s
 
 > Nimmerichter A, Eston R, Bachl N, Williams C (2012). Eur J Appl Physiol 112:69–78. [Research, abstract only.]
 
-18 male cyclists, 4 weeks, twice a week: six 5-minute bouts at the power of the respiratory compensation point (roughly threshold), one group uphill at 60 rpm, one on the flat at 100 rpm, plus a control group. Lab tests showed "no significant group effects". In field time trials the 60-rpm group gained 4.4% uphill and 1.5% on the flat; the 100-rpm group −1.3% uphill and +2.6% on the flat; control +4.0% uphill and −3.5% on the flat. Only the 60-rpm group improved on both, but control gained almost as much uphill, and on the flat the 100-rpm group gained more. The authors say the higher forces "are potentially beneficial". In short: **a small trial with a tentative positive result.**
+18 male cyclists, 4 weeks, twice a week: six 5-minute bouts at the power of the respiratory compensation point (roughly threshold), one group uphill at 60 rpm, one on the flat at 100 rpm, plus a control group. Lab tests showed "no significant group effects". In field time trials the 60-rpm group gained 4.4% uphill and 1.5% on the flat; the 100-rpm group −1.3% uphill and +2.6% on the flat; control +4.0% uphill and −3.5% on the flat. Only the 60-rpm group improved on both, but control gained almost as much uphill, and on the flat the 100-rpm group gained more. Cadence and terrain changed together (60 rpm uphill, 100 rpm on the flat), so the study can't separate the two. The authors say the higher forces "are potentially beneficial". In short: **a small trial with a tentative positive result.**
 
 ### Kristoffersen 2014: a null result at 40 rpm
 
