@@ -328,7 +328,7 @@ const LIBRARY_BASE: Workout[] = [
       { label: 'Cadence', value: '50–60 rpm' },
     ],
     source: 'evoq',
-    sourceNote: 'EVOQ (Bobo) gives 6×2–3 min at 105–110%. No source picks 2.5 min or 110%, or gives the 4-min recovery. EVOQ warns of an increased risk of injury with these intervals, hence the moderate sessions first; no study has tested this format.',
+    sourceNote: 'EVOQ (Bobo) gives 6×2–3 min at 105–110%. No source picks 2.5 min or 110%, or gives the 4-min recovery. EVOQ warns of an increased risk of injury with these intervals and says to do lower-intensity torque intervals first; no study has tested this format.',
     file: 'High Torque - Library/TorqueMax_110pct.zwo',
     people: ['Landry Bobo'],
     kind: 'above-threshold',
