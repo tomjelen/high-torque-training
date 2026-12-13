@@ -12,7 +12,7 @@
     <author>Tom Jelen</author>
     <name>HIIT 6x4</name>
     <activitySaveName>High Torque: HIIT 6x4 min ~120% FTP @ 60-70 rpm</activitySaveName>
-    <description>The HIIT session from Hebisz and Hebisz (2024, PLoS ONE) at its weeks 5–8 volume: six 4-minute intervals at 60–70 rpm with 8 minutes of active rest between them. Same intensity and recoveries as HIIT 4×4. Seated throughout. The study set the intervals at 90–100% of maximal aerobic power (Pmax) and the rest "at an intensity similar to the power achieved at VT1" (the first ventilatory threshold). It gives no FTP. ~120% FTP is estimated: in the paper's baseline values VT2 is about 75% of Pmax, so 90–100% of Pmax is ~120–136% of VT2, and I take FTP as roughly VT2 and use the bottom of that range. This is the most uncertain number in the library. ~65% FTP for the rest is estimated the same way (VT1 is about 65% of VT2). The study riders rode outdoors uphill; this is an indoor adaptation at %FTP targets. The two short openers (30 s at normal cadence) are an addition, not from the study.</description>
+    <description>The HIIT session from Hebisz and Hebisz (2024, PLoS ONE) at its weeks 5–8 volume: six 4-minute intervals at 60–70 rpm with 8 minutes of active rest between them. Same intensity and recoveries as HIIT 4×4. Seated throughout. The study set the intervals at 90–100% of maximal aerobic power (Pmax) and the rest "at an intensity similar to the power achieved at VT1" (the first ventilatory threshold). It gives no FTP. ~120% FTP is estimated: in the paper's baseline values VT2 is about 75% of Pmax, so 90–100% of Pmax is ~120–136% of VT2, and I take FTP as roughly VT2 and use the bottom of that range. This is the most uncertain number in the library. ~65% FTP for the rest is estimated the same way (VT1 is about 65% of VT2). The study riders rode outdoors uphill; this is an indoor adaptation at %FTP targets.</description>
     <sportType>bike</sportType>
     <tags />
     <workout>
@@ -25,22 +25,9 @@
             <textevent timeoffset="480" duration="30" message="Stay seated for every interval. Coach Neal Henderson's reason: seated riding puts less compression on your joints." />
             <textevent timeoffset="600" duration="20" message="If your knees ache at any point during an interval, stop the interval. Don't push through knee discomfort." />
             <textevent timeoffset="720" duration="30" message="Tired today? Lower the workout intensity. The study did something similar: on mornings when a rider's heart-rate variability was low, that day's HIIT was ridden much easier." />
-            <textevent timeoffset="840" duration="20" message="Two short openers at normal cadence first, then the main set." />
+            <textevent timeoffset="780" duration="25" message="In ERG mode, just drop to 60-70 rpm when the interval starts. The trainer holds ~120% FTP." />
+            <textevent timeoffset="870" message="30 seconds. First interval. STAY SEATED throughout." />
         </Warmup>
-
-        <SteadyState Duration="30" Power="1.10">
-            <textevent timeoffset="0" message="Opener 1. Normal cadence." />
-        </SteadyState>
-        <SteadyState Duration="120" Power="0.55">
-            <textevent timeoffset="0" message="Easy spin. Second opener coming." />
-        </SteadyState>
-        <SteadyState Duration="30" Power="1.10">
-            <textevent timeoffset="0" message="Opener 2." />
-        </SteadyState>
-        <SteadyState Duration="120" Power="0.55">
-            <textevent timeoffset="0" duration="25" message="Last easy spin before the main set. In ERG mode, just drop to 60-70 rpm when the interval starts. The trainer holds ~120% FTP." />
-            <textevent timeoffset="90" message="30 seconds. First interval. STAY SEATED throughout." />
-        </SteadyState>
 
         <SteadyState Duration="240" Power="1.20" Cadence="65">
             <textevent timeoffset="0" message="STAY SEATED. 60-70 rpm. ~120% FTP. GO." />

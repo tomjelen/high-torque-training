@@ -29,8 +29,8 @@ How it should feel: controlled, steady, below your threshold. Heavy legs are nor
 |---|---|---|---|---|---|
 | 1–2 | [Torque Endurance 3×8](/workouts/High%20Torque%20-%20Library/TE_3x8_95pct.zwo) | 3×8 min @ 95% FTP, 8 min easy spin | 60–70 rpm | ~65 min | EVOQ / Housler (scaled: 3 reps instead of 4); rest = rep has no source for this session; Wakefield and CTS (Rutberg) use it |
 | 3–4 | [Threshold 5×5](/workouts/High%20Torque%20-%20Library/Threshold_5x5_95pct.zwo) | 5×5 min @ 95% FTP, 2:30 easy spin | 50–60 rpm | ~60 min | Henderson (5×5 @ 95%); 2:30 calculated from Henderson's half-time rule |
-| 5–6 | [TorqueMax](/workouts/High%20Torque%20-%20Library/TorqueMax_110pct.zwo) | 6×2.5 min @ 110% FTP, 4 min easy spin | 50–60 rpm | ~70 min | EVOQ (Bobo): 6×2–3 min @ 105–110%; no source picks 2.5 min or 110%, or gives the 4-min recovery |
-| 7–8 | [HIIT 4×4](/workouts/High%20Torque%20-%20Library/HIIT_4x4_120pct.zwo) | 4×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~75 min | Hebisz 2024 (4×4, 60–70 rpm, 8-min active rest); ~120% and ~65% are estimated from the paper |
+| 5–6 | [TorqueMax](/workouts/High%20Torque%20-%20Library/TorqueMax_110pct.zwo) | 6×2.5 min @ 110% FTP, 4 min easy spin | 50–60 rpm | ~65 min | EVOQ (Bobo): 6×2–3 min @ 105–110%; no source picks 2.5 min or 110%, or gives the 4-min recovery |
+| 7–8 | [HIIT 4×4](/workouts/High%20Torque%20-%20Library/HIIT_4x4_120pct.zwo) | 4×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~70 min | Hebisz 2024 (4×4, 60–70 rpm, 8-min active rest); ~120% and ~65% are estimated from the paper |
 
 Wherever a row says "easy spin", it is 50% FTP (no source gives a recovery %FTP for these sessions). HIIT recovers at ~65%, estimated from the study's "similar to VT1".
 
@@ -82,10 +82,10 @@ Choose one (the sources are in the research document):
 | [Torque Endurance 4×8](/workouts/High%20Torque%20-%20Library/TE_4x8_95pct.zwo) | 4×8 min @ 95% FTP, 8 min easy spin | 60–70 rpm | ~80 min | EVOQ / Housler; rest = rep has no source for this session (Wakefield and CTS use it) |
 | [Torque Endurance 3×15](/workouts/High%20Torque%20-%20Library/TE_3x15_90pct.zwo) | 3×15 min @ 90% FTP, 15 min easy spin | 50–60 rpm | ~100 min | EVOQ / Housler; 90% is the floor of Housler's 90–105% (no source picks the point); rest = rep has no source for this session (Wakefield and CTS use it) |
 | [Threshold 5×5](/workouts/High%20Torque%20-%20Library/Threshold_5x5_95pct.zwo) | 5×5 min @ 95% FTP, 2:30 easy spin | 50–60 rpm | ~60 min | Henderson; 2:30 calculated from his half-time rule |
-| [TorqueMax](/workouts/High%20Torque%20-%20Library/TorqueMax_110pct.zwo) | 6×2.5 min @ 110% FTP, 4 min easy spin | 50–60 rpm | ~70 min | EVOQ (Bobo): 6×2–3 min @ 105–110%; no source picks 2.5 min or 110%, or gives the 4-min recovery |
+| [TorqueMax](/workouts/High%20Torque%20-%20Library/TorqueMax_110pct.zwo) | 6×2.5 min @ 110% FTP, 4 min easy spin | 50–60 rpm | ~65 min | EVOQ (Bobo): 6×2–3 min @ 105–110%; no source picks 2.5 min or 110%, or gives the 4-min recovery |
 | [Rüegg VO2max + Sprint](/workouts/High%20Torque%20-%20Library/Ruegg_VO2max_Sprint.zwo) | 3×(5 min @ 110% FTP + 1 min max effort in a lighter gear), 10 min easy between | 50–60 rpm (sprint at free cadence) | ~70 min | EF Pro Cycling (Noemi Rüegg's session; progression advice: Peter Schep) (scaled: shorter warm-up and cool-down for Zwift) |
-| [HIIT 4×4](/workouts/High%20Torque%20-%20Library/HIIT_4x4_120pct.zwo) | 4×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~75 min | Hebisz 2024; ~120% and ~65% are estimated from the paper |
-| [HIIT 6×4](/workouts/High%20Torque%20-%20Library/HIIT_6x4_120pct.zwo) | 6×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~100 min | Hebisz 2024 (weeks 5–8 volume); ~120% and ~65% are estimated from the paper |
+| [HIIT 4×4](/workouts/High%20Torque%20-%20Library/HIIT_4x4_120pct.zwo) | 4×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~70 min | Hebisz 2024; ~120% and ~65% are estimated from the paper |
+| [HIIT 6×4](/workouts/High%20Torque%20-%20Library/HIIT_6x4_120pct.zwo) | 6×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~95 min | Hebisz 2024 (weeks 5–8 volume); ~120% and ~65% are estimated from the paper |
 | [SIT (2 sets)](/workouts/High%20Torque%20-%20Library/SIT_2sets.zwo) | 2×(4×30 s max), 90 s @ ~65% between sprints, 25 min @ ~65% between sets | 50–60 rpm | ~75 min | Hebisz 2024 (weeks 1–4 volume); ~65% between sprints is estimated from the paper; using it for the set break too has no source |
 | [SIT (3 sets)](/workouts/High%20Torque%20-%20Library/SIT_3sets.zwo) | 3×(4×30 s max), same recoveries | 50–60 rpm | ~105 min | Hebisz 2024 (weeks 5–8 volume); ~65% between sprints is estimated from the paper; using it for the set break too has no source |
 
@@ -105,10 +105,10 @@ Machine-readable list of every `.zwo` file. Paths are relative to `workouts/`. D
 | Torque Endurance 4×8 | `High Torque - Library/TE_4x8_95pct.zwo` | 80 |
 | Torque Endurance 3×15 | `High Torque - Library/TE_3x15_90pct.zwo` | 100 |
 | Threshold 5×5 | `High Torque - Library/Threshold_5x5_95pct.zwo` | 60 |
-| TorqueMax | `High Torque - Library/TorqueMax_110pct.zwo` | 70 |
+| TorqueMax | `High Torque - Library/TorqueMax_110pct.zwo` | 65 |
 | Rüegg VO2max + Sprint | `High Torque - Library/Ruegg_VO2max_Sprint.zwo` | 70 |
-| HIIT 4×4 | `High Torque - Library/HIIT_4x4_120pct.zwo` | 75 |
-| HIIT 6×4 | `High Torque - Library/HIIT_6x4_120pct.zwo` | 100 |
+| HIIT 4×4 | `High Torque - Library/HIIT_4x4_120pct.zwo` | 70 |
+| HIIT 6×4 | `High Torque - Library/HIIT_6x4_120pct.zwo` | 95 |
 | SIT (2 sets) | `High Torque - Library/SIT_2sets.zwo` | 75 |
 | SIT (3 sets) | `High Torque - Library/SIT_3sets.zwo` | 105 |
 
