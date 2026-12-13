@@ -184,7 +184,7 @@ function renderBody(id: string) {
           <p>The honest summary of the studies below:</p>
           <ul>
             <li>
-              <strong>High intensity at low cadence</strong> has one small positive trial of this format (Hebisz 2024), and an older, smaller trial of low-cadence sprints mixed with jumps points the same way (Paton 2009, abstract only).
+              <strong>High intensity at low cadence</strong> has one small positive trial against free cadence (Hebisz 2024), and an older, smaller trial of low-cadence sprints mixed with jumps points the same way (Paton 2009, abstract only).
             </li>
             <li>
               <strong>Near-maximal force efforts</strong> have two positive trials for strength and sprint power from one research group (Barranco-Gil
@@ -420,7 +420,7 @@ function renderBody(id: string) {
 
           <h4>Paton 2009: low-cadence sprints, an older and smaller trial</h4>
           <p>
-            18 road cyclists, 4 weeks. Both groups replaced part of their usual training with eight 30-minute sessions: sets of explosive single-leg jumps alternating with sets of high-intensity sprints on an ergometer, at 60–70 rpm or at 110–120 rpm. The low-cadence group improved more than the high-cadence group: by 2.5% in 60-second mean power, 3.6% in peak power in an incremental test and 7.0% in power at 4 mM lactate. Only the last is clear of zero within the study's 90% confidence limits (±4.8%, ±3.7% and ±5.9%). The authors conclude that low cadence is &quot;probably more effective&quot;. The comparison was 110–120 rpm, not free cadence; jumps were part of every session; and the sessions replaced training rather than adding to it. No library workout uses this format. In short: <strong>a small trial pointing the same way as Hebisz, with wide margins.</strong>
+            18 road cyclists, 4 weeks. Both groups replaced part of their usual training with eight 30-minute sessions: sets of explosive single-leg jumps alternating with sets of high-intensity sprints on an ergometer, at 60–70 rpm or at 110–120 rpm. The low-cadence group improved more than the high-cadence group: by 2.5% in 60-second mean power, 3.6% in peak power in an incremental test and 7.0% in power at 4 mM lactate. Only the last is clear of zero within the study's 90% confidence limits (±4.8%, ±3.7% and ±5.9%). The authors conclude that low cadence is &quot;probably more effective&quot;. The comparison was 110–120 rpm, not free cadence; jumps were part of every session; and the sessions replaced training rather than adding to it. No library workout includes the jumps; the nearest is the SIT session (Hebisz). In short: <strong>a small trial pointing the same way as Hebisz, with wide margins.</strong>
             <Cite sourceKey="paton2009" />
           </p>
         </>
@@ -660,7 +660,7 @@ function renderBody(id: string) {
               <Cite sourceKey="wakefieldS2S" />
             </li>
             <li>
-              <strong>A similar shape elsewhere (media relay).</strong> The Roadman Cycling Podcast (host Anthony Walsh) describes a similar first four weeks: 65 rpm with three 4-minute efforts and 4-minute recoveries in weeks 1–2, then 55–60 rpm, four efforts and about 7/10 in weeks 3–4, twice a week. I don't use it as a source: each number above traces to the coaches named.
+              <strong>A similar shape elsewhere (media relay).</strong> The Roadman Cycling Podcast (host Anthony Walsh) describes a similar first four weeks: 65 rpm with three 4-minute efforts and 4-minute recoveries in weeks 1–2, then 55–60 rpm, four efforts and about 7/10 in weeks 3–4, twice a week (the adaptation has four efforts in weeks 1–2 and is ridden once a week). The podcast presents its sessions as drawn from Wakefield's episode. I don't use it as a source: each number above traces to the coaches named.
               <Cite sourceKey="roadman" />
             </li>
             <li>
