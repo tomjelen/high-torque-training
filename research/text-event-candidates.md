@@ -29,7 +29,7 @@ From the text-event review of 2026-11-05. Starred ones fit best.
 
 | # | Message | Research-doc section | Label | Fits | Status |
 |---|---|---|---|---|---|
-| 2 ★ | "Zone 2 at low cadence puts less force on the pedal than normal riding at FTP: about 23-25 Nm vs 26.5 Nm at 250 W FTP (my arithmetic). Hence 80%." | Intensity floor | mine | Adaptation weeks 3–4, rest 3 | proposed |
+| 2 ★ | "Zone 2 at low cadence puts less force on the pedal than normal riding at FTP: about 23-25 Nm vs 26.5 Nm at 250 W FTP (my arithmetic). Hence 80%." **Wrong (evidence review W1, 2026-12-13): true only for the old 65%-FTP sessions; at the top of Zone 2 (75% FTP) and 50–60 rpm it is 30–36 Nm, more than FTP at 90 rpm. Removed from the research document.** | Intensity floor | mine | Adaptation weeks 3–4, rest 3 | proposed |
 | 3 | "John Wakefield on rest: 'if I do four minutes, I like a four-minute rest' (machine transcript)." | Source prescription reference › Wakefield | machine transcript | Adaptation weeks 3–4, rest 2 | proposed |
 | 4 ★ | "CTS (Jim Rutberg, written): 'Recovery between intervals should be equal to the duration of the efforts.' That's why I rest as long as the rep." | Source prescription reference › CTS | written | TE 4×8 rest 3, or TE 3×15 rest 2 | proposed |
 | 5 ★ | "Fact: in a small 4-week trial, six 5-min bouts at threshold, 60 rpm uphill, was the only group to improve uphill and on the flat (Nimmerichter 2012, abstract only). Tentative." | Nimmerichter 2012 | abstract only | Threshold 5×5, rest 4 | proposed |

@@ -158,7 +158,8 @@ function renderBody(id: string) {
             <Cite sourceKey="wakefieldS2S" />
           </p>
           <p>
-            Torque figures on this page assume a 250 W FTP and the middle of the cadence range.
+            Torque figures on this page assume a 250 W FTP and the middle of the cadence range. They are averages over
+            a pedal revolution at the target power; within each stroke the force peaks well above them.
           </p>
           <p>
             <strong>Fibre recruitment (indirect evidence).</strong> In eight men riding 30 min at ~85% of aerobic
@@ -383,8 +384,9 @@ function renderBody(id: string) {
             22 well-trained veteran cyclists (mean age ~47), 12 weeks (full text read). The low-cadence group added 5 ×
             6 min at 40 rpm at 73–82% of max heart rate twice a week: no significant effect on any measure. The
             comparison group added 90 min a week at free cadence and the same intensity, and improved. 40 rpm is below
-            this site's 50-rpm floor, intensity was set by heart rate, and the comparison group did extra training, so
-            it is not a clean "moderate intensity doesn't work" result.
+            this site's 50-rpm floor, intensity was set by heart rate, no group trained without adding anything, and the
+            comparison group spent more time at the target heart rate (90 min a week against 60 min of 40-rpm
+            intervals), so it is not a clean "moderate intensity doesn't work" result.
             <Cite sourceKey="kristoffersen2014" />
           </p>
         </>
@@ -414,8 +416,8 @@ function renderBody(id: string) {
             </li>
           </ul>
           <p>
-            So every session in the plan is at 80% FTP or above. Why not start with Zone 2 low-cadence riding? It puts
-            less force on the pedals than ordinary riding at FTP and 90 rpm (about 23–25 Nm vs 26.5 Nm, calculated), and EVOQ and CTS both say to go harder than zone 2.
+            So every session in the plan is at 80% FTP or above. Why not start with Zone 2 low-cadence riding? EVOQ
+            and CTS both say to go harder than zone 2. No trial has tested where the floor lies.
           </p>
         </>
       )
@@ -601,7 +603,7 @@ function renderBody(id: string) {
               Wakefield rates his written session 7/10, so it isn't meant to feel easy (read from his 7/10; he doesn't say it in these words).
             </li>
             <li>
-              Peak torque: 30.6 Nm in weeks 1–2 (80% at 62.5 rpm), 34.7 Nm in weeks 3–4 (80% at 55 rpm; 40.6 Nm at
+              Torque in the hardest intervals: 30.6 Nm in weeks 1–2 (80% at 62.5 rpm), 34.7 Nm in weeks 3–4 (80% at 55 rpm; 40.6 Nm at
               85% and 50 rpm). Calculated at 250 W FTP.
             </li>
           </ul>
@@ -614,8 +616,8 @@ function renderBody(id: string) {
               <Cite sourceKey="housler" /> I start with one rep fewer (scaled: 3 reps instead of 4), same intensity.
               Why: 4 × 8 would double the time under load in one step (16 → 32 min) while power rises from 80% to 95%. 3 × 8 = 24 min of work, between CTS's ~20 min (beginner) and ~30 min (intermediate) time at
               intensity, and CTS says to progress "by adding intervals" (Rutberg, written).
-              <Cite sourceKey="ctsRutberg" /> Wakefield's ten-minute intervals start at three reps ("between three
-              and five repetitions"). Peak torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
+              <Cite sourceKey="ctsRutberg" /> Wakefield typically uses three to five reps for his ten-minute
+              intervals ("between three and five repetitions"), so three reps is the low end of his range. Torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
               time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast;
               Bobo didn't coin it.<Cite sourceKey="evoqPodcast" />
             </li>
@@ -625,19 +627,19 @@ function renderBody(id: string) {
               another passage he gives threshold efforts of 3–6 min at 50–60 rpm "with typically about half time
               recovery". Half of 5 min is 2:30: Henderson's half-time rule, applied by me.
               <Cite sourceKey="henderson" /> EVOQ's written progression for its 5 × 5 staple ("increase power up to
-              threshold") also supports 95%.<Cite sourceKey="evoq" /> Peak torque ~41 Nm.
+              threshold") also supports 95%.<Cite sourceKey="evoq" /> Torque ~41 Nm.
             </li>
             <li>
               <strong>Build weeks 5–6, TorqueMax.</strong> EVOQ (Bobo, written): "around 2-3 minutes at 105-110% of FTP and
               around 50-60 rpm", "starting with six repetitions and working up to eight". EVOQ warns: "There is an
               increased risk of injury with these intervals", so do the lower-intensity torque intervals first.
               TorqueMax is EVOQ's extension of the Hebisz study to a new format; <strong>no study has tested
-              it.</strong> "TorqueMax" is EVOQ's term ("we have dubbed"). The workout: 6 × 2.5 min at 110% (the top of EVOQ's range) and 55 rpm (inside it; no source picks the point), 4 min recovery (no source). Peak torque ~48 Nm.<Cite sourceKey="evoq" />
+              it.</strong> "TorqueMax" is EVOQ's term ("we have dubbed"). The workout: 6 × 2.5 min at 110% (the top of EVOQ's range) and 55 rpm (inside it; no source picks the point), 4 min recovery (no source). Torque ~48 Nm.<Cite sourceKey="evoq" />
             </li>
             <li>
               <strong>Build weeks 7–8, HIIT 4 × 4.</strong> The Hebisz HIIT session at its weeks 1–4 volume: 4 × 4 min at
               60–70 rpm, 8 min active rest. At ~120% FTP (estimated, see above) it is much harder on the lungs.
-              Peak torque depends on cadence: ~41–48 Nm at 70–60 rpm (~44 Nm at 65 rpm). Ridden indoors at a %FTP
+              Torque depends on cadence: ~41–48 Nm at 70–60 rpm (~44 Nm at 65 rpm). Ridden indoors at a %FTP
               target, not outdoors uphill as in the study.<Cite sourceKey="hebisz2024" />
             </li>
           </ul>
@@ -673,7 +675,7 @@ function renderBody(id: string) {
           </ul>
           <p>The two-weeks-per-session arrangement and the week counts have no source.</p>
           <p>
-            <strong>How the load steps up</strong> (calculated, 250 W FTP): peak torque per stroke goes 30.6 → 34.7
+            <strong>How the load steps up</strong> (calculated, 250 W FTP): torque in each session's hardest intervals goes 30.6 → 34.7
             → 34.9 → 41.2 → 47.7 → 44.1 Nm (+13%, 0%, +18%, +16%, −8%). A rough load number (no source): torque per stroke × minutes at that torque. It goes ≈ 490 → 555 → 840 → 1,030 → 715 → 705. Build weeks 1–2 are the biggest jump, which is why Torque Endurance is
             scaled to 3 reps there.
           </p>
@@ -949,7 +951,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'Zone 2 low-cadence work is too easy to count',
-    'Medium: EVOQ (written), CTS (Pulford, video), calculated torque; no trial',
+    'Medium: EVOQ (written), CTS (Pulford, video); no trial',
   ],
   [
     'Torque intervals are not strength training',
