@@ -205,6 +205,7 @@ This is the main practical concern.
 - **Weeks 1–2** rest on John Wakefield (That Triathlon Show #465): riders new to torque work start "at 60–65 rpm", do "four repetitions of four minutes each" the first time, take "equal rest", and stay "below threshold". Wakefield gives no %FTP. 80% sits inside Henderson's 75–85% and Schep's 80–85%; no source picks the point. Peter Schep's written entry session ("Begin with strength training sessions at 60 rpms at 80 to 85% of your FTP for 15 minutes") is almost the same session: the strongest single anchor for weeks 1–2.
 - **Weeks 3–4** lower the cadence to 50–60 rpm, Henderson's cadence for riders just starting (tempo efforts of 3–5 min at 75–85% of threshold, 3–4 min recovery, about 20 min of work).
 - **Wakefield's written version differs.** His Science to Sport article (2026) has a 3-week Phase 1 at 55–60 rpm, 5 × 4 min or 3 × 10 min, 8 min rest, RPE 7/10, ~90 min with a 30-min warm-up and cool-down, on a 6%+ climb. My weeks 1–2 follow his podcast, not the article.
+- **A similar shape elsewhere (media relay).** The Roadman Cycling Podcast (host Anthony Walsh) describes a similar first four weeks: 65 rpm with three 4-minute efforts and 4-minute recoveries in weeks 1–2, then 55–60 rpm, four efforts and about 7/10 in weeks 3–4, twice a week. I don't use it as a source: each number above traces to the coaches named.
 - **How it should feel:** controlled, steady, below your threshold. Heavy legs are normal. Wakefield rates his written session 7/10, so it isn't meant to feel easy (read from his 7/10; he doesn't say it in these words).
 - Torque in the hardest intervals: 30.6 Nm in weeks 1–2 (80% at 62.5 rpm), 34.7 Nm in weeks 3–4 (80% at 55 rpm; 40.6 Nm at 85% and 50 rpm). Calculated at 250 W FTP.
 
@@ -362,7 +363,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 
 ### Media relay
 
-- **Roadman Cycling Podcast** (host Anthony Walsh): an eight-week progression, twice a week; "push down towards that 50 rpm if your joints feel good". The nearest source for my move-on rule only. It is also the podcast that got this site started.
+- **Roadman Cycling Podcast** (host Anthony Walsh): an eight-week progression, twice a week; "push down towards that 50 rpm if your joints feel good". The nearest source for my move-on rule; its first four weeks resemble the adaptation, but it is not a source for any number. It is also the podcast that got this site started.
 - **Knowledge is Watt #58** (newsletter commentary on Hebisz 2024): background reading only. The HIIT intensity is estimated from the paper itself; the pedal-force and benefit questions are answered from Barranco-Gil 2024 and Hansen & Rønnestad 2017.
 
 ---

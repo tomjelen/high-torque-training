@@ -654,6 +654,10 @@ function renderBody(id: string) {
               <Cite sourceKey="wakefieldS2S" />
             </li>
             <li>
+              <strong>A similar shape elsewhere (media relay).</strong> The Roadman Cycling Podcast (host Anthony Walsh) describes a similar first four weeks: 65 rpm with three 4-minute efforts and 4-minute recoveries in weeks 1–2, then 55–60 rpm, four efforts and about 7/10 in weeks 3–4, twice a week. I don't use it as a source: each number above traces to the coaches named.
+              <Cite sourceKey="roadman" />
+            </li>
+            <li>
               <strong>How it should feel:</strong> controlled, steady, below your threshold. Heavy legs are normal.
               Wakefield rates his written session 7/10, so it isn't meant to feel easy (read from his 7/10; he doesn't say it in these words).
             </li>
@@ -945,7 +949,8 @@ function renderBody(id: string) {
           <ul>
             <li>
               <strong>Roadman Cycling Podcast</strong>: the episode that got this site started, and the nearest source
-              for the move-on rule only.<Cite sourceKey="roadman" />
+              for the move-on rule. Its first four weeks resemble the adaptation, but it is not a source for any
+              number.<Cite sourceKey="roadman" />
             </li>
           </ul>
         </>
