@@ -47,12 +47,12 @@ const html = `<!doctype html>
     margin: 0;
   }
   .tagline {
-    font-size: 36px;
+    font-size: 32px;
     font-weight: 400;
     line-height: 1.3;
     color: #B8BCC4;
     margin-top: 24px;
-    max-width: 900px;
+    max-width: 1040px;
   }
   .url {
     font-size: 28px;
@@ -86,7 +86,7 @@ const html = `<!doctype html>
   <div>
     <div class="accent"></div>
     <h1 class="title">Grind a big gear.<br/>On purpose.</h1>
-    <p class="tagline">Free Zwift training plan for high-torque cycling — research-backed.</p>
+    <p class="tagline">Free Zwift training plan for high-torque cycling. From studies and established coaches, every source named. Not opinion.</p>
   </div>
 
   <div class="bottom">

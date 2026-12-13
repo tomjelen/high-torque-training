@@ -21,7 +21,7 @@ interface PageMeta {
 const ROUTE_META: Record<string, PageMeta> = {
   '/': {
     title: HOME_TITLE,
-    description: "Free Zwift training plan for high torque, low-cadence cycling — research-backed workouts: an 8-week build, with a 4-week adaptation first if you're new to it.",
+    description: 'Free Zwift training plan for high torque, low-cadence cycling: an 8-week build. From studies and established coaches, every source named. Not opinion.',
     lastmod: HOME_LAST_UPDATED,
   },
   '/library': {
