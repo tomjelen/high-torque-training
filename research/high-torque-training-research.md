@@ -1,6 +1,6 @@
 # High Torque Training for Cyclists
 
-**A 4-week adaptation and an 8-week build, then your choice**
+**An 8-week torque build, with a 4-week adaptation first if you're new to it, then your choice**
 
 Last reviewed: December 2026
 
@@ -10,7 +10,7 @@ Last reviewed: December 2026
 
 A cyclist doing ~10 hours/week of mixed Zwift and outdoor training: fit, consistent, used to structured intervals. Not a beginner, but not a full-time athlete either.
 
-This document explains **why** the training works and where each number comes from. The workout library (/content/workouts.md) says **what** to ride. The program is two plans, one torque session a week: a 4-week adaptation, then an 8-week build. After that you choose: maintain, keep going, or stop for a while.
+This document explains **why** the training works and where each number comes from. The workout library (/content/workouts.md) says **what** to ride. The program is an 8-week build, one torque session a week: four seated sessions, two weeks each, stepping up from 95% to ~120% FTP at 50–70 rpm. If you are new to torque work, ride the 4-week adaptation at 80% FTP first. After that you choose: maintain, keep going, or stop for a while.
 
 ---
 
@@ -171,7 +171,7 @@ This is the main practical concern.
 
 ## The plan: adaptation and build
 
-**One torque session a week.** All other rides at normal cadence. Each session is ridden twice (two weeks), then you move on if the move-on rule says yes. Progress counts sessions done, not calendar weeks. **The arrangement (a 4-week adaptation and an 8-week build, in two-week blocks, one session a week) is mine.** Week numbers restart at 1 in each plan. The order comes from the coaches (see "Why this order").
+**One torque session a week.** All other rides at normal cadence. Each session is ridden twice (two weeks), then you move on if the move-on rule says yes. Progress counts sessions done, not calendar weeks. **The arrangement (an 8-week build, a 4-week adaptation before it for riders new to torque work, in two-week blocks, one session a week) is mine.** Week numbers restart at 1 in each plan. The order comes from the coaches (see "Why this order").
 
 | Weeks | Session | Source | How solid |
 |---|---|---|---|
@@ -187,6 +187,8 @@ This is the main practical concern.
 ### Adaptation (4 weeks)
 
 **Goal:** get the knees, tendons and legs used to low-cadence force at a controlled, below-threshold effort before the build sessions.
+
+**Who rides it (mine).** Riders new to torque work. The coaches' entry sessions are for them: Wakefield's riders "new to torque work", Henderson's efforts for riders just starting, Schep's "Begin with". If you already ride seated low-cadence intervals and your knees are fine with them, you can start at the build. No source says who can skip an entry phase; where I draw that line is mine.
 
 - **Weeks 1–2** rest on John Wakefield (That Triathlon Show #465): riders new to torque work start "at 60–65 rpm", do "four repetitions of four minutes each" the first time, take "equal rest", and stay "below threshold". Wakefield gives no %FTP. 80% is my pick inside Henderson's 75–85% and Schep's 80–85%. Peter Schep's written entry session ("Begin with strength training sessions at 60 rpms at 80 to 85% of your FTP for 15 minutes") is almost the same session: the strongest single anchor for weeks 1–2.
 - **Weeks 3–4** lower the cadence to 50–60 rpm, Henderson's cadence for riders just starting (tempo efforts of 3–5 min at 75–85% of threshold, 3–4 min recovery, about 20 min of work).
@@ -368,6 +370,7 @@ How solid each claim is, and what would change it.
 | Knee load rises at low cadence | Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only), Johnston 2017 review of small studies; 50–60 rpm is my extrapolation; Hebisz 2024 did not monitor injuries | Knee-force or injury data at 50–60 rpm |
 | Seated only | Henderson: seated, for less joint compression; making it a rule for every interval is mine | Evidence that standing low-cadence work is as safe and as useful |
 | The 4-week adaptation is enough | Low: my arrangement of coach sessions (Wakefield, Henderson, Schep) | Injury data from structured torque programs; a study of gradual vs fast introduction |
+| Riders used to torque work can start at the build | Low: mine (the coaches' entry sessions are for riders new to torque work; none says who can skip one) | A coach source on when to skip an entry phase; knee reports from riders who started at the build |
 | The build order (moderate → threshold → above threshold) | Medium: Schep and EVOQ (written), Henderson for sustained efforts (podcast), CTS/Pulford (video) | Coach sources that order it differently, or a study |
 | Two weeks per workout, and the move-on rule | Low: mine | Rider feedback; a coach source that gives block lengths |
 | HIIT at ~120% FTP | Low: my estimate from the paper's Table 2 (FTP ≈ VT2 assumed) | A study or coach that maps Pmax from a 3-min step test to FTP |

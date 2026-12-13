@@ -2,7 +2,7 @@
 
 > https://high-torque.jelen.dk
 
-A free Zwift training plan (a 4-week adaptation, then an 8-week build) and workout library (.zwo files) for high-torque cycling: seated, low-cadence intervals at meaningful power. Every session traces to named studies or coaches (Hebisz & Hebisz 2024; EVOQ.BIKE; EF Pro Cycling; Neal Henderson), scaled for recreational-competitive cyclists doing ~10 hours/week. The 4-week adaptation is a labelled composite of coaches' advice (John Wakefield, Neal Henderson, Peter Schep). Where a value is the author's own choice (Tom Jelen, a cyclist, not a coach), the documents label it "mine" ("my choice", "my estimate", "my reading").
+A free Zwift training plan (an 8-week build, with a 4-week adaptation first for riders new to torque work) and workout library (.zwo files) for high-torque cycling: seated, low-cadence intervals at meaningful power. Every session traces to named studies or coaches (Hebisz & Hebisz 2024; EVOQ.BIKE; EF Pro Cycling; Neal Henderson), scaled for recreational-competitive cyclists doing ~10 hours/week. The 4-week adaptation is a labelled composite of coaches' advice (John Wakefield, Neal Henderson, Peter Schep). Where a value is the author's own choice (Tom Jelen, a cyclist, not a coach), the documents label it "mine" ("my choice", "my estimate", "my reading").
 
 Site and workout files by Tom Jelen. The training protocols belong to the researchers and coaches they are credited to.
 

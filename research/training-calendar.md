@@ -1,6 +1,6 @@
 # High Torque Training — Calendar
 
-A 4-week adaptation, then an 8-week build, one torque session a week, then your choice: maintain, or keep going with free choice from the library.
+An 8-week torque build, one session a week, with a 4-week adaptation first if you are new to torque work, then your choice: maintain, or keep going with free choice from the library.
 
 This calendar is the source of truth for **what** to ride: which workouts exist, their parameters and durations. See `high-torque-training-research.md` for **why**, and for the source behind every number. Durations are each file's total ride time, rounded to the nearest 5 minutes.
 
@@ -10,7 +10,7 @@ All low-cadence intervals are **seated**. If your knees ache during an interval,
 
 ## The plan: adaptation, then build
 
-Two plans: a 4-week adaptation, then an 8-week build. Week numbers restart at 1 in each.
+Two plans: an 8-week build, and a 4-week adaptation before it if you are new to torque work. If you already ride seated low-cadence intervals and your knees are fine with them, you can start at the build (mine; see the research document's "Who rides it"). Week numbers restart at 1 in each.
 
 **One torque session a week.** All other rides at normal cadence. Each session is ridden in two consecutive weeks. Progress counts sessions done, not calendar weeks. The two-weeks-per-session arrangement is mine; the order comes from the coaches (Schep, EVOQ, Henderson for sustained efforts, CTS).
 

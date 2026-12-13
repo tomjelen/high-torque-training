@@ -36,8 +36,8 @@ export default function RationalePage({ lastReviewed }: { lastReviewed: string }
         <header className="mb-6">
           <h1 className="text-2xl sm:text-3xl font-normal text-neutral-900 m-0 mb-1">The Science and Rationale</h1>
           <p className="text-neutral-600 m-0">
-            A 4-week adaptation and an 8-week build, then your choice. Why the workouts are built the way they are, where
-            each number comes from, and how solid the evidence is.
+            An 8-week torque build, with a 4-week adaptation first if you're new to it, then your choice. Why the
+            workouts are built the way they are, where each number comes from, and how solid the evidence is.
           </p>
           <dl className="flex flex-wrap gap-x-8 gap-y-2 mt-3 mb-0 pb-4 border-b-2 border-neutral-800 text-sm">
             <div>
@@ -94,9 +94,10 @@ function renderBody(id: string) {
           </p>
           <p>
             This page explains <strong>why</strong> the training works and where each number comes from. The
-            workout library says <strong>what</strong> to ride. The program is two plans, one torque session a week: a
-            4-week adaptation, then an 8-week build. After that you choose: maintain, keep going, or stop for a
-            while.
+            workout library says <strong>what</strong> to ride. The program is an 8-week build, one torque session a
+            week: four seated sessions, two weeks each, stepping up from 95% to ~120% FTP at 50–70 rpm. If you are
+            new to torque work, ride the 4-week adaptation at 80% FTP first. After that you choose: maintain, keep
+            going, or stop for a while.
           </p>
         </>
       )
@@ -515,7 +516,7 @@ function renderBody(id: string) {
           <p>
             <strong>One torque session a week.</strong> All other rides at normal cadence. Each session is ridden twice
             (two weeks), then you move on if the move-on rule says yes. Progress counts sessions done, not calendar
-            weeks. <strong>The arrangement (a 4-week adaptation and an 8-week build, in two-week blocks, one session a week) is mine.</strong> Week numbers restart at 1 in each plan. The order
+            weeks. <strong>The arrangement (an 8-week build, a 4-week adaptation before it for riders new to torque work, in two-week blocks, one session a week) is mine.</strong> Week numbers restart at 1 in each plan. The order
             comes from the coaches (see "Why this order").
           </p>
           <div className="table-scroll" role="region" aria-label="The plan: adaptation and build" tabIndex={0}>
@@ -575,6 +576,12 @@ function renderBody(id: string) {
           <p>
             <strong>Goal:</strong> get the knees, tendons and legs used to low-cadence force at a controlled,
             below-threshold effort before the build sessions.
+          </p>
+          <p>
+            <strong>Who rides it (mine).</strong> Riders new to torque work. The coaches' entry sessions are for them:
+            Wakefield's riders "new to torque work", Henderson's efforts for riders just starting, Schep's "Begin
+            with". If you already ride seated low-cadence intervals and your knees are fine with them, you can start at
+            the build. No source says who can skip an entry phase; where I draw that line is mine.
           </p>
           <ul>
             <li>
@@ -988,6 +995,11 @@ const CONFIDENCE_ROWS: [string, string, string][] = [
     'The 4-week adaptation is enough',
     'Low: my arrangement of coach sessions (Wakefield, Henderson, Schep)',
     'Injury data from structured torque programs; a study of gradual vs fast introduction',
+  ],
+  [
+    'Riders used to torque work can start at the build',
+    "Low: mine (the coaches' entry sessions are for riders new to torque work; none says who can skip one)",
+    'A coach source on when to skip an entry phase; knee reports from riders who started at the build',
   ],
   [
     'The build order (moderate → threshold → above threshold)',
