@@ -660,7 +660,7 @@ function renderBody(id: string) {
               <Cite sourceKey="wakefieldS2S" />
             </li>
             <li>
-              <strong>A similar shape elsewhere (media relay).</strong> The Roadman Cycling Podcast (host Anthony Walsh) describes a similar first four weeks: 65 rpm with three 4-minute efforts and 4-minute recoveries in weeks 1–2, then 55–60 rpm, four efforts and about 7/10 in weeks 3–4, twice a week (the adaptation has four efforts in weeks 1–2 and is ridden once a week). The podcast credits its two interval formats (4-minute and 10-minute efforts) to Wakefield's episode; the week-by-week progression is its own. I don't use it as a source: each number above traces to the coaches named.
+              <strong>A similar shape elsewhere (media relay).</strong> The Roadman Cycling Podcast (host Anthony Walsh) describes a similar first four weeks: 65 rpm with three 4-minute efforts and 4-minute recoveries in weeks 1–2, then 55–60 rpm, four efforts and about 7/10 in weeks 3–4, twice a week (the adaptation has four efforts in weeks 1–2 and is ridden once a week). The podcast credits its two interval formats (4-minute and 10-minute efforts) to Wakefield's episode; it doesn't credit the week-by-week progression to him. I don't use it as a source: each number above traces to the coaches named.
               <Cite sourceKey="roadman" />
             </li>
             <li>
