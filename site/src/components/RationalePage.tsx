@@ -167,7 +167,7 @@ function renderBody(id: string) {
             small study.<Cite sourceKey="ahlquist1992" />
           </p>
           <p>
-            <strong>How much force, really?</strong> In 11 cyclists measured from easy riding up to maximal aerobic
+            <strong>How much force, really?</strong> In 11 cyclists measured from the first ventilatory threshold (VT1, steady endurance riding) up to maximal aerobic
             power, at free, 40, 60 and 80 rpm and in all-out resisted sprints, the force per pedal stroke rose with
             intensity and with lower cadence, but stayed below 54% of the rider's maximum "for all conditions, even
             during the so-called 'torque training'" (abstract only).<Cite sourceKey="barrancoGil2024" /> Torque
@@ -268,8 +268,8 @@ function renderBody(id: string) {
             (litres of oxygen per minute), not VO2max per kg of body weight.
           </p>
           <p>
-            The difference between the groups was significant for Pmax (η² = 0.18, p = 0.03) and VO2max per kg (η² =
-            0.23, p = 0.02); η² of 0.14 or more is usually called a large effect. In the free-cadence group only
+            The difference between the groups was significant for Pmax (η² = 0.18, p = 0.03), VO2max per kg (η² =
+            0.23, p = 0.02) and maximal ventilation (VEmax; η² = 0.17, p = 0.04), but not for absolute VO2max; η² of 0.14 or more is usually called a large effect. In the free-cadence group only
             absolute VO2max (litres per minute) rose significantly. Gross efficiency did not change in either group.
             VT2 (the second ventilatory threshold, roughly FTP) was only tested within each group.
           </p>
@@ -304,8 +304,8 @@ function renderBody(id: string) {
                 </td>
                 <td>6 × 4 min, same intensity and cadence. ~110 min.</td>
               </tr>
-              <tr><td>3</td><td>Long easy ride</td><td>long, easy</td><td>longer</td></tr>
-              <tr><td>4</td><td>Active rest</td><td>60–80 min at 20% less power than VT1</td><td>same</td></tr>
+              <tr><td>3</td><td>Long easy ride</td><td>~150 min at about VT1 power</td><td>~180 min</td></tr>
+              <tr><td>4</td><td>Active rest</td><td>~60 min at 20% less power than VT1</td><td>~80 min</td></tr>
             </tbody>
           </table>
           </div>
@@ -317,7 +317,7 @@ function renderBody(id: string) {
           <p><strong>Translating the study's intensity to %FTP (estimated).</strong></p>
           <p>
             The study gives HIIT as 90–100% of Pmax, where Pmax came from a test with 3-minute steps rising by 40 W
-            (which gives a lower "max" than a 1-minute ramp test). It gives no FTP. From the study's own baseline
+            (which gives a lower "max" than a 1-minute ramp test; no source). It gives no FTP. From the study's own baseline
             values (Table 2: low-cadence group Pmax 268.8 W, VT2 197.7 W, VT1 129.0 W; free-cadence group 259.8,
             195.7, 128.4 W), 90–100% of Pmax is 1.19–1.36 × VT2. Taking FTP ≈ VT2 (the second ventilatory threshold,
             close to FTP), that is <strong>~120–136% FTP</strong>. The HIIT files use ~120%, the bottom of that range.
@@ -354,9 +354,9 @@ function renderBody(id: string) {
             </li>
           </ul>
           <p>
-            The abstract gives no cadence, %FTP or rep count for either group, so I cannot say which of my sessions
+            The abstract gives no cadence, %FTP or rep count for either group, so I cannot say which of the plan's sessions
             LOW-Load resembles. No library workout uses the near-maximal HIGH-Load format, so de Pablos is not
-            evidence for my SIT sessions.
+            evidence for the SIT sessions.
           </p>
 
           <h4>Nimmerichter 2012: a close cousin of Threshold 5×5</h4>
@@ -791,7 +791,7 @@ function renderBody(id: string) {
           <p>
             <strong>The %FTP numbers are the sources' own.</strong> They are already prescribed at low cadence, so I
             don't lower them further. (On the EVOQ podcast the coaches say low-cadence threshold is
-            "most likely going to be lower" than at normal cadence; the source numbers already allow for that.)
+            "most likely going to be lower" than at normal cadence; I take the source numbers, already set for low cadence, to allow for that; no source.)
             <Cite sourceKey="evoqPodcast" /> HIIT at ~120% is the exception: it is estimated, so it is the most uncertain.
           </p>
           <p>
@@ -926,8 +926,8 @@ function renderBody(id: string) {
 // Verbatim from the research doc's confidence table.
 const CONFIDENCE_ROWS: [string, string][] = [
   [
-    'Low cadence beat free cadence for VO2max and Pmax in HIIT and SIT (Hebisz 2024)',
-    "Low-medium: one small study of young women; the free-cadence group's VO2max-per-kg and Pmax changes were not significant",
+    'Low cadence beat free cadence for VO2max per kg and Pmax in HIIT and SIT (Hebisz 2024)',
+    'Low-medium: one small study of 24 young women; intervals ridden outdoors uphill; every hard session at low cadence; no other trial of this format',
   ],
   [
     'The best evidence is for high intensity at low cadence',
@@ -990,7 +990,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
     'None: no source says what to ride',
   ],
   [
-    'Applies to recreational male riders',
-    'Unknown: Hebisz studied young competitive women; de Pablos well-trained men',
+    'Applies to recreational riders (~10 h/week)',
+    'Unknown: Hebisz studied young competitive women; de Pablos, Nimmerichter and Kristoffersen trained men',
   ],
 ]

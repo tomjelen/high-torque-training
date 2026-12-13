@@ -37,7 +37,7 @@ Torque figures in this document assume a 250 W FTP and the middle of the cadence
 
 **Fibre recruitment (indirect evidence).** In eight men riding 30 min at ~85% of aerobic capacity, fast-twitch (type II) fibres lost more glycogen at 50 rpm than at 100 rpm [Ahlquist 1992, research, abstract only]. That suggests lower cadence at the same effort uses more fast-twitch fibres. It is indirect evidence from one small study.
 
-**How much force, really?** In 11 cyclists measured from easy riding up to maximal aerobic power, at free, 40, 60 and 80 rpm and in all-out resisted sprints, the force per pedal stroke rose with intensity and with lower cadence, but stayed below 54% of the rider's maximum "for all conditions, even during the so-called 'torque training'" [Barranco-Gil 2024, research, abstract only]. Torque intervals put more force on each stroke than normal riding, but they are endurance work, not strength training (see "Torque intervals and the gym" below).
+**How much force, really?** In 11 cyclists measured from the first ventilatory threshold (VT1, steady endurance riding) up to maximal aerobic power, at free, 40, 60 and 80 rpm and in all-out resisted sprints, the force per pedal stroke rose with intensity and with lower cadence, but stayed below 54% of the rider's maximum "for all conditions, even during the so-called 'torque training'" [Barranco-Gil 2024, research, abstract only]. Torque intervals put more force on each stroke than normal riding, but they are endurance work, not strength training (see "Torque intervals and the gym" below).
 
 ---
 
@@ -75,7 +75,7 @@ A 2017 systematic review of seven studies found "no strong evidence for a benefi
 
 Values from Hebisz & Hebisz (2024), Table 2. The often-quoted "+8.7% vs +4.6%" is absolute VO2max (litres of oxygen per minute), not VO2max per kg of body weight.
 
-The difference between the groups was significant for Pmax (η² = 0.18, p = 0.03) and VO2max per kg (η² = 0.23, p = 0.02); η² of 0.14 or more is usually called a large effect. In the free-cadence group only absolute VO2max (litres per minute) rose significantly. Gross efficiency did not change in either group. VT2 (the second ventilatory threshold, roughly FTP) was only tested within each group.
+The difference between the groups was significant for Pmax (η² = 0.18, p = 0.03), VO2max per kg (η² = 0.23, p = 0.02) and maximal ventilation (VEmax; η² = 0.17, p = 0.04), but not for absolute VO2max; η² of 0.14 or more is usually called a large effect. In the free-cadence group only absolute VO2max (litres per minute) rose significantly. Gross efficiency did not change in either group. VT2 (the second ventilatory threshold, roughly FTP) was only tested within each group.
 
 **Limits.** One small study of young women. The paper reports no monitoring of knee pain or injuries. And every hard session was at low cadence for 8 weeks, which is not the same as adding one torque session a week to normal training.
 
@@ -85,14 +85,14 @@ The difference between the groups was significant for Pmax (η² = 0.18, p = 0.0
 |---|---|---|---|
 | 1 | SIT | 8 × 30 s maximal at **50–60 rpm** (2 sets of 4), 90 s active rest "similar to the power at VT1", 25 min between sets "also at low intensity". ~80 min including warm-up. | 12 × 30 s (3 sets of 4), same rests. ~110 min. |
 | 2 | HIIT | 4 × 4 min at 90–100% of Pmax at **60–70 rpm**, 8 min active rest "at an intensity similar to the power achieved at VT1". ~85 min including warm-up. | 6 × 4 min, same intensity and cadence. ~110 min. |
-| 3 | Long easy ride | long, easy | longer |
-| 4 | Active rest | 60–80 min at 20% less power than VT1 | same |
+| 3 | Long easy ride | ~150 min at about VT1 power | ~180 min |
+| 4 | Active rest | ~60 min at 20% less power than VT1 | ~80 min |
 
 SIT is at **50–60 rpm**, HIIT at **60–70 rpm**. They are not interchangeable. The paper gives no reason for the 25-minute break between SIT sets.
 
 #### Translating the study's intensity to %FTP (estimated)
 
-The study gives HIIT as 90–100% of Pmax, where Pmax came from a test with 3-minute steps rising by 40 W (which gives a lower "max" than a 1-minute ramp test). It gives no FTP. From the study's own baseline values (Table 2: low-cadence group Pmax 268.8 W, VT2 197.7 W, VT1 129.0 W; free-cadence group 259.8, 195.7, 128.4 W), 90–100% of Pmax is 1.19–1.36 × VT2. Taking FTP ≈ VT2 (the second ventilatory threshold, close to FTP), that is **~120–136% FTP**. The HIIT files use ~120%, the bottom of that range. FTP is usually at or a little below VT2 (no source), so the estimate errs on the easy side. **It is estimated, and the most uncertain number in the library.**
+The study gives HIIT as 90–100% of Pmax, where Pmax came from a test with 3-minute steps rising by 40 W (which gives a lower "max" than a 1-minute ramp test; no source). It gives no FTP. From the study's own baseline values (Table 2: low-cadence group Pmax 268.8 W, VT2 197.7 W, VT1 129.0 W; free-cadence group 259.8, 195.7, 128.4 W), 90–100% of Pmax is 1.19–1.36 × VT2. Taking FTP ≈ VT2 (the second ventilatory threshold, close to FTP), that is **~120–136% FTP**. The HIIT files use ~120%, the bottom of that range. FTP is usually at or a little below VT2 (no source), so the estimate errs on the easy side. **It is estimated, and the most uncertain number in the library.**
 
 The same arithmetic puts "similar to VT1" at about 65% FTP (VT1/VT2 = 0.65), so the in-session recoveries in HIIT and SIT are ~65% FTP (estimated). The study's separate active-rest days were lower, at about 52% FTP by the same arithmetic.
 
@@ -106,7 +106,7 @@ The same arithmetic puts "similar to VT1" at about 65% FTP (VT1/VT2 = 0.65), so 
 - **LOW-Load** (n = 15): 4-minute intervals against 35% of maximum dynamic force. No significant change within the group, but **beat control on Wingate mean power** (p = 0.008).
 - **HIGH vs LOW: not significantly different.** The authors say HIGH-Load's advantage "should be confirmed in larger studies".
 
-The abstract gives no cadence, %FTP or rep count for either group, so I cannot say which of my sessions LOW-Load resembles. No library workout uses the near-maximal HIGH-Load format, so de Pablos is not evidence for my SIT sessions.
+The abstract gives no cadence, %FTP or rep count for either group, so I cannot say which of the plan's sessions LOW-Load resembles. No library workout uses the near-maximal HIGH-Load format, so de Pablos is not evidence for the SIT sessions.
 
 ### Nimmerichter 2012: a close cousin of Threshold 5×5
 
@@ -266,7 +266,7 @@ Taking a break from torque work, and coming back later, fits these sources (no s
 
 ## Riding it in Zwift: ERG and adapting to the day
 
-**The %FTP numbers are the sources' own.** They are already prescribed at low cadence, so I don't lower them further. (On the EVOQ podcast the coaches say low-cadence threshold is "most likely going to be lower" than at normal cadence; the source numbers already allow for that.) HIIT at ~120% is the exception: it is estimated, so it is the most uncertain.
+**The %FTP numbers are the sources' own.** They are already prescribed at low cadence, so I don't lower them further. (On the EVOQ podcast the coaches say low-cadence threshold is "most likely going to be lower" than at normal cadence; I take the source numbers, already set for low cadence, to allow for that; no source.) HIIT at ~120% is the exception: it is estimated, so it is the most uncertain.
 
 **Tired? Turn it down.** With ERG on, Zwift lets you change the workout intensity (a percentage, 100% by default, that you adjust up or down during the ride) by ±25%, so 75–125% of the file's targets, from the Companion app or in game (Zwift support, "Workout Mode for Cycling"). The Hebisz study did the same thing in its own way: on a low HRV morning, that day's HIIT was ridden at VT1 power.
 
@@ -339,7 +339,7 @@ EVOQ president, coach and owner; 13× P/1 State Champion and 4 Master's National
 
 One organisation, two sources.
 
-- **Jim Rutberg, CTS MuscleTension article (written):** CTS coach of over two decades and co-author of *The Time-Crunched Cyclist* (his author bio on the article). Tempo or sweet-spot power, 76–85% or 88–94% of threshold, at about 50–55 rpm; reps of 5–10 min; total time at intensity ~20 min (beginner), 30 (intermediate), 40 (advanced); start with 4 × 5 min; "Recovery between intervals should be equal to the duration of the efforts"; increase workload "by adding intervals"; "a two to three-week block"; beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day"; indoors, "level" or "resistance" mode is better than ERG, which can help beginners focus on cadence.
+- **Jim Rutberg, CTS MuscleTension article (written):** CTS Pro Endurance Coach, "with over two decades of experience", co-author of *The Time-Crunched Cyclist* (his author bio on the article; updated 7 Mar 2025). Tempo or sweet-spot power, 76–85% or 88–94% of threshold, at about 50–55 rpm; reps of 5–10 min; total time at intensity ~20 min (beginner), 30 (intermediate), 40 (advanced); start with 4 × 5 min; "Recovery between intervals should be equal to the duration of the efforts"; increase workload "by adding intervals"; "a two to three-week block"; beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day"; indoors, "level" or "resistance" mode is better than ERG, which can help beginners focus on cadence.
 - **Adam Pulford, CTS YouTube video:** "Everything has a season including torque training"; heavy lifting in base; build 1: 50–60 rpm at zone 3–4, 1–2 sessions a week for a few weeks; later in the build, at least two weeks of 50–60 rpm zone 5–6 work, twice a week, full recovery, at least 15 min in zone. Low cadence at lower power "doesn't make you stronger".
 
 ### Hebisz & Hebisz 2024 (research)
@@ -357,7 +357,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 
 | Claim | Confidence |
 |---|---|
-| Low cadence beat free cadence for VO2max and Pmax in HIIT and SIT (Hebisz 2024) | Low-medium: one small study of young women; the free-cadence group's VO2max-per-kg and Pmax changes were not significant |
+| Low cadence beat free cadence for VO2max per kg and Pmax in HIIT and SIT (Hebisz 2024) | Low-medium: one small study of 24 young women; intervals ridden outdoors uphill; every hard session at low cadence; no other trial of this format |
 | The best evidence is for high intensity at low cadence | Medium: Hebisz positive; de Pablos HIGH-Load positive but not significantly better than LOW-Load; Nimmerichter small positive at threshold |
 | Moderate, threshold-level torque sessions help | Low: thin and mixed (Nimmerichter 2012 small positive; Kristoffersen 2014 null at 40 rpm; de Pablos LOW-Load no significant within-group change but beat control on Wingate mean power) |
 | Adding torque sessions to normal training helps | Low-medium: de Pablos 2026 tested exactly this (2 a week added, abstract only) |
@@ -373,7 +373,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 | 1–2 sessions a week, not on consecutive days | Medium: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial |
 | About one session a month maintains the gains | Low-medium: EVOQ (written, about the race season); no trial |
 | What to ride after the build | None: no source says what to ride |
-| Applies to recreational male riders | Unknown: Hebisz studied young competitive women; de Pablos well-trained men |
+| Applies to recreational riders (~10 h/week) | Unknown: Hebisz studied young competitive women; de Pablos, Nimmerichter and Kristoffersen trained men |
 
 ---
 
@@ -383,12 +383,12 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 
 1. Hebisz R, Hebisz P (2024). *Greater improvement in aerobic capacity after a polarized training program including cycling interval training at low cadence (50–70 rpm) than freely chosen cadence (above 80 rpm).* PLoS ONE 19(11):e0311833. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0311833 (full text)
 2. de Pablos R, Valenzuela PL, Martínez-Cava A, Alejo LB, Revuelta C, Sánchez-Redondo IR, Barranco-Gil D, Pallarés JG (2026). *The Role of Pedaling Intensity During Torque Training in Cyclists: A Three-Arm Randomized Controlled Trial.* Scand J Med Sci Sports 36(5):e70294. PubMed 42076918. (abstract only)
-3. Nimmerichter A, Eston R, Bachl N, Williams C (2012). Eur J Appl Physiol 112:69–78. PubMed 21479957. (abstract only)
+3. Nimmerichter A, Eston R, Bachl N, Williams C (2012). *Effects of low and high cadence interval training on power output in flat and uphill cycling time-trials.* Eur J Appl Physiol 112(1):69–78. PubMed 21479957. (abstract only)
 4. Kristoffersen M, Gundersen H, Leirdal S, Iversen VV (2014). *Low cadence interval training at moderate intensity does not improve cycling performance in highly trained veteran cyclists.* Front Physiol 5:34. https://pmc.ncbi.nlm.nih.gov/articles/PMC3907705/ (full text)
 5. Barranco-Gil D, Hernández-Belmonte A, Iriberri J, Martínez-Cava A, Buendía-Romero Á, Alejo LB, Rodríguez-Rielves V, Sánchez-Redondo IR, de Pablos R, Lucia A, Valenzuela PL, Pallarés JG (2024). *Relative pedaling forces are low during cycling.* J Sci Med Sport 27(9):660–663. PubMed 38839539. (abstract only)
-6. Hansen EA, Rønnestad BR (2017). *Effects of Cycling Training at Imposed Low Cadences: A Systematic Review.* Int J Sports Physiol Perform 12:1127–1136. PubMed 28095074. (abstract only)
-7. Ahlquist LE, Bassett DR Jr, Sufit R, Nagle FJ, Thomas DP (1992). *The effect of pedaling frequency on glycogen depletion rates in type I and type II quadriceps muscle fibers during submaximal cycling exercise.* Eur J Appl Physiol Occup Physiol 65(4):360–364. (abstract only)
-8. Bini RR, Hume PA (2013). *Effects of workload and pedalling cadence on knee forces in competitive cyclists.* Sports Biomech 12:93–107. PubMed 23898683. (abstract only)
+6. Hansen EA, Rønnestad BR (2017). *Effects of Cycling Training at Imposed Low Cadences: A Systematic Review.* Int J Sports Physiol Perform 12(9):1127–1136. PubMed 28095074. (abstract only)
+7. Ahlquist LE, Bassett DR Jr, Sufit R, Nagle FJ, Thomas DP (1992). *The effect of pedaling frequency on glycogen depletion rates in type I and type II quadriceps muscle fibers during submaximal cycling exercise.* Eur J Appl Physiol Occup Physiol 65(4):360–364. doi:10.1007/BF00868141. (abstract only)
+8. Bini RR, Hume PA (2013). *Effects of workload and pedalling cadence on knee forces in competitive cyclists.* Sports Biomech 12(2):93–107. PubMed 23898683. (abstract only)
 9. Johnston TE, Baskins TA, Koppel RV, Oliver SA, Stieber DJ, Hoglund LT (2017). *The influence of extrinsic factors on knee biomechanics during cycling: a systematic review of the literature.* Int J Sports Phys Ther 12(7):1023–1033. https://pmc.ncbi.nlm.nih.gov/articles/PMC5717478/ (full text)
 
 **Elite / pro-team coaches**
@@ -401,10 +401,10 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 **Coaching businesses**
 
 14. EVOQ.BIKE (Landry Bobo), *Low Cadence Cycling: How Torque Training Makes You Faster*, 1 Jan 2026. https://www.evoq.bike/blog/low-cadence-cycling-how-torque-training-makes-you-faster
-15. EVOQ.BIKE (Brendan Housler), *Gravel Racing & Training Tips*, 3 Aug 2020.
-16. EVOQ.BIKE podcast (Housler and Bobo).
-17. CTS (Jim Rutberg), MuscleTension intervals article, trainright.com.
-18. CTS (Adam Pulford), YouTube video on torque training.
+15. EVOQ.BIKE (Brendan Housler), *Gravel Racing & Training Tips*, 3 Aug 2020. https://www.evoq.bike/blog/gravel-racing-training-tips
+16. EVOQ.BIKE podcast (Housler and Bobo), *Is Your Torque Training Hard Enough for Improvement?* https://www.youtube.com/watch?v=WdNODDcHC18
+17. CTS (Jim Rutberg), *To Climb Faster, Start With This Low-Cadence High-Torque Cycling Workout*, updated 7 Mar 2025. https://trainright.com/cycle-uphill-faster-with-low-cadence-high-torque-workout/
+18. CTS (Adam Pulford), *Low Cadence ≠ Torque Training. Here's What Actually Works* (video). https://www.youtube.com/watch?v=FhEwwMhdekM
 
 **Media relay**
 

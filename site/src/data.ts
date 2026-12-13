@@ -47,7 +47,7 @@ export const SOURCES: Record<string, Source> = {
     category: 'research',
     shortName: 'Nimmerichter 2012',
     fullCitation:
-      'Nimmerichter A, Eston R, Bachl N, Williams C (2012). Eur J Appl Physiol 112:69–78. PubMed 21479957. (abstract only)',
+      'Nimmerichter A, Eston R, Bachl N, Williams C (2012). Effects of low and high cadence interval training on power output in flat and uphill cycling time-trials. Eur J Appl Physiol 112(1):69–78. PubMed 21479957. (abstract only)',
     url: 'https://pubmed.ncbi.nlm.nih.gov/21479957/',
   },
   kristoffersen2014: {
@@ -71,7 +71,7 @@ export const SOURCES: Record<string, Source> = {
     category: 'research',
     shortName: 'Hansen & Rønnestad 2017',
     fullCitation:
-      'Hansen EA, Rønnestad BR (2017). Effects of Cycling Training at Imposed Low Cadences: A Systematic Review. Int J Sports Physiol Perform 12:1127–1136. PubMed 28095074. (abstract only)',
+      'Hansen EA, Rønnestad BR (2017). Effects of Cycling Training at Imposed Low Cadences: A Systematic Review. Int J Sports Physiol Perform 12(9):1127–1136. PubMed 28095074. (abstract only)',
     url: 'https://pubmed.ncbi.nlm.nih.gov/28095074/',
   },
   ahlquist1992: {
@@ -79,14 +79,14 @@ export const SOURCES: Record<string, Source> = {
     category: 'research',
     shortName: 'Ahlquist 1992',
     fullCitation:
-      'Ahlquist LE, Bassett DR Jr, Sufit R, Nagle FJ, Thomas DP (1992). The effect of pedaling frequency on glycogen depletion rates in type I and type II quadriceps muscle fibers during submaximal cycling exercise. Eur J Appl Physiol Occup Physiol 65(4):360–364. (abstract only)',
+      'Ahlquist LE, Bassett DR Jr, Sufit R, Nagle FJ, Thomas DP (1992). The effect of pedaling frequency on glycogen depletion rates in type I and type II quadriceps muscle fibers during submaximal cycling exercise. Eur J Appl Physiol Occup Physiol 65(4):360–364. doi:10.1007/BF00868141. (abstract only)',
   },
   bini2013: {
     key: 'bini2013',
     category: 'research',
     shortName: 'Bini & Hume 2013',
     fullCitation:
-      'Bini RR, Hume PA (2013). Effects of workload and pedalling cadence on knee forces in competitive cyclists. Sports Biomech 12:93–107. PubMed 23898683. (abstract only)',
+      'Bini RR, Hume PA (2013). Effects of workload and pedalling cadence on knee forces in competitive cyclists. Sports Biomech 12(2):93–107. PubMed 23898683. (abstract only)',
     url: 'https://pubmed.ncbi.nlm.nih.gov/23898683/',
   },
   johnston2017: {
@@ -144,19 +144,22 @@ export const SOURCES: Record<string, Source> = {
     key: 'evoqPodcast',
     category: 'coaching-business',
     shortName: 'EVOQ podcast',
-    fullCitation: 'EVOQ.BIKE podcast (Housler and Bobo).',
+    fullCitation: 'EVOQ.BIKE podcast (Housler and Bobo), Is Your Torque Training Hard Enough for Improvement?',
+    url: 'https://www.youtube.com/watch?v=WdNODDcHC18',
   },
   ctsRutberg: {
     key: 'ctsRutberg',
     category: 'coaching-business',
     shortName: 'CTS (Rutberg)',
-    fullCitation: 'CTS (Jim Rutberg), MuscleTension intervals article, trainright.com.',
+    fullCitation:
+      'CTS (Jim Rutberg), To Climb Faster, Start With This Low-Cadence High-Torque Cycling Workout, updated 7 Mar 2025.',
+    url: 'https://trainright.com/cycle-uphill-faster-with-low-cadence-high-torque-workout/',
   },
   ctsPulford: {
     key: 'ctsPulford',
     category: 'coaching-business',
     shortName: 'CTS (Pulford)',
-    fullCitation: 'CTS (Adam Pulford), YouTube video on torque training.',
+    fullCitation: "CTS (Adam Pulford), Low Cadence ≠ Torque Training. Here's What Actually Works (video).",
     url: 'https://www.youtube.com/watch?v=FhEwwMhdekM',
   },
   roadman: {
