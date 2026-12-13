@@ -142,7 +142,7 @@ export const SOURCES: Record<string, Source> = {
     category: 'pro-team',
     shortName: 'EF Pro Cycling',
     fullCitation:
-      "EF Pro Cycling, Pro Workouts: Torque Efforts with Noemi Rueegg (Noemi Rüegg's session; progression advice from Peter Schep, EF Pro Cycling Head of Performance).",
+      "EF Pro Cycling, Pro Workouts: Torque Efforts with Noemi Rueegg, 22 Feb 2024 (Noemi Rüegg's session; progression advice from Peter Schep, EF Pro Cycling Head of Performance).",
     url: 'https://www.efprocycling.com/tips-recipes/noemi-rueegg-torque-workouts/',
   },
   wakefieldTts465: {
@@ -156,7 +156,7 @@ export const SOURCES: Record<string, Source> = {
     key: 'wakefieldS2S',
     category: 'pro-team',
     shortName: 'Wakefield (Science to Sport)',
-    fullCitation: 'John Wakefield, Science to Sport article, 6 Feb 2026 (updated 18 Feb 2026).',
+    fullCitation: 'John Wakefield, Science to Sport, The Best Interval Training Sessions for Cyclists – How, When & Why To Do Them, 6 Feb 2026 (updated 18 Feb 2026).',
   },
   henderson: {
     key: 'henderson',

@@ -38,7 +38,7 @@
             <textevent timeoffset="10" duration="20" message="Recovery: 8 minutes, as long as the rep. Easy spin at any cadence." />
             <textevent timeoffset="60" duration="30" message="Fact: in one small lab study of 11 cyclists, pedal force stayed below about 54% of their maximum, even in torque intervals. This is endurance work, not strength training." />
             <textevent timeoffset="180" duration="25" message="Tip: if you can't hold the power at this cadence, lower the workout intensity a few percent rather than grinding." />
-            <textevent timeoffset="300" duration="30" message="Where this leads, in Housler's words: 'Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP.'" />
+            <textevent timeoffset="300" duration="30" message="Where this leads, in Housler's words: 'Eventually move to 50-60rpm, and extend out to 3 x 15m.'" />
             <textevent timeoffset="420" message="Next interval in 1 minute. Knees still feeling fine?" />
         </SteadyState>
 

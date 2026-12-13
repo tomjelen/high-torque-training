@@ -136,7 +136,7 @@ The same arithmetic puts "similar to VT1" at about 65% FTP (VT1/VT2 = 0.65), so 
 
 So every session in the plan is at 80% FTP or above. Why not start with Zone 2 low-cadence riding? EVOQ and CTS both say to go harder than zone 2. No trial has tested where the floor lies.
 
-Wakefield, the source for adaptation weeks 1–2, puts his efforts "below thresholds", at "upper zone 2 into middle zone 3" on his own zone model. Zone boundaries differ between models, so "zone 2" is not one number. The plan's 80% FTP sits inside Henderson's and Schep's ranges; no source picks the exact point.
+Wakefield, the source for adaptation weeks 1–2, puts his efforts "below thresholds", at "upper zone 2 into middle zone 3" on his own zone model (on air; the episode page says "below threshold" and puts four-minute efforts at "upper zone 2"). Zone boundaries differ between models, so "zone 2" is not one number. The plan's 80% FTP sits inside Henderson's and Schep's ranges; no source picks the exact point.
 
 ---
 
@@ -148,8 +148,8 @@ The exception is near-maximal efforts. In one trial, 5 sets of 7 all-out seated 
 
 The coaches pair torque work with lifting, in different ways:
 
-- **EVOQ (written):** the bulk of torque work in base season "when you are also lifting in the gym". EVOQ calls lifting in the morning and doing torque intervals later the same day "totally theoretical".
-- **CTS (Pulford, video):** heavy lifting in base, then low-cadence torque intervals in the build to "transfer" the strength to the bike. A sequence, not both at once.
+- **EVOQ (written):** the bulk of torque work in base season "when you are also lifting in the gym". EVOQ suggests lifting in the morning and doing torque intervals later the same day, and calls the reasoning behind it "totally theoretical".
+- **CTS (Pulford, video):** heavy lifting is the focus in base; low-cadence torque intervals start in the build to "transfer" that strength to the bike, and from the first peak into the race season he keeps strength work in the gym at a lower load. Unlike EVOQ, he doesn't put the bulk of torque work in base.
 - **EF (written):** Noemi Rüegg does gym work (squats, box jumps) in winter and torque work on the bike in season.
 - **Henderson:** "a firm believer in an appropriate strength and conditioning program"; "if you haven't done the gym work, well, this might be too much for you".
 
@@ -175,7 +175,7 @@ This is the main practical concern.
 1. **All low-cadence intervals are seated.** Henderson's reason is less joint compression; making it a rule for every interval has no source.
 2. **Warm up first.** Every workout starts with 15–20 minutes at normal cadence. The coaches' sessions warm up for 30 minutes (Wakefield's article, EF's Rüegg session); the files shorten it for Zwift (the shorter warm-up has no source).
 3. **If your knees ache during an interval, stop the interval.** Don't push through (Henderson: "if it hurts, stop doing it").
-4. **Knee pain after a session → repeat last week's session** instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (Henderson: "if it hurts, stop doing it") and see a professional.
+4. **Knee pain after a session → repeat last week's session** instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (the site's reading of Henderson's "if it hurts, stop doing it") and see a professional.
 5. **Not below 50 rpm.** Making 50 rpm a floor has no source. It is the bottom of most coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before, and Henderson mentions "40 or 50 rpm" for a stronger rider without limitations. He suggests riders with limitations go nearer 70 rpm.
 6. **Not on consecutive days.** Making it a rule for everyone has no source. CTS (Rutberg): beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day"; experienced or advanced riders "can often" do them on back-to-back days. Henderson has never asked anyone to do two days in a row. See "After the build".
 
@@ -188,13 +188,13 @@ This is the main practical concern.
 | Weeks | Session | Source | How solid |
 |---|---|---|---|
 | Adaptation 1–2 | 4 × 4 min @ 80% FTP (inside the coaches' 80–85%), 60–65 rpm, 4 min easy spin | Wakefield (cadence, 4 × 4, rest = rep: recovery as long as the interval); 80% sits inside Henderson's 75–85% and Schep's 80–85%; no source picks the point | Composite; the combination has no source. |
-| Adaptation 3–4 | 4 × 4 min @ 80% FTP (inside the coaches' 80–85%), 50–60 rpm, 4 min easy spin | Henderson (cadence, 75–85%); Schep (80–85%, ~15 min of work); Wakefield (4 × 4, rest = rep); 80% sits inside both ranges, no source picks the point | Composite; the combination has no source. 16 min of work is a little under Henderson's "20 or so". |
+| Adaptation 3–4 | 4 × 4 min @ 80% FTP (inside the coaches' 80–85%), 50–60 rpm, 4 min easy spin | Henderson (cadence, 75–85%); Schep (80–85%; his "15 minutes" read as total work, no reps given); Wakefield (4 × 4, rest = rep); 80% sits inside both ranges, no source picks the point | Composite; the combination has no source. 16 min of work is a little under Henderson's "20 or so". |
 | Build 1–2 | Torque Endurance 3 × 8 min @ 95% FTP, 60–70 rpm, 8 min easy spin | EVOQ / Housler (scaled: 3 reps instead of 4); rest = rep has no source for this session; Wakefield and CTS (Rutberg) use it | Housler written. Scaling and recovery: no source. |
 | Build 3–4 | Threshold 5 × 5 min @ 95% FTP, 50–60 rpm, 2:30 easy spin | Henderson (5 × 5 @ 95%, 50–60 rpm); 2:30 calculated from Henderson's half-time rule (recover for half the interval time) | Calculated from his half-time rule (his 5 × 5 passage gives no recovery). |
 | Build 5–6 | TorqueMax 6 × 2.5 min @ 110% FTP, 50–60 rpm, 4 min easy spin | EVOQ (Bobo): 2–3 min at 105–110%, 50–60 rpm, start with 6 reps | Written. 2.5 min and 110% sit inside the range, and no source picks the point; the 4-min recovery has no source. |
 | Build 7–8 | HIIT 4 × 4 min @ ~120% FTP, 60–70 rpm, 8 min at ~65% | Hebisz 2024 (4 × 4, 60–70 rpm, 8-min active rest at ~VT1) | Research. ~120% and ~65% are estimated from the paper. |
 
-**Recovery power.** In adaptation, Torque Endurance, Threshold and TorqueMax, the recoveries are easy spin at 50% FTP. No source gives an easy-recovery %FTP for these sessions. HIIT and SIT recoveries follow the study (~65% FTP, estimated from "similar to VT1").
+**Recovery power.** In adaptation, Torque Endurance, Threshold, TorqueMax and Rüegg, the recoveries are easy spin at 50% FTP. No source gives an easy-recovery %FTP for these sessions (EF says only "easy pace"). HIIT and SIT recoveries follow the study (~65% FTP, estimated from "similar to VT1").
 
 ### Adaptation (4 weeks)
 
@@ -210,7 +210,7 @@ This is the main practical concern.
 
 ### Build (8 weeks)
 
-- **Build weeks 1–2, Torque Endurance 3 × 8.** Brendan Housler (EVOQ, written): "Start off with 4 x 8m @ 95% at 60-70rpm. Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP." I start with one rep fewer (scaled: 3 reps instead of 4), same intensity. Why: 4 × 8 would double the time under load in one step (16 → 32 min) while power rises from 80% to 95%. 3 × 8 = 24 min of work, between CTS's ~20 min (beginner) and ~30 min (intermediate) time at intensity, and CTS says to progress "by adding intervals" (Rutberg, written). Wakefield typically uses three to five reps for his ten-minute intervals ("between three and five repetitions"), so three reps is the low end of his range. Torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast; Bobo didn't coin it.
+- **Build weeks 1–2, Torque Endurance 3 × 8.** Brendan Housler (EVOQ, written): "Start off with 4 x 8m @ 95% at 60-70rpm. Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP, but the goal is to really focus on cadence." I start with one rep fewer (scaled: 3 reps instead of 4), same intensity. Why: 4 × 8 would double the time under load in one step (16 → 32 min) while power rises from 80% to 95%. 3 × 8 = 24 min of work, between CTS's ~20 min (beginner) and ~30 min (intermediate) time at intensity (CTS's dose is for 76–94% of threshold; applying it at 95% is a small extrapolation), and CTS says to progress "by adding intervals" (Rutberg, written). Wakefield typically uses three to five reps for his ten-minute intervals ("between three and five repetitions"), so three reps is the low end of his range. Torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast, which treats it as a name already in use; Bobo claims only "TorqueMax".
 - **Build weeks 3–4, Threshold 5 × 5.** Henderson: "move into threshold, say five by five minutes at say 95% of FTP at that same 50 to 60 rpm". That passage gives no recovery. In another passage he gives threshold efforts of 3–6 min at 50–60 rpm "with typically about half time recovery". Half of 5 min is 2:30 (calculated from his half-time rule). EVOQ's written progression for its 5 × 5 staple ("increase power up to threshold") also supports 95%. Torque ~41 Nm.
 - **Build weeks 5–6, TorqueMax.** EVOQ (Bobo, written): "around 2-3 minutes at 105-110% of FTP and around 50-60 rpm", "starting with six repetitions and working up to eight". EVOQ warns: "There is an increased risk of injury with these intervals", so do the lower-intensity torque intervals first. TorqueMax is EVOQ's extension of the Hebisz study to a new format; **no study has tested it.** "TorqueMax" is EVOQ's term ("we have dubbed"). The workout: 6 × 2.5 min at 110% (the top of EVOQ's range) and 55 rpm (inside it; no source picks the point), 4 min recovery (no source). Torque ~48 Nm.
 - **Build weeks 7–8, HIIT 4 × 4.** The Hebisz HIIT session at its weeks 1–4 volume: 4 × 4 min at 60–70 rpm, 8 min active rest. At ~120% FTP (estimated, see above) it is much harder on the lungs. Torque depends on cadence: ~41–48 Nm at 70–60 rpm (~44 Nm at 65 rpm). Ridden indoors at a %FTP target, not outdoors uphill as in the study.
@@ -220,11 +220,11 @@ This is the main practical concern.
 - **Peter Schep (EF, written):** start at 60 rpm and 80–85% FTP; "If those go well, move on to threshold sessions and then go above threshold". The clearest written support for moderate → threshold → above threshold.
 - **EVOQ (Bobo, written):** do the lower-intensity torque intervals before TorqueMax. **EVOQ podcast:** if you're new, start with torque endurance, then add TorqueMax a little at a time.
 - **Housler (written):** the Torque Endurance ladder starts at 4 × 8.
-- **Henderson:** tempo → threshold → VO2max power, **for sustained efforts**. In his full program he puts short seated and standing big-gear starts **first**, so he is not a source for "maximal efforts last".
+- **Henderson:** tempo → threshold → VO2max power, **for the longer efforts (tempo, threshold), then short VO2-power efforts**. In his ~6-week progression he puts short seated and standing big-gear starts **first**, so he is not a source for "maximal efforts last".
 - **CTS (Pulford, video):** low-cadence zone 3–4 work first, then high-force zone 5–6 work later in the build.
 - **Hebisz 2024:** 4 HIIT reps before 6; 8 sprints before 12.
 
-The two-weeks-per-session arrangement and the week counts have no source.
+The two-weeks-per-session arrangement and the week counts have no source. The nearest sources: CTS's "two to three-week block" (Rutberg), Pulford's "at least a two-week block", and Wakefield's 3-week Phase 1.
 
 **How the load steps up** (calculated, 250 W FTP): torque in each session's hardest intervals goes 30.6 → 34.7 → 34.9 → 41.2 → 47.7 → 44.1 Nm (+13%, 0%, +18%, +16%, −8%). A rough load number (no source): torque per stroke × minutes at that torque. It goes ≈ 490 → 555 → 840 → 1,030 → 715 → 705. Build weeks 1–2 are the biggest jump, which is why Torque Endurance is scaled to 3 reps there.
 
@@ -236,7 +236,7 @@ After the second ride of a session, move on to the next session only if all thre
 2. You held the cadence.
 3. You weren't wrecked the next day.
 
-Any "no" → repeat last week's session. No source gives the rule. The nearest sources are the Roadman Cycling Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; host Anthony Walsh) and Henderson's "if it hurts, stop doing it".
+Any "no" → repeat last week's session. No source gives the rule. The nearest sources are Peter Schep's "If those go well, move on" (EF, written), the Roadman Cycling Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; host Anthony Walsh) and Henderson's "if it hurts, stop doing it".
 
 ### After a break
 
@@ -260,7 +260,7 @@ After the build you choose:
 ### The sessions after the build
 
 - **TE 4×8** at 95%, 60–70 rpm, 8 min easy spin: Housler's unscaled start (EVOQ, written).
-- **TE 3×15** at 90%, 50–60 rpm (the workout uses 55 rpm), 15 min easy spin: Housler's later step ("Eventually move to 50-60rpm, and extend out to 3 x 15m"), at the floor of his 90–105% range (no source picks the point). 45 min of work is above CTS's ~40 min for advanced riders, and its 15-min reps are longer than CTS's 5–10 min.
+- **TE 3×15** at 90%, 50–60 rpm (the workout uses 55 rpm), 15 min easy spin: Housler's later step ("Eventually move to 50-60rpm, and extend out to 3 x 15m"), at the floor of his 90–105% range (no source picks the point). 45 min of work is above CTS's ~40 min for advanced riders, and its 15-min reps are longer than CTS's stated 5–10 min, though CTS's own examples include 2 × 15.
 - **Rüegg VO2max + sprint:** Noemi Rüegg's session, published by EF: 3 × 5 min at 50–60 rpm at "VO2 max pace" (EF: 106–120% FTP), 10 min easy between, with an optional 1-min max effort in a lighter gear at the end of each effort. The workout: 110% at 55 rpm (inside EF's ranges; no source picks the point), 3 efforts (EF's text says 3–5), 50% FTP for EF's "easy pace" recoveries (no source), shorter warm-up and cool-down than EF's 30 min each (scaled for Zwift).
 - **HIIT 6×4:** the Hebisz weeks 5–8 volume, same intensity and recoveries as HIIT 4×4.
 - **SIT 2 sets / 3 sets:** the Hebisz SIT session at its weeks 1–4 (8 sprints) and weeks 5–8 (12 sprints) volumes, 50–60 rpm. The sprints have no power target (ERG switches off for them); you set the force. 90 s at ~65% between sprints; the 25-min break between sets is also at ~65% (no source: the paper says only "also at low intensity" and gives no reason for the length). No lead-in session exists in any source; the study riders did it from day one, after the preparation described above. The Rüegg sprint is in a light gear at free cadence, so it is not a lead-in to SIT.
@@ -269,9 +269,9 @@ After the build you choose:
 
 The coach sources run torque work for a few weeks at a time or with a seasonal emphasis:
 
-- **CTS (Pulford, video):** "Everything has a season including torque training": heavy lifting in base, low-cadence zone 3–4 work for a few weeks in the build, then at least two weeks of zone 5–6 low-cadence work.
+- **CTS (Pulford, video):** "Everything has a season including torque training": heavy lifting in base, low-cadence zone 3–4 work for a few weeks in the build, then, "if you or your coach have determined that you need more high force work", at least two weeks of zone 5–6 low-cadence work. He counts "trying to do torque work all year round" among the mistakes he sees; EVOQ (below) keeps 1–2 sessions a month in season, and the "Maintain" option after the build follows EVOQ.
 - **CTS (Rutberg, written):** "a two to three-week block" of these intervals.
-- **Wakefield (written):** a 3-week Phase 1.
+- **Wakefield (written):** a 3-week Phase 1. On the podcast he still prescribes some low-cadence work for his pros into the spring classics.
 - **EVOQ (written):** year-round, with the bulk in base and 1–2 sessions a month in season.
 
 Taking a break from torque work, and coming back later, fits these sources (no source says so directly). This site doesn't say when your season starts. The plan and the tracker work the same whenever you begin.
@@ -280,7 +280,7 @@ Taking a break from torque work, and coming back later, fits these sources (no s
 
 ## Riding it in Zwift: ERG and adapting to the day
 
-**The %FTP numbers are the sources' own.** They are already prescribed at low cadence, so I don't lower them further. (On the EVOQ podcast the coaches say low-cadence threshold is "most likely going to be lower" than at normal cadence; I take the source numbers, already set for low cadence, to allow for that; no source.) HIIT at ~120% is the exception: it is estimated, so it is the most uncertain.
+**The %FTP numbers are the sources' own.** They are already prescribed at low cadence, so I don't lower them further. (On the EVOQ podcast one of the coaches, probably Bobo, says low-cadence threshold is "most likely going to be lower" than at normal cadence; I take the source numbers, already set for low cadence, to allow for that; no source.) HIIT at ~120% is the exception: it is estimated, so it is the most uncertain.
 
 **Tired? Turn it down.** With ERG on, Zwift lets you change the workout intensity (a percentage, 100% by default, that you adjust up or down during the ride) by ±25%, so 75–125% of the file's targets, from the Companion app or in game (Zwift support, "Workout Mode for Cycling"). The Hebisz study did the same thing in its own way: on a low HRV morning, that day's HIIT was ridden at VT1 power.
 
@@ -345,7 +345,7 @@ EVOQ senior leader and coach; races in the elite categories (EVOQ bio); Master's
 
 EVOQ president, coach and owner; 13× P/1 State Champion and 4 Master's National Championships (EVOQ bio); coached over 250 cyclists one-to-one. Blog "Gravel Racing & Training Tips", 3 Aug 2020 (written):
 
-- **Torque Endurance:** "Start off with 4 x 8m @ 95% at 60-70rpm. Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP." No recovery given. (A gravel-racing article, not a torque article.)
+- **Torque Endurance:** "Start off with 4 x 8m @ 95% at 60-70rpm. Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP, but the goal is to really focus on cadence." No recovery given. (A gravel-racing article, not a torque article.)
 - The TE files: TE 3×8 (scaled: 3 reps instead of 4), TE 4×8 (unscaled), TE 3×15 at 90% (the floor of his range; no source picks the point). Recovery = rep length, as Wakefield and CTS use it (no source pairs it with these sessions).
 - On the EVOQ podcast torque endurance is described as reps of at least 8 and up to 20 min at 60–70 rpm; I use the written numbers.
 
@@ -375,10 +375,10 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 | The best evidence is for hard efforts at low cadence (high power or near-maximal force) | Low-medium: Hebisz 2024 for high power (one study); de Pablos 2026 HIGH-Load and Barranco-Gil/Pallarés 2025 for near-maximal force (one research group; HIGH vs LOW not significant) |
 | Moderate, threshold-level torque sessions help | Low: thin and mixed (Nimmerichter 2012 small positive; Kristoffersen 2014 null at 40 rpm; de Pablos 2026 LOW-Load no significant within-group change but beat control on Wingate mean power; de Pablos 2025 null, conference abstract) |
 | Adding torque sessions to normal training helps | Low-medium for near-maximal efforts (de Pablos 2026 HIGH-Load, abstract only; Barranco-Gil/Pallarés 2025); Low for moderate torque intervals (de Pablos 2026 LOW-Load beat control on one measure; de Pablos 2025 null). All these trials added 2 sessions a week, not 1 |
-| Zone 2 low-cadence work is too easy to count | Medium: EVOQ (written), CTS (Pulford, video); no trial |
+| Zone 2 low-cadence work is too easy to count | Medium: EVOQ (written, "probably"), CTS (Pulford, video); no trial. Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones |
 | Torque intervals are not strength training | Medium: Barranco-Gil 2024 (pedal force, abstract only, n = 11), Kristoffersen 2014 (no strength change) and the de Pablos 2026 review agree; near-maximal on-bike efforts are the exception (Barranco-Gil/Pallarés 2025) |
 | Knee load per pedal stroke rises with torque, so at low cadence | Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm is an extrapolation (no source); load per hour did not rise at low cadence; no study links cadence to knee injury; Hebisz 2024 did not monitor injuries |
-| Seated only | Henderson: seated, for less joint compression; making it a rule for every interval has no source |
+| Seated only | Low-medium: Henderson (podcast): joint compression is "a little bit less" seated; making it a rule for every interval has no source |
 | The 4-week adaptation is enough | Low: no source; an arrangement of coach sessions (Wakefield, Henderson, Schep) |
 | Riders used to torque work can start at the build | Low: no source (the coaches' entry sessions are for riders new to torque work; none says who can skip one) |
 | The build order (moderate → threshold → above threshold) | Medium: Schep and EVOQ (written), Henderson for sustained efforts (podcast), CTS/Pulford (video) |
@@ -412,9 +412,9 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 
 **Elite / pro-team coaches**
 
-15. EF Pro Cycling, *Pro Workouts: Torque Efforts with Noemi Rueegg* (Noemi Rüegg's session; progression advice from Peter Schep, EF Pro Cycling Head of Performance). https://www.efprocycling.com/tips-recipes/noemi-rueegg-torque-workouts/
+15. EF Pro Cycling, *Pro Workouts: Torque Efforts with Noemi Rueegg*, 22 Feb 2024 (Noemi Rüegg's session; progression advice from Peter Schep, EF Pro Cycling Head of Performance). https://www.efprocycling.com/tips-recipes/noemi-rueegg-torque-workouts/
 16. John Wakefield, That Triathlon Show #465 (podcast). https://scientifictriathlon.com/tts465/
-17. John Wakefield, Science to Sport article, 6 Feb 2026 (updated 18 Feb 2026).
+17. John Wakefield, Science to Sport, *The Best Interval Training Sessions for Cyclists – How, When & Why To Do Them*, 6 Feb 2026 (updated 18 Feb 2026).
 18. Neal Henderson on Fast Talk, episode 125 (20 Aug 2020), *Put It in the Big Gear: We Explore Low-Cadence, High-Torque Training*. https://www.fasttalklabs.com/fast-talk/neal-henderson-put-it-in-the-big-gear-we-explore-low-cadence-high-torque-training/
 
 **Coaching businesses**

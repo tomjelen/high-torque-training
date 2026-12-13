@@ -450,8 +450,7 @@ function renderBody(id: string) {
             and CTS both say to go harder than zone 2. No trial has tested where the floor lies.
           </p>
           <p>
-            Wakefield, the source for adaptation weeks 1–2, puts his efforts "below thresholds", at "upper zone 2 into
-            middle zone 3" on his own zone model. Zone boundaries differ between models, so "zone 2" is not one number.
+            Wakefield, the source for adaptation weeks 1–2, puts his efforts "below thresholds", at "upper zone 2 into middle zone 3" on his own zone model (on air; the episode page says "below threshold" and puts four-minute efforts at "upper zone 2"). Zone boundaries differ between models, so "zone 2" is not one number.
             The plan's 80% FTP sits inside Henderson's and Schep's ranges; no source picks the exact point.
             <Cite sourceKey="wakefieldTts465" />
           </p>
@@ -481,12 +480,10 @@ function renderBody(id: string) {
           <ul>
             <li>
               <strong>EVOQ (written):</strong> the bulk of torque work in base season "when you are also lifting in
-              the gym". EVOQ calls lifting in the morning and doing torque intervals later the same day "totally
-              theoretical".<Cite sourceKey="evoq" />
+              the gym". EVOQ suggests lifting in the morning and doing torque intervals later the same day, and calls the reasoning behind it "totally theoretical".<Cite sourceKey="evoq" />
             </li>
             <li>
-              <strong>CTS (Pulford, video):</strong> heavy lifting in base, then low-cadence torque
-              intervals in the build to "transfer" the strength to the bike. A sequence, not both at once.
+              <strong>CTS (Pulford, video):</strong> heavy lifting is the focus in base; low-cadence torque intervals start in the build to "transfer" that strength to the bike, and from the first peak into the race season he keeps strength work in the gym at a lower load. Unlike EVOQ, he doesn't put the bulk of torque work in base.
               <Cite sourceKey="ctsPulford" />
             </li>
             <li>
@@ -559,7 +556,7 @@ function renderBody(id: string) {
               (Henderson: "if it hurts, stop doing it").
             </li>
             <li>
-              <strong>Knee pain after a session → repeat last week's session</strong> instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (Henderson: "if it hurts, stop doing it") and see a professional.
+              <strong>Knee pain after a session → repeat last week's session</strong> instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (the site's reading of Henderson's "if it hurts, stop doing it") and see a professional.
             </li>
             <li>
               <strong>Not below 50 rpm.</strong> Making 50 rpm a floor has no source. It is the bottom of most coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before, and Henderson mentions "40 or 50 rpm" for a stronger rider without limitations. He suggests riders with limitations go nearer 70 rpm.
@@ -595,7 +592,7 @@ function renderBody(id: string) {
               <tr>
                 <td>Adaptation 3–4</td>
                 <td>4 × 4 min @ 80% FTP (inside the coaches' 80–85%), 50–60 rpm, 4 min easy spin</td>
-                <td>Henderson (cadence, 75–85%); Schep (80–85%, ~15 min of work); Wakefield (4 × 4, rest = rep); 80% sits inside both ranges, no source picks the point</td>
+                <td>Henderson (cadence, 75–85%); Schep (80–85%; his "15 minutes" read as total work, no reps given); Wakefield (4 × 4, rest = rep); 80% sits inside both ranges, no source picks the point</td>
                 <td>
                   Composite; the combination has no source. 16 min of work is a little under Henderson's "20 or so".
                 </td>
@@ -628,8 +625,7 @@ function renderBody(id: string) {
           </table>
           </div>
           <p>
-            <strong>Recovery power.</strong> In adaptation, Torque Endurance, Threshold and TorqueMax, the recoveries
-            are easy spin at 50% FTP. No source gives an easy-recovery %FTP for these sessions. HIIT and
+            <strong>Recovery power.</strong> In adaptation, Torque Endurance, Threshold, TorqueMax and Rüegg, the recoveries are easy spin at 50% FTP. No source gives an easy-recovery %FTP for these sessions (EF says only "easy pace"). HIIT and
             SIT recoveries follow the study (~65% FTP, estimated from "similar to VT1").
           </p>
 
@@ -677,14 +673,12 @@ function renderBody(id: string) {
           <ul>
             <li>
               <strong>Build weeks 1–2, Torque Endurance 3 × 8.</strong> Brendan Housler (EVOQ, written): "Start off with 4 x
-              8m @ 95% at 60-70rpm. Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP."
+              8m @ 95% at 60-70rpm. Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP, but the goal is to really focus on cadence."
               <Cite sourceKey="housler" /> I start with one rep fewer (scaled: 3 reps instead of 4), same intensity.
-              Why: 4 × 8 would double the time under load in one step (16 → 32 min) while power rises from 80% to 95%. 3 × 8 = 24 min of work, between CTS's ~20 min (beginner) and ~30 min (intermediate) time at
-              intensity, and CTS says to progress "by adding intervals" (Rutberg, written).
+              Why: 4 × 8 would double the time under load in one step (16 → 32 min) while power rises from 80% to 95%. 3 × 8 = 24 min of work, between CTS's ~20 min (beginner) and ~30 min (intermediate) time at intensity (CTS's dose is for 76–94% of threshold; applying it at 95% is a small extrapolation), and CTS says to progress "by adding intervals" (Rutberg, written).
               <Cite sourceKey="ctsRutberg" /> Wakefield typically uses three to five reps for his ten-minute
               intervals ("between three and five repetitions"), so three reps is the low end of his range. Torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
-              time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast;
-              Bobo didn't coin it.<Cite sourceKey="evoqPodcast" />
+              time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast, which treats it as a name already in use; Bobo claims only "TorqueMax".<Cite sourceKey="evoqPodcast" />
             </li>
             <li>
               <strong>Build weeks 3–4, Threshold 5 × 5.</strong> Henderson: "move into threshold, say
@@ -727,7 +721,7 @@ function renderBody(id: string) {
             </li>
             <li>
               <strong>Henderson:</strong> tempo → threshold → VO2max power,{' '}
-              <strong>for sustained efforts</strong>. In his full program he puts short seated and standing big-gear starts{' '}
+              <strong>for the longer efforts (tempo, threshold), then short VO2-power efforts</strong>. In his ~6-week progression he puts short seated and standing big-gear starts{' '}
               <strong>first</strong>, so he is not a source for "maximal efforts last".<Cite sourceKey="henderson" />
             </li>
             <li>
@@ -738,7 +732,7 @@ function renderBody(id: string) {
               <strong>Hebisz 2024:</strong> 4 HIIT reps before 6; 8 sprints before 12.<Cite sourceKey="hebisz2024" />
             </li>
           </ul>
-          <p>The two-weeks-per-session arrangement and the week counts have no source.</p>
+          <p>The two-weeks-per-session arrangement and the week counts have no source. The nearest sources: CTS's "two to three-week block" (Rutberg), Pulford's "at least a two-week block", and Wakefield's 3-week Phase 1.</p>
           <p>
             <strong>How the load steps up</strong> (calculated, 250 W FTP): torque in each session's hardest intervals goes 30.6 → 34.7
             → 34.9 → 41.2 → 47.7 → 44.1 Nm (+13%, 0%, +18%, +16%, −8%). A rough load number (no source): torque per stroke × minutes at that torque. It goes ≈ 490 → 555 → 840 → 1,030 → 715 → 705. Build weeks 1–2 are the biggest jump, which is why Torque Endurance is
@@ -753,8 +747,7 @@ function renderBody(id: string) {
             <li>You weren't wrecked the next day.</li>
           </ol>
           <p>
-            Any "no" → repeat last week's session. No source gives the rule. The nearest sources are the Roadman Cycling
-            Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; host
+            Any "no" → repeat last week's session. No source gives the rule. The nearest sources are Peter Schep's "If those go well, move on" (EF, written), the Roadman Cycling Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; host
             Anthony Walsh)<Cite sourceKey="roadman" /> and Henderson's "if it hurts, stop doing
             it".<Cite sourceKey="henderson" />
           </p>
@@ -813,8 +806,7 @@ function renderBody(id: string) {
             </li>
             <li>
               <strong>TE 3×15</strong> at 90%, 50–60 rpm (the workout uses 55 rpm), 15 min easy spin: Housler's later step
-              ("Eventually move to 50-60rpm, and extend out to 3 x 15m"), at the floor of his 90–105% range (no source picks the point). 45 min of work is above CTS's ~40 min for advanced riders, and its 15-min reps are longer than
-              CTS's 5–10 min.<Cite sourceKey="housler" /><Cite sourceKey="ctsRutberg" />
+              ("Eventually move to 50-60rpm, and extend out to 3 x 15m"), at the floor of his 90–105% range (no source picks the point). 45 min of work is above CTS's ~40 min for advanced riders, and its 15-min reps are longer than CTS's stated 5–10 min, though CTS's own examples include 2 × 15.<Cite sourceKey="housler" /><Cite sourceKey="ctsRutberg" />
             </li>
             <li>
               <strong>Rüegg VO2max + sprint:</strong> Noemi Rüegg's session, published by EF: 3 × 5 min at 50–60 rpm
@@ -838,14 +830,14 @@ function renderBody(id: string) {
           <ul>
             <li>
               <strong>CTS (Pulford, video):</strong> "Everything has a season including torque
-              training": heavy lifting in base, low-cadence zone 3–4 work for a few weeks in the build, then at least two weeks of zone 5–6 low-cadence work.<Cite sourceKey="ctsPulford" />
+              training": heavy lifting in base, low-cadence zone 3–4 work for a few weeks in the build, then, "if you or your coach have determined that you need more high force work", at least two weeks of zone 5–6 low-cadence work. He counts "trying to do torque work all year round" among the mistakes he sees; EVOQ (below) keeps 1–2 sessions a month in season, and the "Maintain" option after the build follows EVOQ.<Cite sourceKey="ctsPulford" />
             </li>
             <li>
               <strong>CTS (Rutberg, written):</strong> "a two to three-week block" of these intervals.
               <Cite sourceKey="ctsRutberg" />
             </li>
             <li>
-              <strong>Wakefield (written):</strong> a 3-week Phase 1.<Cite sourceKey="wakefieldS2S" />
+              <strong>Wakefield (written):</strong> a 3-week Phase 1. On the podcast he still prescribes some low-cadence work for his pros into the spring classics.<Cite sourceKey="wakefieldS2S" />
             </li>
             <li>
               <strong>EVOQ (written):</strong> year-round, with the bulk in base and 1–2 sessions a month in season.
@@ -864,7 +856,7 @@ function renderBody(id: string) {
         <>
           <p>
             <strong>The %FTP numbers are the sources' own.</strong> They are already prescribed at low cadence, so I
-            don't lower them further. (On the EVOQ podcast the coaches say low-cadence threshold is
+            don't lower them further. (On the EVOQ podcast one of the coaches, probably Bobo, says low-cadence threshold is
             "most likely going to be lower" than at normal cadence; I take the source numbers, already set for low cadence, to allow for that; no source.)
             <Cite sourceKey="evoqPodcast" /> HIIT at ~120% is the exception: it is estimated, so it is the most uncertain.
           </p>
@@ -1018,7 +1010,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'Zone 2 low-cadence work is too easy to count',
-    'Medium: EVOQ (written), CTS (Pulford, video); no trial',
+    'Medium: EVOQ (written, "probably"), CTS (Pulford, video); no trial. Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones',
   ],
   [
     'Torque intervals are not strength training',
@@ -1030,7 +1022,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'Seated only',
-    'Henderson: seated, for less joint compression; making it a rule for every interval has no source',
+    'Low-medium: Henderson (podcast): joint compression is "a little bit less" seated; making it a rule for every interval has no source',
   ],
   [
     'The 4-week adaptation is enough',

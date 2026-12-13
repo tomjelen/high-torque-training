@@ -42,7 +42,7 @@ After the second ride of each session, move on to the next session only if:
 - [ ] you held the cadence;
 - [ ] you weren't wrecked the next day.
 
-**Any "no" → repeat last week's session.** No source gives this rule (nearest sources: Roadman's "if your joints feel good", Henderson's "if it hurts, stop doing it").
+**Any "no" → repeat last week's session.** No source gives this rule (nearest sources: Schep's "If those go well, move on", Roadman's "if your joints feel good" (media relay), Henderson's "if it hurts, stop doing it").
 
 **Knee pain → repeat last week's session** instead of moving on. If it keeps coming back, stop torque work and see a professional.
 
