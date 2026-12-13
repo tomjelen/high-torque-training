@@ -140,10 +140,6 @@ function renderBody(id: string) {
           </table>
           </div>
           <p>
-            Zwift facts (zones, workout intensity, ERG behaviour) come from Zwift's own support pages. They are product
-            documentation, not training advice, so they sit outside the four categories.
-          </p>
-          <p>
             Anything labelled <strong>mine</strong> (my choice, my estimate, my reading, my arithmetic) is my own
             call, not taken from a study or coach. I'm a cyclist, not a coach (see <Link to="/about">About</Link>):
             these fill gaps where no source gives an answer. They may rest on sourced inputs, but the result is

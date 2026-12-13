@@ -25,8 +25,6 @@ Every source in this document carries one of four trust categories:
 | **Coaching business** | Established coaching companies that publish their methods. | EVOQ.BIKE (Landry Bobo, Brendan Housler), CTS (Jim Rutberg, Adam Pulford) |
 | **Media relay** | Outlets that report on other people's work: shows and newsletters where the host or writer relays what coaches and studies say. I follow them to their own sources and never use them as the basis for a number. A podcast where the coach speaks (Fast Talk with Henderson, That Triathlon Show with Wakefield, the EVOQ podcast) counts as that coach's source, not as media relay. | Roadman Cycling Podcast, Knowledge is Watt |
 
-Zwift facts (zones, workout intensity, ERG behaviour) come from Zwift's own support pages. They are product documentation, not training advice, so they sit outside the four categories.
-
 Anything labelled **mine** (my choice, my estimate, my reading, my arithmetic) is my own call, not taken from a study or coach. I'm a cyclist, not a coach (see About): these fill gaps where no source gives an answer. They may rest on sourced inputs, but the result is mine.
 
 ---
