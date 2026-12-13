@@ -6,6 +6,7 @@ import {
   moveOn,
   undoMoveOn,
   resetAdaptation,
+  skipAdaptation,
   resetBuild,
   isBuildDone,
 } from './build-plan'
@@ -49,6 +50,11 @@ describe('resets', () => {
   test('resetBuild goes back to start of build, never forward', () => {
     expect(resetBuild(9)).toBe(4)
     expect(resetBuild(2)).toBe(2)
+  })
+  test('skipAdaptation goes forward to build week 1, never back', () => {
+    expect(skipAdaptation(0)).toBe(4)
+    expect(skipAdaptation(2)).toBe(4)
+    expect(skipAdaptation(6)).toBe(6)
   })
   test('isBuildDone', () => {
     expect(isBuildDone(12)).toBe(true)

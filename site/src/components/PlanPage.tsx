@@ -2,13 +2,13 @@ import { useEffect, useRef } from 'react'
 import PlanIntro from './PlanIntro'
 import InstallPanel from './InstallPanel'
 import NextSession from './NextSession'
-import PlanTable from './PlanTable'
+import PlanTable, { type PlanOption } from './PlanTable'
 import PlanDone from './PlanDone'
 import UsageGuidelines from './UsageGuidelines'
 import { shouldShowUpdateBadge } from './update-badge'
 import { confettiBurst } from '../lib/confetti'
 import { BUILD_STEPS, nextLabel, stepEndsAt, stepIndexForProgress } from '../utils/build-steps'
-import { currentWeek, isBuildDone, moveOn, resetAdaptation, resetBuild, undoMoveOn } from '../utils/build-plan'
+import { currentWeek, isBuildDone, moveOn, resetAdaptation, resetBuild, skipAdaptation, undoMoveOn } from '../utils/build-plan'
 import type { AppState } from '../types'
 
 interface Props {
@@ -17,6 +17,12 @@ interface Props {
   // The saved state is in (see App). Before that: intro and install closed,
   // the next session hidden but in the HTML, so nothing vanishes on load.
   loaded: boolean
+}
+
+const PLAN_OPTION: Record<PlanOption, (progress: number) => number> = {
+  skipAdaptation,
+  restartAdaptation: resetAdaptation,
+  restartBuild: resetBuild,
 }
 
 // Bring an element to the top of the view after the next paint (it may only
@@ -91,7 +97,7 @@ export default function PlanPage({ state, setState, loaded }: Props) {
         )
       )}
 
-      <PlanTable progress={progress} onRestart={(p) => setProgress(p === 'adaptation' ? resetAdaptation : resetBuild)} />
+      <PlanTable progress={progress} onOption={(o) => setProgress(PLAN_OPTION[o])} />
 
       <UsageGuidelines />
 

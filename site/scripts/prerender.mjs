@@ -74,7 +74,7 @@ const ROUTES = [
     primaryDescription: 'the workout library and training calendar (what to do)',
     secondaryMd: '/content/rationale.md',
     secondaryDescription: 'the rationale behind the workouts (why it works)',
-    noscriptIntro: 'The home page is the 12-week training plan (a 4-week adaptation, then an 8-week build).',
+    noscriptIntro: 'The home page is the training plan (an 8-week build, with a 4-week adaptation first for riders new to torque work).',
     ogType: 'website',
     schema: ({ title, description }, canonical) => ({
       '@context': 'https://schema.org',
@@ -94,7 +94,7 @@ const ROUTES = [
     primaryDescription: 'the workout library and training calendar (what to do)',
     secondaryMd: '/content/rationale.md',
     secondaryDescription: 'the rationale behind the workouts (why it works)',
-    noscriptIntro: 'This page is the free-choice workout library (for after the 12-week plan) and a session log.',
+    noscriptIntro: 'This page is the free-choice workout library (for after the plan) and a session log.',
     ogType: 'website',
     schema: ({ title, description }, canonical) => ({
       '@context': 'https://schema.org',

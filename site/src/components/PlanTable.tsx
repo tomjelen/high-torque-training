@@ -40,13 +40,13 @@ for (const s of BUILD_STEPS) {
 
 interface Props {
   progress: number
-  onRestart: (which: 'adaptation' | 'build') => void
+  onOption: (option: PlanOption) => void
 }
 
 // The plan at a glance: a training-load strip, then one row per week, each
 // with its session's shape on the shared scale, so the plan visibly gets
 // harder from top to bottom.
-export default function PlanTable({ progress, onRestart }: Props) {
+export default function PlanTable({ progress, onOption }: Props) {
   return (
     <section aria-labelledby="plan-heading" className="border border-neutral-300 rounded-sm mb-5 bg-white">
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 py-2.5 bg-neutral-100 border-b border-neutral-300">
@@ -56,7 +56,7 @@ export default function PlanTable({ progress, onRestart }: Props) {
           </h2>
           <span className="text-xs text-neutral-600">two weeks on each session · one session a week · shapes on one time scale</span>
         </div>
-        <PlanOptions progress={progress} onRestart={onRestart} />
+        <PlanOptions progress={progress} onOption={onOption} />
       </div>
 
       <LoadStrip progress={progress} />
@@ -207,12 +207,33 @@ function LoadStrip({ progress }: { progress: number }) {
   )
 }
 
-const RESTART_LABEL = { adaptation: 'Restart adaptation', build: 'Restart build' } as const
+export type PlanOption = 'skipAdaptation' | 'restartAdaptation' | 'restartBuild'
 
-// Restarting is rare: a small menu, with a confirm step.
-function PlanOptions({ progress, onRestart }: Props) {
+// Each option asks before it moves your progress. Starting at the build is
+// for riders already used to torque work (research doc, "Who rides it").
+const OPTION_TEXT: Record<PlanOption, { label: string; ask: string; yes: string }> = {
+  skipAdaptation: {
+    label: 'Start at the build',
+    ask: 'Start at the build? Only if you already ride seated low-cadence intervals and your knees are fine with them. Your progress moves to build week 1.',
+    yes: 'Yes, start the build',
+  },
+  restartAdaptation: {
+    label: 'Restart adaptation',
+    ask: 'Restart adaptation? Your progress goes back to adaptation week 1.',
+    yes: 'Yes, restart',
+  },
+  restartBuild: {
+    label: 'Restart build',
+    ask: 'Restart build? Your progress goes back to build week 1.',
+    yes: 'Yes, restart',
+  },
+}
+
+// Skipping the adaptation and restarting are rare: a small menu, with a
+// confirm step.
+function PlanOptions({ progress, onOption }: Props) {
   const [open, setOpen] = useState(false)
-  const [confirm, setConfirm] = useState<'adaptation' | 'build' | null>(null)
+  const [confirm, setConfirm] = useState<PlanOption | null>(null)
   const ref = useRef<HTMLDivElement>(null)
   useEffect(() => {
     if (!open) return
@@ -226,12 +247,17 @@ function PlanOptions({ progress, onRestart }: Props) {
     if (!open) setConfirm(null)
   }, [open])
 
-  // Restart only means something once that part has started.
-  const options = (['adaptation', 'build'] as const).filter((p) => progress > phaseStart(p))
+  // Skipping only means something before the build; restarting a part only
+  // once it has started.
+  const options = ([
+    progress < phaseStart('build') && 'skipAdaptation',
+    progress > phaseStart('adaptation') && 'restartAdaptation',
+    progress > phaseStart('build') && 'restartBuild',
+  ] as const).filter((o): o is PlanOption => o !== false)
   if (options.length === 0) return null
 
   return (
-    <div ref={ref} className="relative" onKeyDown={(e) => e.key === 'Escape' && setOpen(false)}>
+    <div ref={ref} className="relative ml-auto" onKeyDown={(e) => e.key === 'Escape' && setOpen(false)}>
       <button
         type="button"
         aria-expanded={open}
@@ -245,18 +271,18 @@ function PlanOptions({ progress, onRestart }: Props) {
           {confirm ? (
             <div className="p-1">
               <p className="m-0 mb-2 text-neutral-800">
-                {RESTART_LABEL[confirm]}? Your progress goes back to {phaseName(confirm).toLowerCase()} week 1.
+                {OPTION_TEXT[confirm].ask}
               </p>
               <div className="flex gap-2">
                 <button
                   type="button"
                   onClick={() => {
-                    onRestart(confirm)
+                    onOption(confirm)
                     setOpen(false)
                   }}
                   className="min-h-11 sm:min-h-8 px-3 rounded-sm bg-accent hover:bg-accent-hover text-white cursor-pointer"
                 >
-                  Yes, restart
+                  {OPTION_TEXT[confirm].yes}
                 </button>
                 <button
                   type="button"
@@ -276,7 +302,7 @@ function PlanOptions({ progress, onRestart }: Props) {
                   onClick={() => setConfirm(p)}
                   className="block w-full text-left min-h-11 sm:min-h-0 px-2 py-1.5 rounded-sm hover:bg-neutral-100 cursor-pointer"
                 >
-                  {RESTART_LABEL[p]}
+                  {OPTION_TEXT[p].label}
                 </button>
               ))}
             </>

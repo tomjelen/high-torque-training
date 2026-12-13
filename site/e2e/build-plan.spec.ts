@@ -38,7 +38,7 @@ test.describe('The plan', () => {
   })
 
   test('a first visit shows the intro and adaptation week 1', async ({ page }) => {
-    await expect(page.getByRole('heading', { name: 'A free 12-week high-torque plan for Zwift' })).toBeVisible()
+    await expect(page.getByRole('heading', { name: 'A free high-torque plan for Zwift' })).toBeVisible()
     await expectWeek(page, 'Adaptation · week 1 of 4')
     await expect(next(page).getByText('4×4 @ 60–65 rpm', { exact: true })).toBeVisible()
   })
@@ -86,6 +86,16 @@ test.describe('The plan', () => {
     await done(page, 6)
     await restart(page, 'build')
     await expectWeek(page, 'Build · week 1 of 8')
+    await restart(page, 'adaptation')
+    await expectWeek(page, 'Adaptation · week 1 of 4')
+  })
+
+  test('riders used to torque work can start at the build', async ({ page }) => {
+    await page.getByRole('button', { name: 'Options ▾' }).click()
+    await page.getByRole('button', { name: 'Start at the build', exact: true }).click()
+    await page.getByRole('button', { name: 'Yes, start the build', exact: true }).click()
+    await expectWeek(page, 'Build · week 1 of 8')
+    expect((await storedState(page)).buildProgress).toBe(4)
     await restart(page, 'adaptation')
     await expectWeek(page, 'Adaptation · week 1 of 4')
   })

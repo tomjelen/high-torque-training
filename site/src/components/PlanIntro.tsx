@@ -4,7 +4,7 @@ import { Stat } from './NextSession'
 import { cadenceRangeFor, durationMinFor } from './chart-data'
 import { SOURCES } from '../data'
 import { BUILD_STEPS } from '../utils/build-steps'
-import { BUILD_LENGTH } from '../utils/build-plan'
+import { ADAPTATION_LENGTH, BUILD_LENGTH } from '../utils/build-plan'
 import Cite from './Cite'
 
 // Ride-time and cadence ranges of the plan, read from its sessions.
@@ -27,7 +27,8 @@ export default function PlanIntro({ started }: { started: boolean }) {
       {collapsed && (
         <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border border-neutral-300 rounded-sm bg-neutral-50 px-4 py-2 mb-4 text-sm">
           <p className="m-0 text-neutral-700">
-            {BUILD_LENGTH} weeks, one seated high-torque session a week: 4 weeks of adaptation, then 8 of build.
+            An 8-week build, one seated high-torque session a week, with 4 weeks of adaptation first if you're new to
+            torque work.
           </p>
           <span className="flex gap-4">
             <button type="button" onClick={() => setOpen(true)} className="min-h-11 sm:min-h-0 text-accent hover:underline cursor-pointer">
@@ -43,7 +44,7 @@ export default function PlanIntro({ started }: { started: boolean }) {
         <div className="px-4 py-4 lg:border-r border-neutral-300">
           <div className="flex items-start justify-between gap-4">
             <h1 id="intro-heading" className="m-0 text-xl sm:text-2xl font-normal text-neutral-900">
-              A free 12-week high-torque plan for Zwift
+              A free high-torque plan for Zwift
             </h1>
             {started && (
               <button type="button" onClick={() => setOpen(false)} className="min-h-11 sm:min-h-0 text-sm text-accent hover:underline cursor-pointer flex-shrink-0">
@@ -52,7 +53,7 @@ export default function PlanIntro({ started }: { started: boolean }) {
             )}
           </div>
           <div className="flex flex-wrap gap-x-8 gap-y-3 my-3">
-            <Stat label="Plan" value={String(BUILD_LENGTH)} unit="weeks" />
+            <Stat label="Build" value={String(BUILD_LENGTH - ADAPTATION_LENGTH)} unit="weeks" />
             <Stat label="Sessions" value="1" unit="a week" />
             <Stat label="Ride time" value={RIDE_TIME} unit="min" />
             <Stat label="Cadence" value={`${CADENCE} rpm`} rpm />
@@ -62,8 +63,9 @@ export default function PlanIntro({ started }: { started: boolean }) {
           <div className="flex flex-col gap-3 text-[15px] leading-relaxed text-neutral-800">
             <p className="m-0">
               <strong className="font-medium text-neutral-900">What it is.</strong> High-torque training is low cadence
-              at meaningful power, seated: a 4-week adaptation, then an 8-week build, one session a week. All your
-              other rides stay at normal cadence.
+              at meaningful power, seated: an 8-week build, one session a week, stepping up from 95% to ~120% FTP.
+              If you're new to torque work, a 4-week adaptation comes first. All your other rides stay at normal
+              cadence.
             </p>
             <p className="m-0">
               <strong className="font-medium text-neutral-900">Why it might work.</strong> In an 8-week study,
@@ -78,7 +80,9 @@ export default function PlanIntro({ started }: { started: boolean }) {
               <strong className="font-medium text-neutral-900">Why it starts gently.</strong> At the same power, each
               pedal stroke has to carry more force: 60 rpm is 1.5 times the force per stroke of 90 rpm. More force per
               stroke also means more load on the knees,<sup className="text-neutral-500">2</sup> hence the four-week
-              adaptation, at a controlled, below-threshold effort, before the harder build sessions.
+              adaptation, at a controlled, below-threshold effort, before the harder build sessions. Already riding
+              seated low-cadence intervals, with no knee trouble? You can start at the build: Options, in the plan
+              below.
             </p>
           </div>
 
@@ -105,7 +109,8 @@ export default function PlanIntro({ started }: { started: boolean }) {
                 At second-threshold power, 90 rpm gave a 29% smaller kneecap compressive force than 70 rpm in 12
                 competitive cyclists (Bini &amp; Hume 2013, abstract only); applying it to 50–60 rpm is my extrapolation.
                 The adaptation weeks combine three coaches' advice for riders new to torque work (Wakefield, Henderson,
-                Schep); the combination and the four-week arrangement are mine.
+                Schep); the combination, the four-week arrangement and letting riders already used to torque work skip it
+                are mine.
               </p>
               <p className="m-0">
                 Inspired by this{' '}

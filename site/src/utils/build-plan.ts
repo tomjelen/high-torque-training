@@ -24,6 +24,12 @@ export function resetAdaptation(): number {
   return 0
 }
 
+// Riders already used to torque work start at the build (research doc,
+// "Who rides it"): forward to build week 1; never moves back.
+export function skipAdaptation(progress: number): number {
+  return Math.max(progress, ADAPTATION_LENGTH)
+}
+
 // Back to the start of the build phase (week 5); never moves forward.
 export function resetBuild(progress: number): number {
   return Math.min(progress, ADAPTATION_LENGTH)

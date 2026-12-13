@@ -21,12 +21,12 @@ interface PageMeta {
 const ROUTE_META: Record<string, PageMeta> = {
   '/': {
     title: HOME_TITLE,
-    description: 'Free Zwift training plan for high torque, low-cadence cycling — research-backed workouts with a 12-week calendar.',
+    description: "Free Zwift training plan for high torque, low-cadence cycling — research-backed workouts: an 8-week build, with a 4-week adaptation first if you're new to it.",
     lastmod: HOME_LAST_UPDATED,
   },
   '/library': {
     title: LIBRARY_TITLE,
-    description: 'Ten high-torque Zwift workouts from named studies and coaches, free choice after the 12-week plan, with a simple session log.',
+    description: 'Ten high-torque Zwift workouts from named studies and coaches, free choice after the plan, with a simple session log.',
     lastmod: HOME_LAST_UPDATED,
   },
   '/rationale': {
