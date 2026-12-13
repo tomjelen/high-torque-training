@@ -113,6 +113,12 @@ export default function LibraryPage({ state, setState }: Props) {
             <LibraryRow key={w.id} workout={w} lastRidden={lastRidden.get(w.id)} onLog={(date) => logRide(w.id, date)} />
           ))}
         </ul>
+        <p className="m-0 px-4 pt-2 text-xs text-neutral-600 max-w-4xl">
+          SIT sprints have no power target: you set the force. No source gives a lead-in to SIT; the study riders did it
+          from day one, after years of training and three months of base work that included strength and jumping
+          exercises.
+          <Cite sourceKey="hebisz2024" />
+        </p>
         <ProfileLegend className="px-4 py-2" />
       </section>
     </>
@@ -128,6 +134,10 @@ function LibraryRow({ workout: w, lastRidden, onLog }: { workout: Workout; lastR
   const power = allOut ? 'all out' : torquePowerLabel(w)
   const hasMax = !allOut && rows.some((r) => r.max)
   const category = SOURCES[w.source]?.category
+  // "50–60 rpm (sprint at free cadence)": seated applies to the low-cadence
+  // blocks only, so the note goes after "seated", never before it.
+  const [, rpm, cadenceNote] = cadenceLabelFor(w)?.match(/^(.*?)(?: \((.*)\))?$/) ?? []
+  const seated = cadenceNote ? `seated; ${cadenceNote}` : 'seated'
 
   return (
     <li className="grid grid-cols-1 lg:grid-cols-[minmax(0,15rem)_minmax(0,1fr)_8rem_6rem_6rem_7rem_7rem] gap-x-3 gap-y-1.5 items-center px-4 py-3 border-b border-neutral-200">
@@ -150,7 +160,9 @@ function LibraryRow({ workout: w, lastRidden, onLog }: { workout: Workout; lastR
           {!allOut && ' FTP'}
           {hasMax && ' + max sprints'}
         </span>
-        <span className="text-rpm">{cadenceLabelFor(w)}, seated</span>
+        <span className="text-rpm">
+          {rpm}, {seated}
+        </span>
         {min !== undefined && <span>{formatDur(min * 60)}</span>}
         {w.tss !== undefined && <span>TSS {w.tss}</span>}
       </p>
@@ -160,8 +172,8 @@ function LibraryRow({ workout: w, lastRidden, onLog }: { workout: Workout; lastR
         {hasMax && <span className="block text-xs text-neutral-500">+ max sprints</span>}
       </span>
       <span className="hidden lg:block text-sm text-rpm">
-        {cadenceLabelFor(w)?.replace(/ \(.*\)$/, '')}
-        <span className="block text-xs text-neutral-500">seated</span>
+        {rpm}
+        <span className="block text-xs text-neutral-500">{seated}</span>
       </span>
       <span className="hidden lg:block text-sm text-neutral-900">
         {min !== undefined && formatDur(min * 60)}
