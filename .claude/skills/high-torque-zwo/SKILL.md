@@ -51,11 +51,11 @@ Between `<?xml ?>` and `<workout_file>`:
 ### Structure
 
 - **Show the source's range, not the ZWO value.** The format forces one number (`Power="0.80"`), but the rider should see what the source prescribes ("80-85% FTP", "50-60 rpm") in the description, save name and text events.
-- **Cadence only on work blocks** with a prescribed cadence, as `Cadence="X"`. None on warm-up, cool-down, recovery or openers: recovery cadence is free.
+- **Cadence only on work blocks** with a prescribed cadence, as `Cadence="X"`. None on warm-up, cool-down or recovery: recovery cadence is free.
 - **Repeated `SteadyState` blocks, not `IntervalsT`** (free recovery cadence; avoids the ±5 rpm bug). N work blocks, N−1 recoveries, then straight into the `Cooldown`. No trailing recovery.
 - **Sprints are `FreeRide`, not `MaxEffort`** (MaxEffort deadlocks ERG). An XML comment before the first sprint says they are max efforts on purpose, so nobody "fixes" them back. Keep `Cadence` where the source prescribes sprint cadence (SIT), leave it out where it doesn't (Rüegg).
 - **Power continuity**, with two deliberate exceptions: a warm-up before an 85%+ block ends lower, and a cool-down after a work block starts at ~0.50.
-- **Rest-block power** is consistent across files: `0.50` easy spin between reps, `0.55` after openers, `0.65` in HIIT and SIT rests. The 0.50 and 0.55 have no source; the 0.65 is estimated from the study's "similar to VT1" (HIIT, SIT 90-s rests) and has no source for the SIT set break (the study only says "also at low intensity"). Never credit these numbers to a source. The openers (2 × 30 s at 110%, normal cadence, in TorqueMax and HIIT) are also my addition.
+- **Rest-block power** is consistent across files: `0.50` easy spin between reps, `0.65` in HIIT and SIT rests. The 0.50 has no source; the 0.65 is estimated from the study's "similar to VT1" (HIIT, SIT 90-s rests) and has no source for the SIT set break (the study only says "also at low intensity"). Never credit these numbers to a source. No openers: the unsourced 2 × 30 s openers were removed (2026-12-13); don't add them back.
 - **Removing a "my estimate" tag must not move the credit.** Where a message quotes a source and gives my number next to it ("The study's rest was 'similar to VT1' … about 65% FTP"), keep the two visibly apart, e.g. the number in its own sentence. Never let my number read as the source's.
 
 ## Text events: a coach talking to you

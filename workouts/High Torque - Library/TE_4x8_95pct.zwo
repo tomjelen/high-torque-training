@@ -48,8 +48,8 @@
         </SteadyState>
 
         <SteadyState Duration="480" Power="0.50">
-            <textevent timeoffset="10" message="Recovery. Halfway through the set." />
-            <textevent timeoffset="60" duration="30" message="On the Fast Talk podcast, long big-gear efforts are called 'truly a muscular endurance type of thing'." />
+            <textevent timeoffset="10" message="Recovery. Easy spin. Halfway through the set." />
+            <textevent timeoffset="60" duration="30" message="Coach Neal Henderson calls long big-gear efforts 'truly a muscular endurance type of thing'." />
             <textevent timeoffset="300" message="Knees still feeling fine?" />
             <textevent timeoffset="420" message="Next interval in 1 minute. Seated." />
         </SteadyState>
@@ -61,7 +61,7 @@
         </SteadyState>
 
         <SteadyState Duration="480" Power="0.50">
-            <textevent timeoffset="10" message="Recovery. Three down, one to go." />
+            <textevent timeoffset="10" message="Recovery. Easy spin. Three down, one to go." />
             <textevent timeoffset="300" duration="20" message="If your knees are aching, skip the final interval. Protecting the joints is always the right call on torque work." />
             <textevent timeoffset="420" message="Final interval in 1 minute. Seated." />
         </SteadyState>
@@ -75,7 +75,7 @@
         <Cooldown Duration="600" PowerLow="0.50" PowerHigh="0.40">
             <textevent timeoffset="30" message="Cool down. Spin easy at normal cadence." />
             <textevent timeoffset="120" duration="25" message="Note how your knees feel. Any ache? If it keeps coming back, stop torque work and see a professional." />
-            <textevent timeoffset="270" duration="25" message="The name 'Torque Endurance' comes from the EVOQ podcast, for these long low-cadence intervals." />
+            <textevent timeoffset="270" duration="25" message="'Torque Endurance' is the name the EVOQ coaches use for these long low-cadence intervals." />
             <textevent timeoffset="420" duration="25" message="Leave at least a full day before your next torque session. No back-to-back days." />
         </Cooldown>
     </workout>

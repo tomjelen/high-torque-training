@@ -20,7 +20,7 @@
             <textevent timeoffset="5" duration="15" message="Warm up at your normal cadence. No low cadence until the first interval." />
             <textevent timeoffset="30" duration="30" message="This session comes from coach Brendan Housler at EVOQ: 'Start off with 4 x 8m @ 95% at 60-70rpm.' Cut to three reps here, as a first step." />
             <textevent timeoffset="75" duration="20" message="Full research and protocol rationale at high-torque.jelen.dk" />
-            <textevent timeoffset="120" duration="30" message="Why three reps: four would double your time under load in one jump from the adaptation (16 to 32 min), while the power also rises to 95%." />
+            <textevent timeoffset="120" duration="30" message="Why three reps: Housler's four would be a big jump in time under load at 95%. Three is a gentler first step." />
             <textevent timeoffset="240" duration="25" message="Recovery is as long as the rep: 8 minutes. Coach John Wakefield and CTS's Jim Rutberg rest the same way." />
             <textevent timeoffset="420" duration="30" message="Stay seated for every interval. Coach Neal Henderson's reason: seated riding puts less compression on your joints." />
             <textevent timeoffset="600" duration="25" message="Target cadence: 60-70 rpm. In ERG mode, just drop to this cadence. The trainer raises the resistance to hold 95% FTP." />
@@ -36,7 +36,7 @@
 
         <SteadyState Duration="480" Power="0.50">
             <textevent timeoffset="10" duration="20" message="Recovery: 8 minutes, as long as the rep. Easy spin at any cadence." />
-            <textevent timeoffset="60" duration="30" message="Fact: even in torque intervals, pedal force stays below about 54% of your maximum (Barranco-Gil 2024). This is endurance work, not strength training." />
+            <textevent timeoffset="60" duration="30" message="Fact: in one small lab study of 11 cyclists, pedal force stayed below about 54% of their maximum, even in torque intervals. This is endurance work, not strength training." />
             <textevent timeoffset="180" duration="25" message="Tip: if you can't hold the power at this cadence, lower the workout intensity a few percent rather than grinding." />
             <textevent timeoffset="300" duration="30" message="Where this leads, in Housler's words: 'Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP.'" />
             <textevent timeoffset="420" message="Next interval in 1 minute. Knees still feeling fine?" />
@@ -49,8 +49,8 @@
         </SteadyState>
 
         <SteadyState Duration="480" Power="0.50">
-            <textevent timeoffset="10" message="Recovery. Two down, one to go." />
-            <textevent timeoffset="60" duration="30" message="At 250 W FTP, 95% at 65 rpm is about 35 Nm per pedal stroke: about the same peak force as 80% at 55 rpm, but held for longer and at higher power." />
+            <textevent timeoffset="10" message="Recovery. Easy spin. Two down, one to go." />
+            <textevent timeoffset="60" duration="30" message="At 250 W FTP, 95% at 65 rpm is about 35 Nm per pedal stroke: about the same force per stroke as 80% at 55 rpm, but held for longer and at higher power." />
             <textevent timeoffset="300" duration="20" message="If your knees are aching, skip the final interval. Protecting the joints is always the right call on torque work." />
             <textevent timeoffset="420" message="Final interval in 1 minute. Seated." />
         </SteadyState>
@@ -64,7 +64,7 @@
         <Cooldown Duration="600" PowerLow="0.50" PowerHigh="0.40">
             <textevent timeoffset="30" message="Cool down. Spin easy at normal cadence." />
             <textevent timeoffset="120" duration="25" message="Note how your knees feel. Any ache? If it keeps coming back, stop torque work and see a professional." />
-            <textevent timeoffset="270" duration="25" message="The name 'Torque Endurance' comes from the EVOQ podcast, for these long low-cadence intervals." />
+            <textevent timeoffset="270" duration="25" message="'Torque Endurance' is the name the EVOQ coaches use for these long low-cadence intervals." />
             <textevent timeoffset="420" duration="25" message="Leave at least a full day before your next torque session. No back-to-back days." />
         </Cooldown>
     </workout>

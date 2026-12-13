@@ -26,7 +26,7 @@
             <textevent timeoffset="570" duration="30" message="Stay seated for the 5-minute blocks. Coach Neal Henderson's reason: seated riding puts less compression on your joints." />
             <textevent timeoffset="690" duration="20" message="If your knees ache at any point during an interval, stop the interval. Don't push through knee discomfort." />
             <textevent timeoffset="900" duration="25" message="The sprint is in a lighter gear at free cadence. It is not a low-cadence sprint." />
-            <textevent timeoffset="1080" duration="20" message="First set in 2 minutes. Find your gear for 50-60 rpm at 110% FTP." />
+            <textevent timeoffset="1080" duration="20" message="First set in 2 minutes: 50-60 rpm at 110% FTP. In ERG mode, just drop to this cadence." />
             <textevent timeoffset="1140" message="STAY SEATED for the 5-minute block. Sprint cadence is your choice." />
         </Warmup>
 
@@ -57,7 +57,7 @@
             <textevent timeoffset="300" duration="25" message="At 250 W FTP, 110% at 55 rpm is about 48 Nm of torque on each pedal stroke." />
             <textevent timeoffset="420" message="Knee check. How do they feel?" />
             <textevent timeoffset="480" duration="20" message="Set 2 in 2 minutes. Same structure: 5 min at 110% FTP, 50-60 rpm, then 1-min sprint." />
-            <textevent timeoffset="540" message="Find your gear. 50-60 rpm. STAY SEATED for the 5-minute block." />
+            <textevent timeoffset="540" message="Drop to 50-60 rpm. STAY SEATED for the 5-minute block." />
         </SteadyState>
 
         <!-- Set 2 -->
@@ -76,11 +76,11 @@
         </FreeRide>
 
         <SteadyState Duration="600" Power="0.50">
-            <textevent timeoffset="0" message="Recovery. 10 minutes. Last set coming." />
+            <textevent timeoffset="0" message="Recovery. 10 minutes, easy spin. Last set coming." />
             <textevent timeoffset="120" duration="25" message="Two sets done. If your knees feel anything joint-related, skip set 3. Two sets is still a meaningful session." />
             <textevent timeoffset="300" duration="25" message="Rüegg's own tip: focus on a target torque number, in Nm." />
             <textevent timeoffset="480" message="Final set in 2 minutes." />
-            <textevent timeoffset="540" message="Find your gear. 50-60 rpm. STAY SEATED for the 5-minute block." />
+            <textevent timeoffset="540" message="Drop to 50-60 rpm. STAY SEATED for the 5-minute block." />
         </SteadyState>
 
         <!-- Set 3 -->

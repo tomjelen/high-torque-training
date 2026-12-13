@@ -12,7 +12,7 @@
     <author>Tom Jelen</author>
     <name>SIT (3 sets)</name>
     <activitySaveName>High Torque: SIT (3 sets) 4x30s sprint @ 50-60 rpm</activitySaveName>
-    <description>Volume progression of the Hebisz &amp; Hebisz (2024) SIT protocol. Three sets of 4 x 30-second maximal sprints at 50-60 rpm, with 90 seconds of active rest between sprints and 25 minutes between sets. 12 total sprints. The study set both rests 'similar to the power at VT1' (90 s) and 'also at low intensity' (25 min); ~65% FTP for the 90 s rests is estimated from VT1; using it for the 25-min break too has no source. The sprints have no power target: you set the force. Seated throughout. The study riders were 17–20-year-old women with at least 3 years' training (10+ hours a week), and had done 3 months of base work, including core work, running with jumping exercises and lower-limb strength training, before day one.</description>
+    <description>Volume progression of the Hebisz &amp; Hebisz (2024) SIT protocol. Three sets of 4 x 30-second maximal sprints at 50-60 rpm, with 90 seconds of active rest between sprints and 25 minutes between sets. 12 total sprints. The study set both rests 'similar to the power at VT1' (90 s) and 'also at low intensity' (25 min); ~65% FTP for the 90 s rests is estimated from VT1; using it for the 25-min break too has no source. The sprints have no power target: you set the force. Seated throughout (the study doesn't say; seated is this plan's rule for all low-cadence work). The study riders were 17–20-year-old women with at least 3 years' training (10+ hours a week), and had done 3 months of base work, including core work, running with jumping exercises and lower-limb strength training, before day one.</description>
     <sportType>bike</sportType>
     <tags />
     <workout>
@@ -20,11 +20,12 @@
             <textevent timeoffset="5" duration="15" message="Warm up at your normal cadence. No low cadence until the first sprint." />
             <textevent timeoffset="30" duration="25" message="This session comes from a 2024 study by Hebisz and Hebisz: 12x30s all-out at 50-60 rpm, in 3 sets of 4. The study's second four weeks, up from 8 sprints." />
             <textevent timeoffset="75" duration="20" message="All the research behind this program: high-torque.jelen.dk" />
-            <textevent timeoffset="270" duration="25" message="Same rules: 50-60 rpm, maximal effort, 90 seconds of active rest between reps, 25 minutes between sets. The sprints have no power target; ERG switches off for each sprint block." />
-            <textevent timeoffset="420" duration="30" message="Twelve 30-second sprints at 50-60 rpm is a lot more work than eight. If the 2-set version left your knees sore, do that one instead. If knee pain keeps coming back, stop torque work and see a professional." />
+            <textevent timeoffset="270" duration="30" message="Same rules: 50-60 rpm, maximal effort, 90 seconds of active rest between reps, 25 minutes between sets. The sprints have no power target; ERG switches off for each sprint block." />
+            <textevent timeoffset="420" duration="30" message="Twelve 30-second sprints at 50-60 rpm is a lot more work than eight. If the 2-set version left your knees sore, do that one instead." />
+            <textevent timeoffset="460" duration="20" message="If knee pain keeps coming back, stop torque work and see a professional." />
             <textevent timeoffset="570" duration="30" message="Stay seated for every sprint, every second. Coach Neal Henderson's reason: seated riding puts less compression on your joints." />
             <textevent timeoffset="720" duration="25" message="KNEE WARNING: If your knees ache during a sprint, stop the sprint. Don't push through knee discomfort. If your knees are not 100% today, skip this session." />
-            <textevent timeoffset="900" duration="20" message="Sprints are short: 30 seconds. Rests are 90 seconds. The 25-minute break between sets is part of the study design. The paper gives no reason for its length." />
+            <textevent timeoffset="900" duration="30" message="Sprints are short: 30 seconds. Rests are 90 seconds. The 25-minute break between sets is part of the study design. The paper gives no reason for its length." />
             <textevent timeoffset="1050" duration="15" message="Three sets. Pace yourself mentally. The third set will be the hardest." />
             <textevent timeoffset="1140" duration="20" message="First sprint in 1 minute. Find your gear. Hard gear. 50-60 rpm. Maximal effort." />
         </Warmup>
@@ -52,7 +53,7 @@
             <textevent timeoffset="28" message="2 seconds." />
         </FreeRide>
         <SteadyState Duration="90" Power="0.65">
-            <textevent timeoffset="2" message="Recover. Easy spin." />
+            <textevent timeoffset="2" message="Active rest." />
             <textevent timeoffset="30" message="Good. Stay loose." />
             <textevent timeoffset="70" message="Next sprint coming." />
         </SteadyState>
@@ -63,7 +64,7 @@
             <textevent timeoffset="28" message="2 seconds." />
         </FreeRide>
         <SteadyState Duration="90" Power="0.65">
-            <textevent timeoffset="2" message="Recover." />
+            <textevent timeoffset="2" message="Active rest." />
             <textevent timeoffset="30" message="Three down in this set." />
             <textevent timeoffset="70" message="Last sprint of set 1. Find your gear." />
         </SteadyState>
@@ -100,7 +101,7 @@
             <textevent timeoffset="28" message="2 seconds." />
         </FreeRide>
         <SteadyState Duration="90" Power="0.65">
-            <textevent timeoffset="2" message="Recover." />
+            <textevent timeoffset="2" message="Active rest." />
             <textevent timeoffset="30" message="Good. Stay in the gear." />
             <textevent timeoffset="70" message="Next sprint." />
         </SteadyState>
@@ -111,7 +112,7 @@
             <textevent timeoffset="28" message="2 seconds." />
         </FreeRide>
         <SteadyState Duration="90" Power="0.65">
-            <textevent timeoffset="2" message="Recover." />
+            <textevent timeoffset="2" message="Active rest." />
             <textevent timeoffset="30" message="Three down in set 2." />
             <textevent timeoffset="70" message="Last sprint of set 2. Find your gear." />
         </SteadyState>
@@ -137,7 +138,7 @@
             <textevent timeoffset="28" message="2 seconds." />
         </FreeRide>
         <SteadyState Duration="90" Power="0.65">
-            <textevent timeoffset="2" message="Recover. Easy spin." />
+            <textevent timeoffset="2" message="Active rest." />
             <textevent timeoffset="30" message="Good. Stay in the gear." />
             <textevent timeoffset="70" message="Next sprint coming." />
         </SteadyState>
@@ -148,7 +149,7 @@
             <textevent timeoffset="28" message="2 seconds." />
         </FreeRide>
         <SteadyState Duration="90" Power="0.65">
-            <textevent timeoffset="2" message="Recover." />
+            <textevent timeoffset="2" message="Active rest." />
             <textevent timeoffset="70" message="Next sprint." />
         </SteadyState>
 
@@ -158,7 +159,7 @@
             <textevent timeoffset="28" message="2 seconds." />
         </FreeRide>
         <SteadyState Duration="90" Power="0.65">
-            <textevent timeoffset="2" message="Recover. Almost done." />
+            <textevent timeoffset="2" message="Active rest. Almost done." />
             <textevent timeoffset="70" message="Last sprint. Leave nothing." />
         </SteadyState>
 
@@ -169,10 +170,9 @@
         </FreeRide>
 
         <Cooldown Duration="900" PowerLow="0.50" PowerHigh="0.40">
-            <textevent timeoffset="10" message="12 sprints done. Full study volume achieved." />
+            <textevent timeoffset="10" message="12 sprints done: the study's weeks 5-8 sprint volume." />
             <textevent timeoffset="300" duration="25" message="Note how your knees feel. Any ache? If it keeps coming back, stop torque work and see a professional." />
             <textevent timeoffset="480" duration="25" message="Leave at least a full day before your next torque session. No back-to-back days." />
-            <textevent timeoffset="840" duration="30" message="One small study: well-trained women aged 17-20, 12 per group. The paper reports no knee or injury monitoring. Promising, not proven." />
         </Cooldown>
     </workout>
 </workout_file>

@@ -11,8 +11,8 @@
 <workout_file>
     <author>Tom Jelen</author>
     <name>Threshold 5x5</name>
-    <activitySaveName>High Torque: Threshold 5x5 min ~95% FTP @ 50-60 rpm</activitySaveName>
-    <description>Threshold 5×5: five 5-minute intervals at ~95% FTP and 50–60 rpm, with 2:30 of easy spin between them. Seated throughout. Source: Neal Henderson (Fast Talk ep. 125, 2020). In his ~6-week program, the threshold step is "five by five minutes at say 95% of FTP at that same 50 to 60 rpm"; that passage gives no recovery. In a separate passage he gives threshold efforts of 3–6 minutes at 50–60 rpm "with typically about half time recovery". Half of 5 minutes is 2:30 (calculated from his half-time rule). EVOQ's written progression for its 5×5 staple ("increase power up to threshold") also supports 95%.</description>
+    <activitySaveName>High Torque: Threshold 5x5 min 95% FTP @ 50-60 rpm</activitySaveName>
+    <description>Threshold 5×5: five 5-minute intervals at 95% FTP and 50–60 rpm, with 2:30 of easy spin between them. Seated throughout. Source: Neal Henderson (Fast Talk ep. 125, 2020). In his ~6-week program, the threshold step is "five by five minutes at say 95% of FTP at that same 50 to 60 rpm"; that passage gives no recovery. In a separate passage he gives threshold efforts of 3–6 minutes at 50–60 rpm "with typically about half time recovery". Half of 5 minutes is 2:30 (calculated from his half-time rule). EVOQ's written progression for its 5×5 staple ("increase power up to threshold") also supports 95%.</description>
     <sportType>bike</sportType>
     <tags />
     <workout>
@@ -23,59 +23,59 @@
             <textevent timeoffset="120" duration="30" message="Short rests today: 2:30. Henderson gives threshold efforts 'typically about half time recovery', and half of 5 minutes is 2:30." />
             <textevent timeoffset="240" duration="25" message="In Henderson's ~6-week block this threshold step comes after tempo efforts at 85% and before short efforts at 5-minute power." />
             <textevent timeoffset="420" duration="30" message="Stay seated for every interval. Coach Neal Henderson's reason: seated riding puts less compression on your joints." />
-            <textevent timeoffset="600" duration="25" message="Target cadence: 50-60 rpm. In ERG mode, just drop to this cadence. The trainer raises the resistance to hold ~95% FTP." />
-            <textevent timeoffset="780" duration="20" message="If your knees ache at any point, stop the interval. At threshold intensity, the temptation to push through is high. Don't." />
+            <textevent timeoffset="600" duration="25" message="Target cadence: 50-60 rpm. In ERG mode, just drop to this cadence. The trainer raises the resistance to hold 95% FTP." />
+            <textevent timeoffset="780" duration="25" message="If your knees ache at any point, stop the interval. At threshold intensity, the temptation to push through is high. Don't." />
         </Warmup>
 
         <SteadyState Duration="300" Power="0.95" Cadence="55">
-            <textevent timeoffset="10" message="Interval 1. ~95% FTP, 50-60 rpm. Stay seated. 5 minutes." />
+            <textevent timeoffset="10" message="Interval 1. 95% FTP, 50-60 rpm. Stay seated. 5 minutes." />
             <textevent timeoffset="150" message="Halfway. Hold the power. Breathe." />
             <textevent timeoffset="270" message="30 seconds left. Hold cadence and power." />
         </SteadyState>
 
         <SteadyState Duration="150" Power="0.50">
             <textevent timeoffset="10" message="Recovery. Short: 2:30. Easy spin at any cadence." />
-            <textevent timeoffset="40" duration="30" message="Fact: even in torque intervals, pedal force stays below about 54% of your maximum (Barranco-Gil 2024). This is endurance work, not strength training." />
+            <textevent timeoffset="40" duration="30" message="Fact: in one small lab study of 11 cyclists, pedal force stayed below about 54% of their maximum, even in torque intervals. This is endurance work, not strength training." />
             <textevent timeoffset="120" message="Next interval in 30 seconds. Seated." />
         </SteadyState>
 
         <SteadyState Duration="300" Power="0.95" Cadence="55">
-            <textevent timeoffset="10" message="Interval 2. ~95% FTP, 50-60 rpm. Stay seated." />
+            <textevent timeoffset="10" message="Interval 2. 95% FTP, 50-60 rpm. Stay seated." />
             <textevent timeoffset="150" message="Halfway. Smooth pedal strokes." />
             <textevent timeoffset="270" message="30 seconds left." />
         </SteadyState>
 
         <SteadyState Duration="150" Power="0.50">
-            <textevent timeoffset="10" message="Recovery. Two down, three to go." />
+            <textevent timeoffset="10" message="Recovery. Easy spin. Two down, three to go." />
             <textevent timeoffset="40" duration="25" message="Tip: if you can't hold the power at this cadence, lower the workout intensity a few percent rather than grinding." />
             <textevent timeoffset="120" message="Knees still fine?" />
         </SteadyState>
 
         <SteadyState Duration="300" Power="0.95" Cadence="55">
-            <textevent timeoffset="10" message="Interval 3. ~95% FTP, 50-60 rpm. Stay seated." />
+            <textevent timeoffset="10" message="Interval 3. 95% FTP, 50-60 rpm. Stay seated." />
             <textevent timeoffset="150" message="Halfway. Seated, smooth strokes." />
             <textevent timeoffset="270" message="30 seconds left." />
         </SteadyState>
 
         <SteadyState Duration="150" Power="0.50">
-            <textevent timeoffset="10" message="Recovery. Three down, two to go." />
-            <textevent timeoffset="40" duration="30" message="At 250 W FTP, ~95% at 55 rpm is about 41 Nm of torque on each pedal stroke. More force per stroke than the Torque Endurance sessions." />
+            <textevent timeoffset="10" message="Recovery. Easy spin. Three down, two to go." />
+            <textevent timeoffset="40" duration="30" message="At 250 W FTP, 95% at 55 rpm is about 41 Nm of torque on each pedal stroke. More force per stroke than the Torque Endurance sessions." />
         </SteadyState>
 
         <SteadyState Duration="300" Power="0.95" Cadence="55">
-            <textevent timeoffset="10" message="Interval 4. ~95% FTP, 50-60 rpm. Stay seated." />
+            <textevent timeoffset="10" message="Interval 4. 95% FTP, 50-60 rpm. Stay seated." />
             <textevent timeoffset="150" message="Halfway. One more after this." />
             <textevent timeoffset="270" message="30 seconds left." />
         </SteadyState>
 
         <SteadyState Duration="150" Power="0.50">
-            <textevent timeoffset="10" message="Recovery. One more interval." />
+            <textevent timeoffset="10" message="Recovery. Easy spin. One more interval." />
             <textevent timeoffset="40" duration="20" message="If your knees are aching, skip the final interval. Protecting the joints is always the right call on torque work." />
             <textevent timeoffset="120" message="Final interval next. Seated." />
         </SteadyState>
 
         <SteadyState Duration="300" Power="0.95" Cadence="55">
-            <textevent timeoffset="10" message="Final interval. ~95% FTP, 50-60 rpm. Stay seated." />
+            <textevent timeoffset="10" message="Final interval. 95% FTP, 50-60 rpm. Stay seated." />
             <textevent timeoffset="150" message="Halfway. Last effort." />
             <textevent timeoffset="270" message="30 seconds. Finish it." />
         </SteadyState>

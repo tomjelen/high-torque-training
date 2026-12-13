@@ -38,7 +38,7 @@
         <SteadyState Duration="240" Power="0.50">
             <textevent timeoffset="10" duration="20" message="Recovery: 4 minutes, as long as the interval. Easy spin at any cadence." />
             <textevent timeoffset="60" duration="25" message="At the same power, 60-65 rpm means roughly 40-50% more force on each pedal stroke than 90 rpm. That extra force per stroke is the point of torque work." />
-            <textevent timeoffset="150" duration="30" message="Peter Schep, EF Pro Cycling Head of Performance: 'Begin with strength training sessions at 60 rpms at 80 to 85% of your FTP for 15 minutes.'" />
+            <textevent timeoffset="150" duration="30" message="Peter Schep, EF Pro Cycling Head of Performance, starts riders at '60 rpms at 80 to 85% of your FTP for 15 minutes.'" />
         </SteadyState>
 
         <SteadyState Duration="240" Power="0.80" Cadence="62">
@@ -60,7 +60,7 @@
         </SteadyState>
 
         <SteadyState Duration="240" Power="0.50">
-            <textevent timeoffset="10" message="Recovery. Three down, one to go." />
+            <textevent timeoffset="10" message="Recovery. Easy spin. Three down, one to go." />
             <textevent timeoffset="40" duration="30" message="Why 80% and not easier? EVOQ (Landry Bobo): 'If you go below tempo into zone 2, you probably won't be producing enough torque to make a meaningful difference.'" />
             <textevent timeoffset="160" duration="20" message="If your knees are aching, skip the final interval. Protecting the joints is always the right call on torque work." />
         </SteadyState>
@@ -73,7 +73,7 @@
 
         <Cooldown Duration="600" PowerLow="0.50" PowerHigh="0.40">
             <textevent timeoffset="30" message="Cool down. Spin easy at normal cadence." />
-            <textevent timeoffset="120" duration="25" message="Note how your knees feel. Any ache? Then repeat this session next week instead of moving on. If it keeps coming back, stop torque work and see a professional." />
+            <textevent timeoffset="120" duration="30" message="Note how your knees feel. Any ache? Then repeat this session next week instead of moving on. If it keeps coming back, stop torque work and see a professional." />
             <textevent timeoffset="270" duration="30" message="Ready to drop the cadence? Move on after two of these sessions if your knees were fine, you held the cadence, and you weren't wrecked the next day. Otherwise, repeat this one." />
             <textevent timeoffset="420" duration="20" message="Leave at least a full day before your next torque session. No back-to-back days." />
         </Cooldown>

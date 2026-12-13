@@ -54,7 +54,7 @@
         </SteadyState>
 
         <SteadyState Duration="240" Power="0.50">
-            <textevent timeoffset="2" message="Recovery. 4 minutes." />
+            <textevent timeoffset="2" message="Recovery. 4 minutes. Easy spin." />
             <textevent timeoffset="60" message="Knee check. Anything beyond muscle burn?" />
             <textevent timeoffset="180" message="Next interval. 50-60 rpm. Seated." />
         </SteadyState>
@@ -68,7 +68,7 @@
         </SteadyState>
 
         <SteadyState Duration="240" Power="0.50">
-            <textevent timeoffset="2" message="Recovery." />
+            <textevent timeoffset="2" message="Recovery. Easy spin." />
             <textevent timeoffset="60" duration="25" message="At 250 W FTP, 110% at 55 rpm is about 48 Nm of torque on each pedal stroke. Short reps, high force." />
             <textevent timeoffset="180" message="Next interval. 50-60 rpm. Seated." />
         </SteadyState>
@@ -82,7 +82,7 @@
         </SteadyState>
 
         <SteadyState Duration="240" Power="0.50">
-            <textevent timeoffset="2" message="Recovery." />
+            <textevent timeoffset="2" message="Recovery. Easy spin." />
             <textevent timeoffset="180" message="Next interval. 50-60 rpm. Seated." />
         </SteadyState>
 
@@ -95,7 +95,7 @@
         </SteadyState>
 
         <SteadyState Duration="240" Power="0.50">
-            <textevent timeoffset="2" message="Recovery." />
+            <textevent timeoffset="2" message="Recovery. Easy spin." />
             <textevent timeoffset="60" duration="20" message="Five down, one to go. If your knees are aching, skip the final interval." />
             <textevent timeoffset="180" message="Final interval. 50-60 rpm. Seated." />
         </SteadyState>

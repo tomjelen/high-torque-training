@@ -12,7 +12,7 @@
     <author>Tom Jelen</author>
     <name>HIIT 6x4</name>
     <activitySaveName>High Torque: HIIT 6x4 min ~120% FTP @ 60-70 rpm</activitySaveName>
-    <description>The HIIT session from Hebisz and Hebisz (2024, PLoS ONE) at its weeks 5–8 volume: six 4-minute intervals at 60–70 rpm with 8 minutes of active rest between them. Same intensity and recoveries as HIIT 4×4. Seated throughout. The study set the intervals at 90–100% of maximal aerobic power (Pmax) and the rest "at an intensity similar to the power achieved at VT1" (the first ventilatory threshold). It gives no FTP. ~120% FTP is estimated: in the paper's baseline values VT2 is about 75% of Pmax, so 90–100% of Pmax is ~120–136% of VT2, and I take FTP as roughly VT2 and use ~120%: the bottom of that range against the riders' starting fitness, mid-range (~113–132%) against their end-of-study fitness. This is the most uncertain number in the library. ~65% FTP for the rest is estimated the same way (VT1 is about 65% of VT2). The study riders rode outdoors uphill; this is an indoor adaptation at %FTP targets.</description>
+    <description>The HIIT session from Hebisz and Hebisz (2024, PLoS ONE) at its weeks 5–8 volume: six 4-minute intervals at 60–70 rpm with 8 minutes of active rest between them. Same intensity and recoveries as HIIT 4×4. Seated throughout (the study doesn't say; seated is this plan's rule for all low-cadence work). The study set the intervals at 90–100% of maximal aerobic power (Pmax) and the rest "at an intensity similar to the power achieved at VT1" (the first ventilatory threshold). It gives no FTP. ~120% FTP is estimated: in the paper's baseline values VT2 is about 73–75% of Pmax, so 90–100% of Pmax is ~120–136% of VT2, and I take FTP as roughly VT2 and use ~120%: the bottom of that range against the riders' starting fitness, mid-range (~113–132%) against their end-of-study fitness. This is the most uncertain number in the library. ~65% FTP for the rest is estimated the same way (VT1 is about 65% of VT2). The study riders rode outdoors uphill; this is an indoor adaptation at %FTP targets.</description>
     <sportType>bike</sportType>
     <tags />
     <workout>
@@ -42,7 +42,7 @@
         <SteadyState Duration="480" Power="0.65">
             <textevent timeoffset="2" message="Active rest. 8 minutes at ~65% FTP." />
             <textevent timeoffset="40" duration="25" message="Tip: if you can't hold the power at this cadence, lower the workout intensity a few percent rather than grinding." />
-            <textevent timeoffset="120" duration="30" message="Fact: in the study, the low-cadence group's VO2max rose about 9% and their maximal aerobic power about 8%. The normal-cadence group: about 4% and 3%." />
+            <textevent timeoffset="120" duration="30" message="Fact: in the study, the low-cadence group's VO2max per kg rose about 9% and their maximal aerobic power about 8%. The normal-cadence group's gains on both were smaller and not statistically significant." />
             <textevent timeoffset="300" message="Knee check. Any discomfort that feels joint-related?" />
             <textevent timeoffset="450" message="Next interval in 30 seconds. Seated. 60-70 rpm." />
         </SteadyState>
@@ -93,7 +93,6 @@
 
         <SteadyState Duration="480" Power="0.65">
             <textevent timeoffset="2" message="Active rest. Two more to go." />
-            <textevent timeoffset="60" duration="25" message="One small study: well-trained women aged 17-20, 12 per group. The paper reports no knee or injury monitoring. Promising, not proven." />
             <textevent timeoffset="300" message="Knee check. Final two intervals." />
             <textevent timeoffset="450" message="Interval 5 in 30 seconds. Seated. 60-70 rpm." />
         </SteadyState>

@@ -302,7 +302,7 @@ const LIBRARY_BASE: Workout[] = [
     ],
     source: 'housler',
     sourceNote:
-      "90% is the bottom of Housler's 90–105% (no source picks the point); recovery as long as the interval (15 min easy spin) has no source for this session.",
+      "90% is the bottom of Housler's 90–105% (no source picks the point); recovery as long as the interval (15 min easy spin) has no source for this session; coaches Wakefield and Rutberg (CTS) use it.",
     file: 'High Torque - Library/TE_3x15_90pct.zwo',
     people: ['Brendan Housler'],
     kind: 'moderate',
