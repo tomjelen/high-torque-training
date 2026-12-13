@@ -112,7 +112,7 @@ export default function NextSession({ step, week, nextLabel, stepEnds, onDone, o
             <p className="m-0 mt-1 text-xs text-neutral-600">
               Source:{' '}
               {workout.source === 'site' ? (
-                'my combination of advice from three coaches (Wakefield, Henderson, Schep)'
+                'a combination of advice from three coaches (Wakefield, Henderson, Schep); the combination has no source'
               ) : (
                 <>
                   {workout.people.join(', ')}

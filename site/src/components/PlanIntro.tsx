@@ -107,10 +107,9 @@ export default function PlanIntro({ started }: { started: boolean }) {
               <p className="m-0">
                 <sup className="mr-1">2</sup>
                 At second-threshold power, 90 rpm gave a 29% smaller kneecap compressive force than 70 rpm in 12
-                competitive cyclists (Bini &amp; Hume 2013, abstract only); applying it to 50–60 rpm is my extrapolation.
+                competitive cyclists (Bini &amp; Hume 2013, abstract only); applying it to 50–60 rpm is an extrapolation (no source).
                 The adaptation weeks combine three coaches' advice for riders new to torque work (Wakefield, Henderson,
-                Schep); the combination, the four-week arrangement and letting riders already used to torque work skip it
-                are mine.
+                Schep); the combination, the four-week arrangement and letting riders already used to torque work skip it have no source.
               </p>
               <p className="m-0">
                 Inspired by this{' '}
@@ -137,8 +136,7 @@ export default function PlanIntro({ started }: { started: boolean }) {
           </Fact>
           <Fact term="When">
             Coaches run this work in a stretch of weeks or with a seasonal emphasis (CTS: low-cadence work for a few weeks in the
-            build; EVOQ: year-round, the bulk in base, 1–2 sessions a month in season). The plan takes {BUILD_LENGTH}{' '}
-            weeks, more if you repeat a week. My suggestion: count back from when your season starts, or use the plan to get
+            build; EVOQ: year-round, the bulk in base, 1–2 sessions a month in season). The plan takes {BUILD_LENGTH}{' '} weeks ({BUILD_LENGTH - ADAPTATION_LENGTH} if you start at the build), more if you repeat a week. A suggestion (no source): count back from when your season starts, or use the plan to get
             dialled in on high-torque work, then keep 1–2 sessions a week in your normal training.
           </Fact>
           <Fact term="Progress">

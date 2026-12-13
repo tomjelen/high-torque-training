@@ -18,7 +18,7 @@ export default function UsageGuidelines() {
 
       <div className="px-4 pb-4 pt-3 border-t border-neutral-300 text-sm text-neutral-800 flex flex-col gap-5 md:grid md:grid-cols-3 md:gap-6">
         <div>
-          <h4 className="text-sm font-medium text-neutral-900 mb-2 mt-0">Moving on (my suggestion)</h4>
+          <h4 className="text-sm font-medium text-neutral-900 mb-2 mt-0">Moving on (a suggestion)</h4>
           <p className="m-0 mb-2">After the second ride of each session, move on to the next session only if:</p>
           <ul className="m-0 pl-5 space-y-1 list-disc">
             <li>your knees were fine, during and after;</li>
@@ -31,7 +31,7 @@ export default function UsageGuidelines() {
             <li>if knee pain keeps coming back, stop torque work and see a professional.</li>
           </ul>
           <p className="m-0 mt-2 text-xs text-neutral-600">
-            No coach or study gives a move-on test, so this one is mine.{' '}
+            No coach or study gives a move-on test, so this one has no source.{' '}
             <Link to="/rationale#move-on" className="text-accent hover:underline">
               Why →
             </Link>
@@ -42,8 +42,7 @@ export default function UsageGuidelines() {
           <h4 className="text-sm font-medium text-neutral-900 mb-2 mt-0">Breaks and restarting</h4>
           <ul className="m-0 pl-5 space-y-1 list-disc">
             <li>
-              After a break (illness, travel), the adaptation weeks 3–4 session is a good one to come back with. A suggestion of
-              mine.
+              After a break (illness, travel), the adaptation weeks 3–4 session is a good one to come back with. A suggestion, with no source.
             </li>
             <li>
               After a long break, restart the adaptation or the build, as you see fit: the plan's{' '}
@@ -53,7 +52,7 @@ export default function UsageGuidelines() {
         </div>
 
         <div>
-          <h4 className="text-sm font-medium text-neutral-900 mb-2 mt-0">Fitting it into ~10 hours/week (my suggestions)</h4>
+          <h4 className="text-sm font-medium text-neutral-900 mb-2 mt-0">Fitting it into ~10 hours/week (suggestions, no source)</h4>
           <ul className="m-0 pl-5 space-y-1 list-disc">
             <li>
               Swapping a torque session for one of your existing interval sessions is usually easier than adding one

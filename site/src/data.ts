@@ -179,10 +179,10 @@ export const SOURCES: Record<string, Source> = {
 
 // Adaptation phase workouts (weeks 1–4). A labelled composite: structure from
 // Wakefield (TTS #465), intensity from Henderson (Fast Talk
-// ep. 125) and Schep (EF); the 4-week arrangement is mine.
+// ep. 125) and Schep (EF); the 4-week arrangement has no source.
 // `source: 'site'` renders as plain text (no single source to cite).
 const ADAPTATION_SOURCE_NOTE =
-  "A combination of coaches' advice for riders starting torque work (the combination is mine). John Wakefield (That Triathlon Show #465): four 4-minute reps, around 60–65 rpm for riders new to it, rest as long as the rep. Neal Henderson (Fast Talk ep. 125, 2020): 75–85% of threshold at 50–60 rpm. Peter Schep (EF Pro Cycling): 80–85% of FTP. My choices: 80% FTP in weeks 1–2, and the 4-week arrangement."
+  "A combination of coaches' advice for riders starting torque work (the combination has no source). John Wakefield (That Triathlon Show #465): four 4-minute reps, around 60–65 rpm for riders new to it, rest as long as the rep. Neal Henderson (Fast Talk ep. 125, 2020): 75–85% of threshold at 50–60 rpm. Peter Schep (EF Pro Cycling): 80–85% of FTP. No source gives 80% FTP in weeks 1–2 or the 4-week arrangement."
 
 const ADAPTATION_PEOPLE = ['John Wakefield', 'Neal Henderson', 'Peter Schep']
 const HEBISZ_PEOPLE = ['R. Hebisz', 'P. Hebisz']
@@ -221,7 +221,7 @@ const ADAPTATION_BASE: Workout[] = [
 ]
 
 // The library, in display order: moderate → threshold → above threshold
-// (Schep, evidence file O1; EVOQ, O2); SIT (maximal) last is my choice (O9).
+// (Schep, evidence file O1; EVOQ, O2); SIT (maximal) last has no source (O9).
 const LIBRARY_BASE: Workout[] = [
   {
     id: 'te-3x8',
@@ -232,7 +232,7 @@ const LIBRARY_BASE: Workout[] = [
     ],
     source: 'housler',
     sourceNote:
-      "Scaled: 3 reps instead of Housler's 4. Recovery as long as the interval (8 min easy spin) is my choice, as coaches Wakefield and Rutberg (CTS) use.",
+      "Scaled: 3 reps instead of Housler's 4. Recovery as long as the interval (8 min easy spin) has no source for this session; coaches Wakefield and Rutberg (CTS) use it.",
     file: 'High Torque - Library/TE_3x8_95pct.zwo',
     people: ['Brendan Housler'],
     kind: 'moderate',
@@ -245,7 +245,7 @@ const LIBRARY_BASE: Workout[] = [
       { label: 'Cadence', value: '60–70 rpm' },
     ],
     source: 'housler',
-    sourceNote: 'Recovery as long as the interval (8 min easy spin) is my choice, as coaches Wakefield and Rutberg (CTS) use.',
+    sourceNote: 'Recovery as long as the interval (8 min easy spin) has no source for this session; coaches Wakefield and Rutberg (CTS) use it.',
     file: 'High Torque - Library/TE_4x8_95pct.zwo',
     people: ['Brendan Housler'],
     kind: 'moderate',
@@ -259,7 +259,7 @@ const LIBRARY_BASE: Workout[] = [
     ],
     source: 'housler',
     sourceNote:
-      "90% is the bottom of Housler's 90–105% (my choice); recovery as long as the interval (15 min easy spin) is my choice.",
+      "90% is the bottom of Housler's 90–105% (no source picks the point); recovery as long as the interval (15 min easy spin) has no source for this session.",
     file: 'High Torque - Library/TE_3x15_90pct.zwo',
     people: ['Brendan Housler'],
     kind: 'moderate',
@@ -285,7 +285,7 @@ const LIBRARY_BASE: Workout[] = [
       { label: 'Cadence', value: '50–60 rpm' },
     ],
     source: 'evoq',
-    sourceNote: 'EVOQ (Bobo) gives 6×2–3 min at 105–110%. 2.5 min, 110% and the 4-min recovery are my picks.',
+    sourceNote: 'EVOQ (Bobo) gives 6×2–3 min at 105–110%. No source picks 2.5 min or 110%, or gives the 4-min recovery.',
     file: 'High Torque - Library/TorqueMax_110pct.zwo',
     people: ['Landry Bobo'],
     kind: 'above-threshold',
@@ -312,7 +312,7 @@ const LIBRARY_BASE: Workout[] = [
       { label: 'Cadence', value: '60–70 rpm' },
     ],
     source: 'hebisz2024',
-    sourceNote: '~120% FTP and the ~65% recoveries are my estimates from the paper.',
+    sourceNote: '~120% FTP and the ~65% recoveries are estimated from the paper; no source gives them.',
     file: 'High Torque - Library/HIIT_4x4_120pct.zwo',
     people: HEBISZ_PEOPLE,
     kind: 'above-threshold',
@@ -325,7 +325,7 @@ const LIBRARY_BASE: Workout[] = [
       { label: 'Cadence', value: '60–70 rpm' },
     ],
     source: 'hebisz2024',
-    sourceNote: '~120% FTP and the ~65% recoveries are my estimates from the paper.',
+    sourceNote: '~120% FTP and the ~65% recoveries are estimated from the paper; no source gives them.',
     file: 'High Torque - Library/HIIT_6x4_120pct.zwo',
     people: HEBISZ_PEOPLE,
     kind: 'above-threshold',
@@ -338,7 +338,7 @@ const LIBRARY_BASE: Workout[] = [
       { label: 'Cadence', value: '50–60 rpm' },
     ],
     source: 'hebisz2024',
-    sourceNote: '~65% FTP recoveries are my estimate.',
+    sourceNote: '~65% FTP recoveries are estimated from the paper; no source gives them.',
     file: 'High Torque - Library/SIT_2sets.zwo',
     people: HEBISZ_PEOPLE,
     kind: 'maximal',
@@ -351,7 +351,7 @@ const LIBRARY_BASE: Workout[] = [
       { label: 'Cadence', value: '50–60 rpm' },
     ],
     source: 'hebisz2024',
-    sourceNote: '~65% FTP recoveries are my estimate.',
+    sourceNote: '~65% FTP recoveries are estimated from the paper; no source gives them.',
     file: 'High Torque - Library/SIT_3sets.zwo',
     people: HEBISZ_PEOPLE,
     kind: 'maximal',

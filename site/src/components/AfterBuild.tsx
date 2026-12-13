@@ -31,7 +31,7 @@ export default function AfterBuild() {
       <div className="flex flex-col gap-2">
         <p className="m-0">
           <strong className="font-medium text-neutral-900">Free choice from the library.</strong> No rotation, no "next
-          session". A hint of mine: mix medium sessions (Torque Endurance, Threshold) with hard ones (TorqueMax,
+          session". A hint (no source): mix medium sessions (Torque Endurance, Threshold) with hard ones (TorqueMax,
           Rüegg, HIIT, SIT).
         </p>
         <p className="m-0">
