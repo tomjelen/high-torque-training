@@ -1,10 +1,11 @@
-import { BUILD_LENGTH } from './utils/build-plan'
+import { ADAPTATION_LENGTH, BUILD_LENGTH } from './utils/build-plan'
 import type { AppState } from './types'
 
 const KEY = 'ht-state'
 
 export const DEFAULT_STATE: AppState = {
   buildProgress: 0,
+  skippedAdaptation: false,
   log: [],
   workoutsDownloadedDate: null,
 }
@@ -27,8 +28,10 @@ export function loadState(): AppState {
     const raw = localStorage.getItem(KEY)
     if (!raw) return DEFAULT_STATE
     const parsed = JSON.parse(raw) as Partial<AppState> | null
+    const buildProgress = validProgress(parsed?.buildProgress)
     return {
-      buildProgress: validProgress(parsed?.buildProgress),
+      buildProgress,
+      skippedAdaptation: parsed?.skippedAdaptation === true && buildProgress >= ADAPTATION_LENGTH,
       log: Array.isArray(parsed?.log) ? parsed.log : [],
       workoutsDownloadedDate: typeof parsed?.workoutsDownloadedDate === 'string' ? parsed.workoutsDownloadedDate : null,
     }

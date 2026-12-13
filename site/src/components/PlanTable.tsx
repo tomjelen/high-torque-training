@@ -40,26 +40,27 @@ for (const s of BUILD_STEPS) {
 
 interface Props {
   progress: number
+  skippedAdaptation: boolean
   onOption: (option: PlanOption) => void
 }
 
 // The plan at a glance: a training-load strip, then one row per week, each
 // with its session's shape on the shared scale, so the plan visibly gets
 // harder from top to bottom.
-export default function PlanTable({ progress, onOption }: Props) {
+export default function PlanTable({ progress, skippedAdaptation, onOption }: Props) {
   return (
     <section aria-labelledby="plan-heading" className="border border-neutral-300 rounded-sm mb-5 bg-white">
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 py-2.5 bg-neutral-100 border-b border-neutral-300">
         <div className="flex flex-wrap items-baseline gap-x-3">
           <h2 id="plan-heading" className="m-0 text-base font-medium text-neutral-900">
-            The 12-week plan
+            {skippedAdaptation ? 'The plan: the 8-week build' : 'The 12-week plan'}
           </h2>
           <span className="text-xs text-neutral-600">two weeks on each session · one session a week · shapes on one time scale</span>
         </div>
-        <PlanOptions progress={progress} onOption={onOption} />
+        <PlanOptions progress={progress} skippedAdaptation={skippedAdaptation} onOption={onOption} />
       </div>
 
-      <LoadStrip progress={progress} />
+      <LoadStrip progress={progress} skippedAdaptation={skippedAdaptation} />
 
       <div className="hidden lg:grid grid-cols-[5.5rem_minmax(0,1fr)_7rem_5rem_7rem_6rem_6rem] gap-x-3 px-4 py-1.5 text-xs text-neutral-500 border-y border-neutral-300">
         <span>Week</span>
@@ -92,7 +93,7 @@ export default function PlanTable({ progress, onOption }: Props) {
                       <span className="text-rpm">{drop.to}</span> (was {drop.from})
                     </li>
                   )}
-                  <WeekRow week={week} progress={progress} />
+                  <WeekRow week={week} progress={progress} skippedAdaptation={skippedAdaptation} />
                 </Fragment>
               )
             })}
@@ -104,11 +105,11 @@ export default function PlanTable({ progress, onOption }: Props) {
   )
 }
 
-function WeekRow({ week, progress }: { week: BuildWeek; progress: number }) {
+function WeekRow({ week, progress, skippedAdaptation }: { week: BuildWeek; progress: number; skippedAdaptation: boolean }) {
   const step = stepOf(week)
   const w = step.workout
   const chart = chartWorkoutFor(w)
-  const status = weekStatus(week, progress)
+  const status = weekStatus(week, progress, skippedAdaptation)
   const min = durationMinFor(w)
   const rows = chart ? intervalRows(chart.blocks) : []
   const next = status === 'current'
@@ -157,6 +158,7 @@ function WeekRow({ week, progress }: { week: BuildWeek; progress: number }) {
 
 function StatusText({ status }: { status: ReturnType<typeof weekStatus> }) {
   if (status === 'done') return <span className="text-green-700">✓ done</span>
+  if (status === 'skipped') return <span className="text-neutral-500">skipped</span>
   if (status === 'current')
     return (
       <a href="#next" className="font-medium text-accent hover:underline">
@@ -168,14 +170,14 @@ function StatusText({ status }: { status: ReturnType<typeof weekStatus> }) {
 
 // Estimated TSS per week, with the two parts of the plan under it and the
 // weeks done filled in.
-function LoadStrip({ progress }: { progress: number }) {
+function LoadStrip({ progress, skippedAdaptation }: { progress: number; skippedAdaptation: boolean }) {
   return (
     <div className="px-4 pt-3 pb-3" aria-hidden="true">
       <div className="text-xs text-neutral-500 mb-1">TSS (est.) per week</div>
       <div className="grid grid-cols-12 gap-0.5 items-end h-12">
         {BUILD_WEEKS.map((week) => {
           const tss = stepOf(week).workout.tss ?? 0
-          const status = weekStatus(week, progress)
+          const status = weekStatus(week, progress, skippedAdaptation)
           const adapt = week.phase === 'adaptation'
           const fill =
             status === 'done' ? (adapt ? 'bg-adapt' : 'bg-build') : adapt ? 'bg-adapt/25' : 'bg-build/25'

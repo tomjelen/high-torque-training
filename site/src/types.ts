@@ -55,6 +55,9 @@ export interface LogEntry {
 export interface AppState {
   // Weeks of the 12-week plan moved on from (0-12).
   buildProgress: number
+  // The rider chose "Start at the build" (riders already used to torque
+  // work): the adaptation weeks count as skipped, not ridden.
+  skippedAdaptation: boolean
   log: LogEntry[]
   // The ZWO_WORKOUTS_LAST_UPDATED value captured when the user last downloaded
   // the zip. null = never downloaded. Drives the "Workouts updated" notice.

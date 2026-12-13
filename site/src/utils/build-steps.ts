@@ -79,10 +79,12 @@ export const FIRST_BUILD_STEP: BuildStep = STEPS_BY_PHASE.build[0]
 
 // A week (by its running 1–12 number) against progress: done, the one you're
 // on, or later.
-export type WeekStatus = 'done' | 'current' | 'later'
-export function weekStatus(week: BuildWeek, progress: number): WeekStatus {
+export type WeekStatus = 'done' | 'skipped' | 'current' | 'later'
+// Adaptation weeks passed over with "Start at the build" are 'skipped'.
+export function weekStatus(week: BuildWeek, progress: number, skippedAdaptation = false): WeekStatus {
   const index = week.week - 1
-  return index < progress ? 'done' : index === progress ? 'current' : 'later'
+  if (index < progress) return skippedAdaptation && week.phase === 'adaptation' ? 'skipped' : 'done'
+  return index === progress ? 'current' : 'later'
 }
 
 export function isStepDone(step: BuildStep, progress: number): boolean {

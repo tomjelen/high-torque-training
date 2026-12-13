@@ -8,7 +8,7 @@ import UsageGuidelines from './UsageGuidelines'
 import { shouldShowUpdateBadge } from './update-badge'
 import { confettiBurst } from '../lib/confetti'
 import { BUILD_STEPS, nextLabel, stepEndsAt, stepIndexForProgress } from '../utils/build-steps'
-import { currentWeek, isBuildDone, moveOn, resetAdaptation, resetBuild, skipAdaptation, undoMoveOn } from '../utils/build-plan'
+import { ADAPTATION_LENGTH, currentWeek, isBuildDone, moveOn, resetAdaptation, resetBuild, skipAdaptation, undoMoveOn } from '../utils/build-plan'
 import type { AppState } from '../types'
 
 interface Props {
@@ -19,10 +19,12 @@ interface Props {
   loaded: boolean
 }
 
-const PLAN_OPTION: Record<PlanOption, (progress: number) => number> = {
-  skipAdaptation,
-  restartAdaptation: resetAdaptation,
-  restartBuild: resetBuild,
+// What each Options item does to the saved state. Starting at the build
+// marks the adaptation skipped; restarting the adaptation clears that.
+const PLAN_OPTION: Record<PlanOption, (s: AppState) => Partial<AppState>> = {
+  skipAdaptation: (s) => ({ buildProgress: skipAdaptation(s.buildProgress), skippedAdaptation: true }),
+  restartAdaptation: () => ({ buildProgress: resetAdaptation(), skippedAdaptation: false }),
+  restartBuild: (s) => ({ buildProgress: resetBuild(s.buildProgress) }),
 }
 
 // Bring an element to the top of the view after the next paint (it may only
@@ -56,6 +58,16 @@ export default function PlanPage({ state, setState, loaded }: Props) {
     setState((s) => ({ ...s, buildProgress: next(s.buildProgress) }))
   }
 
+  function onOption(option: PlanOption) {
+    moved.current = true
+    setState((s) => ({ ...s, ...PLAN_OPTION[option](s) }))
+  }
+
+  // Build week 1 after "Start at the build": the week before was skipped, not
+  // ridden, so there is nothing to step back to (Options can restart it).
+  const skipped = state.skippedAdaptation
+  const canGoBack = progress > 0 && !(skipped && progress === ADAPTATION_LENGTH)
+
   function onDone() {
     // Finishing week 12: confetti (Tom's request).
     if (isBuildDone(moveOn(progress))) confettiBurst()
@@ -80,7 +92,7 @@ export default function PlanPage({ state, setState, loaded }: Props) {
       {updated && install('compact')}
 
       {done ? (
-        <PlanDone onBackOneWeek={() => setProgress(undoMoveOn)} />
+        <PlanDone skippedAdaptation={skipped} onBackOneWeek={() => setProgress(undoMoveOn)} />
       ) : (
         week &&
         step && (
@@ -92,12 +104,12 @@ export default function PlanPage({ state, setState, loaded }: Props) {
             nextLabel={nextLabel(progress)}
             stepEnds={stepEndsAt(progress)}
             onDone={onDone}
-            onBackOneWeek={progress > 0 ? () => setProgress(undoMoveOn) : undefined}
+            onBackOneWeek={canGoBack ? () => setProgress(undoMoveOn) : undefined}
           />
         )
       )}
 
-      <PlanTable progress={progress} onOption={(o) => setProgress(PLAN_OPTION[o])} />
+      <PlanTable progress={progress} skippedAdaptation={skipped} onOption={onOption} />
 
       <UsageGuidelines />
 

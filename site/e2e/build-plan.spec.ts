@@ -95,9 +95,18 @@ test.describe('The plan', () => {
     await page.getByRole('button', { name: 'Start at the build', exact: true }).click()
     await page.getByRole('button', { name: 'Yes, start the build', exact: true }).click()
     await expectWeek(page, 'Build · week 1 of 8')
-    expect((await storedState(page)).buildProgress).toBe(4)
+    expect(await storedState(page)).toMatchObject({ buildProgress: 4, skippedAdaptation: true })
+    // The adaptation weeks read "skipped", not done, and there is no week to go back to.
+    await expect(page.getByRole('heading', { name: 'The plan: the 8-week build' })).toBeVisible()
+    await expect(page.getByRole('listitem').filter({ hasText: 'skipped' }).filter({ visible: true })).toHaveCount(4)
+    await expect(next(page).getByRole('button', { name: /Back one week/ })).toHaveCount(0)
+    await done(page, 8)
+    await expect(page.getByText('Build ridden', { exact: true })).toBeVisible()
+    await expect(page.getByText(/^8 weeks · /)).toBeVisible()
+    await page.getByRole('button', { name: /Back one week/ }).click()
     await restart(page, 'adaptation')
     await expectWeek(page, 'Adaptation · week 1 of 4')
+    expect((await storedState(page)).skippedAdaptation).toBe(false)
   })
 
   test('twelve weeks done → "Plan done" in view, no next session', async ({ page }) => {

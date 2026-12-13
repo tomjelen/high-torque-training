@@ -28,6 +28,12 @@ describe('loadState', () => {
     saveState({ ...DEFAULT_STATE, buildProgress: 7 })
     expect(loadState().buildProgress).toBe(7)
   })
+  test('skippedAdaptation round-trips, and only counts once past the adaptation', () => {
+    saveState({ ...DEFAULT_STATE, buildProgress: 6, skippedAdaptation: true })
+    expect(loadState().skippedAdaptation).toBe(true)
+    localStorage.setItem(KEY, JSON.stringify({ buildProgress: 2, skippedAdaptation: true }))
+    expect(loadState().skippedAdaptation).toBe(false)
+  })
   test.each([-1, 99, 'x', 2.5])('invalid buildProgress %s loads as 0', (v) => {
     localStorage.setItem(KEY, JSON.stringify({ buildProgress: v }))
     expect(loadState().buildProgress).toBe(0)
