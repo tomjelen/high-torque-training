@@ -20,7 +20,7 @@ Every source in this document carries one of four trust categories:
 
 | Category | What it means | Sources here |
 |---|---|---|
-| **Research** | Peer-reviewed studies. Where only the abstract was read, I say "abstract only" and claim nothing beyond it. | Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Barranco-Gil 2024, Hansen & Rønnestad 2017, Ahlquist 1992, Bini & Hume 2013, Johnston 2017, Ebbecke 2026, Pallarés 2025, Barranco-Gil 2025, de Pablos 2025 (conference abstract), de Pablos 2026 review |
+| **Research** | Peer-reviewed studies. Where only the abstract was read, I say "abstract only" and claim nothing beyond it. | Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Paton 2009, Barranco-Gil 2024, Hansen & Rønnestad 2017, Ahlquist 1992, Bini & Hume 2013, Johnston 2017, Ebbecke 2026, Pallarés 2025, Barranco-Gil 2025, de Pablos 2025 (conference abstract), de Pablos 2026 review |
 | **Elite / pro-team coach** | Coaches who work with elite and WorldTour riders. | Peter Schep (EF Pro Cycling), John Wakefield (Red Bull – BORA – hansgrohe), Neal Henderson |
 | **Coaching business** | Established coaching companies that publish their methods. | EVOQ.BIKE (Landry Bobo, Brendan Housler), CTS (Jim Rutberg, Adam Pulford) |
 | **Media relay** | Outlets that report on other people's work: shows and newsletters where the host or writer relays what coaches and studies say. I follow them to their own sources and never use them as the basis for a number. A podcast where the coach speaks (Fast Talk with Henderson, That Triathlon Show with Wakefield, the EVOQ podcast) counts as that coach's source, not as media relay. | Roadman Cycling Podcast, Knowledge is Watt |
@@ -45,7 +45,7 @@ Torque figures in this document assume a 250 W FTP and the middle of the cadence
 
 The honest summary of the studies below:
 
-- **High intensity at low cadence** has one small positive trial (Hebisz 2024).
+- **High intensity at low cadence** has one small positive trial of this format (Hebisz 2024), and an older, smaller trial of low-cadence sprints mixed with jumps points the same way (Paton 2009, abstract only).
 - **Near-maximal force efforts** have two positive trials for strength and sprint power from one research group (Barranco-Gil and Pallarés 2025, two papers on one trial; de Pablos 2026, HIGH-Load), but in de Pablos 2026 the difference between the high- and low-load groups was not statistically significant. No library workout uses this format.
 - **Moderate, threshold-level torque sessions** have thin and mixed evidence: a small, tentative positive result (Nimmerichter 2012), a null result at 40 rpm (Kristoffersen 2014), de Pablos' low-load group (5 × 4 min at about 80–85% FTP, estimated, and 50 rpm), which showed no significant change within the group but did beat the control group on one measure, and the same protocol in an earlier trial by that group, which changed nothing (de Pablos 2025, conference abstract).
 - Hebisz and de Pablos each tested their own multi-week arrangement. **No study has tested this site's arrangement** (the order of the build, the two weeks per session, what to do after the build).
@@ -124,6 +124,12 @@ The same arithmetic puts "similar to VT1" at about 65% FTP (VT1/VT2 = 0.65), so 
 > Kristoffersen M, Gundersen H, Leirdal S, Iversen VV (2014). Front Physiol 5:34. [Research, full text read.]
 
 22 well-trained veteran cyclists (mean age ~47), 12 weeks. The low-cadence group added 5 × 6 min at 40 rpm at 73–82% of max heart rate twice a week: no significant effect on any measure. The comparison group added 90 min a week at free cadence and the same intensity, and improved within its own group (VO2max, lactate-threshold power, 30-min power); the paper reports no significant difference between the groups except in the change in freely chosen cadence. 40 rpm is below this site's 50-rpm floor, intensity was set by heart rate, no group trained without adding anything, and the comparison group spent more time at the target heart rate (90 min a week against 60 min of 40-rpm intervals), so it is not a clean "moderate intensity doesn't work" result.
+
+### Paton 2009: low-cadence sprints, an older and smaller trial
+
+> Paton CD, Hopkins WG, Cook C (2009). J Strength Cond Res 23(6):1758–1763. [Research, abstract only.]
+
+18 road cyclists, 4 weeks. Both groups replaced part of their usual training with eight 30-minute sessions: sets of explosive single-leg jumps alternating with sets of high-intensity sprints on an ergometer, at 60–70 rpm or at 110–120 rpm. The low-cadence group improved more than the high-cadence group: by 2.5% in 60-second mean power, 3.6% in peak power in an incremental test and 7.0% in power at 4 mM lactate. Only the last is clear of zero within the study's 90% confidence limits (±4.8%, ±3.7% and ±5.9%). The authors conclude that low cadence is "probably more effective". The comparison was 110–120 rpm, not free cadence; jumps were part of every session; and the sessions replaced training rather than adding to it. No library workout uses this format. In short: **a small trial pointing the same way as Hebisz, with wide margins.**
 
 ---
 
@@ -373,7 +379,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 | Claim | Confidence |
 |---|---|
 | Low cadence beat free cadence for VO2max per kg and Pmax in HIIT and SIT (Hebisz 2024) | Low-medium: one small study of 24 young women; intervals ridden outdoors uphill; every hard session at low cadence; no other trial of this format |
-| The best evidence is for hard efforts at low cadence (high power or near-maximal force) | Low-medium: Hebisz 2024 for high power (one study); de Pablos 2026 HIGH-Load and Barranco-Gil/Pallarés 2025 for near-maximal force (one research group; HIGH vs LOW not significant) |
+| The best evidence is for hard efforts at low cadence (high power or near-maximal force) | Low-medium: Hebisz 2024 for high power (one study; Paton 2009, abstract only, points the same way); de Pablos 2026 HIGH-Load and Barranco-Gil/Pallarés 2025 for near-maximal force (one research group; HIGH vs LOW not significant) |
 | Moderate, threshold-level torque sessions help | Low: thin and mixed (Nimmerichter 2012 small positive; Kristoffersen 2014 null at 40 rpm; de Pablos 2026 LOW-Load no significant within-group change but beat control on Wingate mean power; de Pablos 2025 null, conference abstract) |
 | Adding torque sessions to normal training helps | Low-medium for near-maximal efforts (de Pablos 2026 HIGH-Load, abstract only; Barranco-Gil/Pallarés 2025); Low for moderate torque intervals (de Pablos 2026 LOW-Load beat control on one measure; de Pablos 2025 null). All these trials added 2 sessions a week, not 1 |
 | Zone 2 low-cadence work is too easy to count | Medium: EVOQ (written, "probably"), CTS (Pulford, video); no trial. Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones |
@@ -410,27 +416,28 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 12. de Pablos R, Sánchez-Redondo IR, Alejo LB, Pallarés JG, Barranco-Gil D, Valenzuela PL (2026). *Resistance Training for Cyclists: Scientific Evidence and Practical Recommendations.* Scand J Med Sci Sports 36(10):e70377. PubMed 42828469. https://pmc.ncbi.nlm.nih.gov/articles/PMC13633594/ (full text, torque training section and Table 2)
 13. de Pablos R, Pallarés JG, Alejo LB, Martínez-Cava A, Valenzuela PL, Sánchez-Redondo IR, Revuelta C, Lucía A, Barranco-Gil D (2025). *Traditional Resistance Training versus Torque Training: A Randomized Controlled Trial.* J Sci Cycling 14(2), article 7 (Science and Cycling conference, Lille 2025). https://www.jsc-journal.com/index.php/JSC/article/download/1017/859/5648 (conference abstract, read in full)
 14. Barranco-Gil D, Hernández-Belmonte A, Rodríguez-Rielves V, Iriberri J, Martínez-Cava A, Buendía-Romero Á, Alejo LB, Franco-López F, Sánchez-Redondo IR, de Pablos R, Lucia A, Valenzuela PL, Pallarés JG (2025). *Off- and On-Bike Resistance Training in Cyclists: A Randomized Controlled Trial.* Med Sci Sports Exerc 57(2):296–304. PubMed 39231694. https://pubmed.ncbi.nlm.nih.gov/39231694/ (abstract only)
+15. Paton CD, Hopkins WG, Cook C (2009). *Effects of low- vs. high-cadence interval training on cycling performance.* J Strength Cond Res 23(6):1758–1763. PubMed 19675486. (abstract only) https://pubmed.ncbi.nlm.nih.gov/19675486/
 
 **Elite / pro-team coaches**
 
-15. EF Pro Cycling, *Pro Workouts: Torque Efforts with Noemi Rueegg*, 22 Feb 2024 (Noemi Rüegg's session; progression advice from Peter Schep, EF Pro Cycling Head of Performance). https://www.efprocycling.com/tips-recipes/noemi-rueegg-torque-workouts/
-16. John Wakefield, That Triathlon Show #465 (podcast). https://scientifictriathlon.com/tts465/
-17. John Wakefield, Science to Sport, *The Best Interval Training Sessions for Cyclists – How, When & Why To Do Them*, 6 Feb 2026 (updated 18 Feb 2026).
-18. Neal Henderson on Fast Talk, episode 125 (20 Aug 2020), *Put It in the Big Gear: We Explore Low-Cadence, High-Torque Training*. https://www.fasttalklabs.com/fast-talk/neal-henderson-put-it-in-the-big-gear-we-explore-low-cadence-high-torque-training/
+16. EF Pro Cycling, *Pro Workouts: Torque Efforts with Noemi Rueegg*, 22 Feb 2024 (Noemi Rüegg's session; progression advice from Peter Schep, EF Pro Cycling Head of Performance). https://www.efprocycling.com/tips-recipes/noemi-rueegg-torque-workouts/
+17. John Wakefield, That Triathlon Show #465 (podcast). https://scientifictriathlon.com/tts465/
+18. John Wakefield, Science to Sport, *The Best Interval Training Sessions for Cyclists – How, When & Why To Do Them*, 6 Feb 2026 (updated 18 Feb 2026).
+19. Neal Henderson on Fast Talk, episode 125 (20 Aug 2020), *Put It in the Big Gear: We Explore Low-Cadence, High-Torque Training*. https://www.fasttalklabs.com/fast-talk/neal-henderson-put-it-in-the-big-gear-we-explore-low-cadence-high-torque-training/
 
 **Coaching businesses**
 
-19. EVOQ.BIKE (Landry Bobo), *Low Cadence Cycling: How Torque Training Makes You Faster*, 1 Jan 2026. https://www.evoq.bike/blog/low-cadence-cycling-how-torque-training-makes-you-faster
-20. EVOQ.BIKE (Brendan Housler), *Gravel Racing & Training Tips*, 3 Aug 2020. https://www.evoq.bike/blog/gravel-racing-training-tips
-21. EVOQ.BIKE podcast (Housler and Bobo), *Is Your Torque Training Hard Enough for Improvement?* https://www.youtube.com/watch?v=WdNODDcHC18
-22. CTS (Jim Rutberg), *To Climb Faster, Start With This Low-Cadence High-Torque Cycling Workout*, updated 7 Mar 2025. https://trainright.com/cycle-uphill-faster-with-low-cadence-high-torque-workout/
-23. CTS (Adam Pulford), *Low Cadence ≠ Torque Training. Here's What Actually Works* (video). https://www.youtube.com/watch?v=FhEwwMhdekM
+20. EVOQ.BIKE (Landry Bobo), *Low Cadence Cycling: How Torque Training Makes You Faster*, 1 Jan 2026. https://www.evoq.bike/blog/low-cadence-cycling-how-torque-training-makes-you-faster
+21. EVOQ.BIKE (Brendan Housler), *Gravel Racing & Training Tips*, 3 Aug 2020. https://www.evoq.bike/blog/gravel-racing-training-tips
+22. EVOQ.BIKE podcast (Housler and Bobo), *Is Your Torque Training Hard Enough for Improvement?* https://www.youtube.com/watch?v=WdNODDcHC18
+23. CTS (Jim Rutberg), *To Climb Faster, Start With This Low-Cadence High-Torque Cycling Workout*, updated 7 Mar 2025. https://trainright.com/cycle-uphill-faster-with-low-cadence-high-torque-workout/
+24. CTS (Adam Pulford), *Low Cadence ≠ Torque Training. Here's What Actually Works* (video). https://www.youtube.com/watch?v=FhEwwMhdekM
 
 **Media relay**
 
-24. Roadman Cycling Podcast, https://www.youtube.com/watch?v=tcar3G2v73I (the episode that inspired this site, and the nearest source for the move-on rule).
-25. Knowledge is Watt #58, *High Intensity Torque Training Can Increase Cycling Performance*. https://knowledgeiswatt.substack.com/p/58-high-intensity-torque-training (commentary on Hebisz 2024; background reading only).
+25. Roadman Cycling Podcast, https://www.youtube.com/watch?v=tcar3G2v73I (the episode that inspired this site, and the nearest source for the move-on rule).
+26. Knowledge is Watt #58, *High Intensity Torque Training Can Increase Cycling Performance*. https://knowledgeiswatt.substack.com/p/58-high-intensity-torque-training (commentary on Hebisz 2024; background reading only).
 
 **Zwift**
 
-26. Zwift support: "Workout Mode for Cycling" (workout intensity ±25%) and "ERG Mode in Workouts".
+27. Zwift support: "Workout Mode for Cycling" (workout intensity ±25%) and "ERG Mode in Workouts".

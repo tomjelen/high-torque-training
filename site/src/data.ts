@@ -58,6 +58,14 @@ export const SOURCES: Record<string, Source> = {
       'Kristoffersen M, Gundersen H, Leirdal S, Iversen VV (2014). Low cadence interval training at moderate intensity does not improve cycling performance in highly trained veteran cyclists. Front Physiol 5:34. (full text)',
     url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3907705/',
   },
+  paton2009: {
+    key: 'paton2009',
+    category: 'research',
+    shortName: 'Paton 2009',
+    fullCitation:
+      'Paton CD, Hopkins WG, Cook C (2009). Effects of low- vs. high-cadence interval training on cycling performance. J Strength Cond Res 23(6):1758–1763. PubMed 19675486. (abstract only)',
+    url: 'https://pubmed.ncbi.nlm.nih.gov/19675486/',
+  },
   barrancoGil2024: {
     key: 'barrancoGil2024',
     category: 'research',

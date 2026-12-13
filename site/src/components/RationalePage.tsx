@@ -115,7 +115,7 @@ function renderBody(id: string) {
               <tr>
                 <td><strong>Research</strong></td>
                 <td>Peer-reviewed studies. Where only the abstract was read, I say "abstract only" and claim nothing beyond it.</td>
-                <td>Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Barranco-Gil 2024, Hansen &amp; Rønnestad 2017, Ahlquist 1992, Bini &amp; Hume 2013, Johnston 2017, Ebbecke 2026, Pallarés 2025, Barranco-Gil 2025, de Pablos 2025 (conference abstract), de Pablos 2026 review</td>
+                <td>Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Paton 2009, Barranco-Gil 2024, Hansen &amp; Rønnestad 2017, Ahlquist 1992, Bini &amp; Hume 2013, Johnston 2017, Ebbecke 2026, Pallarés 2025, Barranco-Gil 2025, de Pablos 2025 (conference abstract), de Pablos 2026 review</td>
               </tr>
               <tr>
                 <td><strong>Elite / pro-team coach</strong></td>
@@ -184,7 +184,7 @@ function renderBody(id: string) {
           <p>The honest summary of the studies below:</p>
           <ul>
             <li>
-              <strong>High intensity at low cadence</strong> has one small positive trial (Hebisz 2024).
+              <strong>High intensity at low cadence</strong> has one small positive trial of this format (Hebisz 2024), and an older, smaller trial of low-cadence sprints mixed with jumps points the same way (Paton 2009, abstract only).
             </li>
             <li>
               <strong>Near-maximal force efforts</strong> have two positive trials for strength and sprint power from one research group (Barranco-Gil
@@ -416,6 +416,12 @@ function renderBody(id: string) {
             comparison group spent more time at the target heart rate (90 min a week against 60 min of 40-rpm
             intervals), so it is not a clean "moderate intensity doesn't work" result.
             <Cite sourceKey="kristoffersen2014" />
+          </p>
+
+          <h4>Paton 2009: low-cadence sprints, an older and smaller trial</h4>
+          <p>
+            18 road cyclists, 4 weeks. Both groups replaced part of their usual training with eight 30-minute sessions: sets of explosive single-leg jumps alternating with sets of high-intensity sprints on an ergometer, at 60–70 rpm or at 110–120 rpm. The low-cadence group improved more than the high-cadence group: by 2.5% in 60-second mean power, 3.6% in peak power in an incremental test and 7.0% in power at 4 mM lactate. Only the last is clear of zero within the study's 90% confidence limits (±4.8%, ±3.7% and ±5.9%). The authors conclude that low cadence is &quot;probably more effective&quot;. The comparison was 110–120 rpm, not free cadence; jumps were part of every session; and the sessions replaced training rather than adding to it. No library workout uses this format. In short: <strong>a small trial pointing the same way as Hebisz, with wide margins.</strong>
+            <Cite sourceKey="paton2009" />
           </p>
         </>
       )
@@ -990,7 +996,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'The best evidence is for hard efforts at low cadence (high power or near-maximal force)',
-    'Low-medium: Hebisz 2024 for high power (one study); de Pablos 2026 HIGH-Load and Barranco-Gil/Pallarés 2025 for near-maximal force (one research group; HIGH vs LOW not significant)',
+    'Low-medium: Hebisz 2024 for high power (one study; Paton 2009, abstract only, points the same way); de Pablos 2026 HIGH-Load and Barranco-Gil/Pallarés 2025 for near-maximal force (one research group; HIGH vs LOW not significant)',
   ],
   [
     'Moderate, threshold-level torque sessions help',
