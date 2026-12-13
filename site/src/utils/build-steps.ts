@@ -45,7 +45,7 @@ export function stepIndexForProgress(progress: number): number | null {
   return BUILD_STEPS.findIndex((s) => s.weeks.includes(week))
 }
 
-// The plan is two plans: a 4-week adaptation, then an 8-week build. Week
+// The plan has two parts: an 8-week build, with a 4-week adaptation first. Week
 // numbers restart at 1 in each (BUILD_WEEKS keeps one running 1–12 count,
 // which is also what buildProgress counts).
 export function phaseName(phase: BuildWeek['phase']): string {

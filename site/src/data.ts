@@ -182,7 +182,7 @@ export const SOURCES: Record<string, Source> = {
 // ep. 125) and Schep (EF); the 4-week arrangement has no source.
 // `source: 'site'` renders as plain text (no single source to cite).
 const ADAPTATION_SOURCE_NOTE =
-  "A combination of coaches' advice for riders starting torque work (the combination has no source). John Wakefield (That Triathlon Show #465): four 4-minute reps, around 60–65 rpm for riders new to it, rest as long as the rep. Neal Henderson (Fast Talk ep. 125, 2020): 75–85% of threshold at 50–60 rpm. Peter Schep (EF Pro Cycling): 80–85% of FTP. No source gives 80% FTP in weeks 1–2 or the 4-week arrangement."
+  "A combination of coaches' advice for riders starting torque work (the combination has no source). John Wakefield (That Triathlon Show #465): four 4-minute reps, around 60–65 rpm for riders new to it, rest as long as the rep. Neal Henderson (Fast Talk ep. 125, 2020): 75–85% of threshold at 50–60 rpm. Peter Schep (EF Pro Cycling): 80–85% of FTP. No source picks 80% FTP or gives the 4-week arrangement."
 
 const ADAPTATION_PEOPLE = ['John Wakefield', 'Neal Henderson', 'Peter Schep']
 const HEBISZ_PEOPLE = ['R. Hebisz', 'P. Hebisz']
@@ -312,7 +312,7 @@ const LIBRARY_BASE: Workout[] = [
       { label: 'Cadence', value: '60–70 rpm' },
     ],
     source: 'hebisz2024',
-    sourceNote: '~120% FTP and the ~65% recoveries are estimated from the paper; no source gives them.',
+    sourceNote: '~120% FTP and the ~65% recoveries are estimated from the paper.',
     file: 'High Torque - Library/HIIT_4x4_120pct.zwo',
     people: HEBISZ_PEOPLE,
     kind: 'above-threshold',
@@ -325,7 +325,7 @@ const LIBRARY_BASE: Workout[] = [
       { label: 'Cadence', value: '60–70 rpm' },
     ],
     source: 'hebisz2024',
-    sourceNote: '~120% FTP and the ~65% recoveries are estimated from the paper; no source gives them.',
+    sourceNote: '~120% FTP and the ~65% recoveries are estimated from the paper.',
     file: 'High Torque - Library/HIIT_6x4_120pct.zwo',
     people: HEBISZ_PEOPLE,
     kind: 'above-threshold',
@@ -338,7 +338,7 @@ const LIBRARY_BASE: Workout[] = [
       { label: 'Cadence', value: '50–60 rpm' },
     ],
     source: 'hebisz2024',
-    sourceNote: '~65% FTP recoveries are estimated from the paper; no source gives them.',
+    sourceNote: '~65% FTP between sprints is estimated from the paper; using it for the 25-min set break too has no source.',
     file: 'High Torque - Library/SIT_2sets.zwo',
     people: HEBISZ_PEOPLE,
     kind: 'maximal',
@@ -351,7 +351,7 @@ const LIBRARY_BASE: Workout[] = [
       { label: 'Cadence', value: '50–60 rpm' },
     ],
     source: 'hebisz2024',
-    sourceNote: '~65% FTP recoveries are estimated from the paper; no source gives them.',
+    sourceNote: '~65% FTP between sprints is estimated from the paper; using it for the 25-min set break too has no source.',
     file: 'High Torque - Library/SIT_3sets.zwo',
     people: HEBISZ_PEOPLE,
     kind: 'maximal',
@@ -373,7 +373,7 @@ export function workoutById(id: string): Workout | undefined {
   return WORKOUTS_BY_ID.get(id)
 }
 
-// The plan: a 4-week adaptation, then an 8-week build (running week 1–12 here), per research/training-calendar.md "The plan: adaptation, then build".
+// The plan: an 8-week build, with a 4-week adaptation first (running week 1–12 here), per research/training-calendar.md "The plan: the build, with an adaptation first".
 export const BUILD_WEEKS: BuildWeek[] = [
   { week: 1, phase: 'adaptation', workoutIds: ['a1'] },
   { week: 2, phase: 'adaptation', workoutIds: ['a1'] },

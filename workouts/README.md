@@ -8,7 +8,7 @@ workouts/
   High Torque - Library/      ← 10 workouts (the 8-week build, then free choice)
 ```
 
-The program is two plans, one session a week: a 4-week adaptation, then an 8-week build. The adaptation uses the two files in `High Torque - Adaptation`. The build uses four files from `High Torque - Library`, each ridden twice: Torque Endurance 3×8 (build weeks 1–2), Threshold 5×5 (weeks 3–4), TorqueMax (weeks 5–6) and HIIT 4×4 (weeks 7–8). After the build you pick freely from the whole library. The site (high-torque.jelen.dk) and `research/training-calendar.md` have the full plan and the rule for moving on. Each subfolder becomes a named folder inside Zwift's custom workout menu.
+The program is an 8-week build, one session a week, with a 4-week adaptation first if you're new to torque work. The adaptation uses the two files in `High Torque - Adaptation`. The build uses four files from `High Torque - Library`, each ridden twice: Torque Endurance 3×8 (build weeks 1–2), Threshold 5×5 (weeks 3–4), TorqueMax (weeks 5–6) and HIIT 4×4 (weeks 7–8). After the build you pick freely from the whole library. The site (high-torque.jelen.dk) and `research/training-calendar.md` have the full plan and the rule for moving on. Each subfolder becomes a named folder inside Zwift's custom workout menu.
 
 ## How to install
 

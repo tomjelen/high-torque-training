@@ -8,9 +8,9 @@ All low-cadence intervals are **seated**. If your knees ache during an interval,
 
 ---
 
-## The plan: adaptation, then build
+## The plan: the build, with an adaptation first
 
-Two plans: an 8-week build, and a 4-week adaptation before it if you are new to torque work. If you already ride seated low-cadence intervals and your knees are fine with them, you can start at the build (no source; see the research document's "Who rides it"). Week numbers restart at 1 in each.
+An 8-week build, with a 4-week adaptation before it if you are new to torque work. If you already ride seated low-cadence intervals and your knees are fine with them, you can start at the build (no source; see the research document's "Who rides it"). Week numbers restart at 1 in each part.
 
 **One torque session a week.** All other rides at normal cadence. Each session is ridden in two consecutive weeks. Progress counts sessions done, not calendar weeks. The two-weeks-per-session arrangement has no source; the order comes from the coaches (Schep, EVOQ, Henderson for sustained efforts, CTS).
 
@@ -18,8 +18,8 @@ Two plans: an 8-week build, and a 4-week adaptation before it if you are new to 
 
 | Weeks | Workout | What | Cadence | Duration | Source |
 |---|---|---|---|---|---|
-| 1–2 | [Weeks 1–2 — 4×4 @ 60–65 rpm](/workouts/High%20Torque%20-%20Adaptation/Adapt_W1-2_4x4_60-65rpm.zwo) | 4×4 min @ 80% FTP (inside the coaches' 80–85%), 4 min easy spin | 60–65 rpm | ~55 min | Composite (the combination has no source): Wakefield (cadence, 4×4, rest = rep); 80% inside Henderson's 75–85% and Schep's 80–85% (no source picks the point) |
-| 3–4 | [Weeks 3–4 — 4×4 @ 50–60 rpm](/workouts/High%20Torque%20-%20Adaptation/Adapt_W3-4_4x4_50-60rpm.zwo) | 4×4 min @ 80% FTP (inside the coaches' 80–85%), 4 min easy spin | 50–60 rpm | ~55 min | Composite (the combination has no source): Henderson (cadence, 75–85%); Schep (80–85%); Wakefield (4×4, rest = rep) |
+| 1–2 | [Weeks 1–2 — 4×4 @ 60–65 rpm](/workouts/High%20Torque%20-%20Adaptation/Adapt_W1-2_4x4_60-65rpm.zwo) | 4×4 min @ 80% FTP (inside the coaches' 80–85%), 4 min easy spin | 60–65 rpm | ~55 min | Composite (the combination has no source): Wakefield (cadence, 4×4, rest = rep); 80% sits inside Henderson's 75–85% and Schep's 80–85%; no source picks the point |
+| 3–4 | [Weeks 3–4 — 4×4 @ 50–60 rpm](/workouts/High%20Torque%20-%20Adaptation/Adapt_W3-4_4x4_50-60rpm.zwo) | 4×4 min @ 80% FTP (inside the coaches' 80–85%), 4 min easy spin | 50–60 rpm | ~55 min | Composite (the combination has no source): Henderson (cadence, 75–85%); Schep (80–85%); Wakefield (4×4, rest = rep); 80% sits inside both ranges, no source picks the point |
 
 How it should feel: controlled, steady, below your threshold. Heavy legs are normal.
 
@@ -30,7 +30,7 @@ How it should feel: controlled, steady, below your threshold. Heavy legs are nor
 | 1–2 | [Torque Endurance 3×8](/workouts/High%20Torque%20-%20Library/TE_3x8_95pct.zwo) | 3×8 min @ 95% FTP, 8 min easy spin | 60–70 rpm | ~65 min | EVOQ / Housler (scaled: 3 reps instead of 4); rest = rep has no source for this session; Wakefield and CTS (Rutberg) use it |
 | 3–4 | [Threshold 5×5](/workouts/High%20Torque%20-%20Library/Threshold_5x5_95pct.zwo) | 5×5 min @ 95% FTP, 2:30 easy spin | 50–60 rpm | ~60 min | Henderson (5×5 @ 95%); 2:30 is Henderson's half-time rule, applied by me |
 | 5–6 | [TorqueMax](/workouts/High%20Torque%20-%20Library/TorqueMax_110pct.zwo) | 6×2.5 min @ 110% FTP, 4 min easy spin | 50–60 rpm | ~70 min | EVOQ (Bobo): 6×2–3 min @ 105–110%; no source picks 2.5 min or 110%, or gives the 4-min recovery |
-| 7–8 | [HIIT 4×4](/workouts/High%20Torque%20-%20Library/HIIT_4x4_120pct.zwo) | 4×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~75 min | Hebisz 2024 (4×4, 60–70 rpm, 8-min active rest); ~120% and ~65% are estimated from the paper (no source gives them) |
+| 7–8 | [HIIT 4×4](/workouts/High%20Torque%20-%20Library/HIIT_4x4_120pct.zwo) | 4×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~75 min | Hebisz 2024 (4×4, 60–70 rpm, 8-min active rest); ~120% and ~65% are estimated from the paper |
 
 Wherever a row says "easy spin", it is 50% FTP (no source gives a recovery %FTP for these sessions). HIIT recovers at ~65%, estimated from the study's "similar to VT1".
 
@@ -84,10 +84,10 @@ Choose one (the sources are in the research document):
 | [Threshold 5×5](/workouts/High%20Torque%20-%20Library/Threshold_5x5_95pct.zwo) | 5×5 min @ 95% FTP, 2:30 easy spin | 50–60 rpm | ~60 min | Henderson; 2:30 is his half-time rule, applied by me |
 | [TorqueMax](/workouts/High%20Torque%20-%20Library/TorqueMax_110pct.zwo) | 6×2.5 min @ 110% FTP, 4 min easy spin | 50–60 rpm | ~70 min | EVOQ (Bobo): 6×2–3 min @ 105–110%; no source picks 2.5 min or 110%, or gives the 4-min recovery |
 | [Rüegg VO2max + Sprint](/workouts/High%20Torque%20-%20Library/Ruegg_VO2max_Sprint.zwo) | 3×(5 min @ 110% FTP + 1 min max effort in a lighter gear), 10 min easy between | 50–60 rpm (sprint at free cadence) | ~70 min | EF Pro Cycling (Noemi Rüegg's session; progression advice: Peter Schep) (scaled: shorter warm-up and cool-down for Zwift) |
-| [HIIT 4×4](/workouts/High%20Torque%20-%20Library/HIIT_4x4_120pct.zwo) | 4×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~75 min | Hebisz 2024; ~120% and ~65% are estimated from the paper (no source gives them) |
-| [HIIT 6×4](/workouts/High%20Torque%20-%20Library/HIIT_6x4_120pct.zwo) | 6×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~100 min | Hebisz 2024 (weeks 5–8 volume); ~120% and ~65% are estimated from the paper (no source gives them) |
-| [SIT (2 sets)](/workouts/High%20Torque%20-%20Library/SIT_2sets.zwo) | 2×(4×30 s max), 90 s @ ~65% between sprints, 25 min @ ~65% between sets | 50–60 rpm | ~75 min | Hebisz 2024 (weeks 1–4 volume); ~65% is estimated from the paper (no source gives it) |
-| [SIT (3 sets)](/workouts/High%20Torque%20-%20Library/SIT_3sets.zwo) | 3×(4×30 s max), same recoveries | 50–60 rpm | ~105 min | Hebisz 2024 (weeks 5–8 volume); ~65% is estimated from the paper (no source gives it) |
+| [HIIT 4×4](/workouts/High%20Torque%20-%20Library/HIIT_4x4_120pct.zwo) | 4×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~75 min | Hebisz 2024; ~120% and ~65% are estimated from the paper |
+| [HIIT 6×4](/workouts/High%20Torque%20-%20Library/HIIT_6x4_120pct.zwo) | 6×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~100 min | Hebisz 2024 (weeks 5–8 volume); ~120% and ~65% are estimated from the paper |
+| [SIT (2 sets)](/workouts/High%20Torque%20-%20Library/SIT_2sets.zwo) | 2×(4×30 s max), 90 s @ ~65% between sprints, 25 min @ ~65% between sets | 50–60 rpm | ~75 min | Hebisz 2024 (weeks 1–4 volume); ~65% between sprints is estimated from the paper; using it for the set break too has no source |
+| [SIT (3 sets)](/workouts/High%20Torque%20-%20Library/SIT_3sets.zwo) | 3×(4×30 s max), same recoveries | 50–60 rpm | ~105 min | Hebisz 2024 (weeks 5–8 volume); ~65% between sprints is estimated from the paper; using it for the set break too has no source |
 
 SIT sprints have no power target: you set the force. No source gives a lead-in to SIT; the study riders did it from day one, after years of training and three months of base work that included strength and jumping exercises.
 

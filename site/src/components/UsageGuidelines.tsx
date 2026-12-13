@@ -31,7 +31,7 @@ export default function UsageGuidelines() {
             <li>if knee pain keeps coming back, stop torque work and see a professional.</li>
           </ul>
           <p className="m-0 mt-2 text-xs text-neutral-600">
-            No coach or study gives a move-on test, so this one has no source.{' '}
+            No coach or study gives a move-on test; this one fills the gap.{' '}
             <Link to="/rationale#move-on" className="text-accent hover:underline">
               Why →
             </Link>
@@ -42,7 +42,7 @@ export default function UsageGuidelines() {
           <h4 className="text-sm font-medium text-neutral-900 mb-2 mt-0">Breaks and restarting</h4>
           <ul className="m-0 pl-5 space-y-1 list-disc">
             <li>
-              After a break (illness, travel), the adaptation weeks 3–4 session is a good one to come back with. A suggestion, with no source.
+              After a break (illness, travel), the adaptation weeks 3–4 session is a good one to come back with. A suggestion.
             </li>
             <li>
               After a long break, restart the adaptation or the build, as you see fit: the plan's{' '}
@@ -52,7 +52,7 @@ export default function UsageGuidelines() {
         </div>
 
         <div>
-          <h4 className="text-sm font-medium text-neutral-900 mb-2 mt-0">Fitting it into ~10 hours/week (suggestions, no source)</h4>
+          <h4 className="text-sm font-medium text-neutral-900 mb-2 mt-0">Fitting it into ~10 hours/week (suggestions)</h4>
           <ul className="m-0 pl-5 space-y-1 list-disc">
             <li>
               Swapping a torque session for one of your existing interval sessions is usually easier than adding one

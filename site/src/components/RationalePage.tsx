@@ -180,7 +180,7 @@ function renderBody(id: string) {
     case 'evidence':
       return (
         <>
-          <p>The honest summary (no source: a summary of the studies below):</p>
+          <p>The honest summary of the studies below:</p>
           <ul>
             <li>
               <strong>High intensity at low cadence</strong> has one small positive trial (Hebisz 2024).
@@ -322,7 +322,7 @@ function renderBody(id: string) {
             195.7, 128.4 W), 90–100% of Pmax is 1.19–1.36 × VT2. Taking FTP ≈ VT2 (the second ventilatory threshold,
             close to FTP), that is <strong>~120–136% FTP</strong>. The HIIT files use ~120%, the bottom of that range.
             FTP is usually at or a little below VT2 (no source), so the estimate errs on the easy side.{' '}
-            <strong>No source gives this number: it is estimated, and the most uncertain number in the library.</strong>
+            <strong>It is estimated, and the most uncertain number in the library.</strong>
           </p>
           <p>
             The same arithmetic puts "similar to VT1" at about 65% FTP (VT1/VT2 = 0.65), so the in-session recoveries
@@ -367,7 +367,7 @@ function renderBody(id: string) {
             60-rpm group gained 4.4% uphill and 1.5% on the flat; the 100-rpm group −1.3% uphill and +2.6% on the
             flat; control +4.0% uphill and −3.5% on the flat. Only the 60-rpm group improved on both, but control
             gained almost as much uphill, and on the flat the 100-rpm group gained more. The authors say the higher
-            forces "are potentially beneficial". In short (no source; a summary): <strong>a small trial with a tentative positive
+            forces "are potentially beneficial". In short: <strong>a small trial with a tentative positive
             result.</strong>
             <Cite sourceKey="nimmerichter2012" />
           </p>
@@ -464,7 +464,7 @@ function renderBody(id: string) {
             </li>
             <li>
               <strong>Who should avoid it.</strong> EVOQ: riders with a history of overuse injuries, particularly knee
-              pain, should avoid low-cadence training (written).<Cite sourceKey="evoq" /> That would include patellar tendinopathy and patellofemoral pain (no source; check with a professional).
+              pain, should avoid low-cadence training (written).<Cite sourceKey="evoq" /> EVOQ doesn't name conditions; patellar tendinopathy and patellofemoral pain are knee overuse injuries, so they likely count (no source; check with a professional).
             </li>
             <li>
               <strong>Henderson:</strong> "And if it hurts, stop doing it." Riders with
@@ -518,13 +518,13 @@ function renderBody(id: string) {
               <tr>
                 <td>Adaptation 1–2</td>
                 <td>4 × 4 min @ 80% FTP (inside the coaches' 80–85%), 60–65 rpm, 4 min easy spin</td>
-                <td>Wakefield (cadence, 4 × 4, rest = rep: recovery as long as the interval); 80% inside Henderson's 75–85% and Schep's 80–85% (no source picks the point)</td>
+                <td>Wakefield (cadence, 4 × 4, rest = rep: recovery as long as the interval); 80% sits inside Henderson's 75–85% and Schep's 80–85%; no source picks the point</td>
                 <td>Composite; the combination has no source.</td>
               </tr>
               <tr>
                 <td>Adaptation 3–4</td>
                 <td>4 × 4 min @ 80% FTP (inside the coaches' 80–85%), 50–60 rpm, 4 min easy spin</td>
-                <td>Henderson (cadence, 75–85%); Schep (80–85%, ~15 min of work); Wakefield (4 × 4, rest = rep)</td>
+                <td>Henderson (cadence, 75–85%); Schep (80–85%, ~15 min of work); Wakefield (4 × 4, rest = rep); 80% sits inside both ranges, no source picks the point</td>
                 <td>
                   Composite; the combination has no source. 16 min of work is a little under Henderson's "20 or so".
                 </td>
@@ -539,19 +539,19 @@ function renderBody(id: string) {
                 <td>Build 3–4</td>
                 <td>Threshold 5 × 5 min @ 95% FTP, 50–60 rpm, 2:30 easy spin</td>
                 <td>Henderson (5 × 5 @ 95%, 50–60 rpm); 2:30 is Henderson's half-time rule (recover for half the interval time), applied by me</td>
-                <td>Derived (no source).</td>
+                <td>Calculated from his half-time rule (his 5 × 5 passage gives no recovery).</td>
               </tr>
               <tr>
                 <td>Build 5–6</td>
                 <td>TorqueMax 6 × 2.5 min @ 110% FTP, 50–60 rpm, 4 min easy spin</td>
                 <td>EVOQ (Bobo): 2–3 min at 105–110%, 50–60 rpm, start with 6 reps</td>
-                <td>Written. 2.5 min and 110% are picks inside the range (no source picks the point); the 4-min recovery has no source.</td>
+                <td>Written. 2.5 min and 110% sit inside the range, and no source picks the point; the 4-min recovery has no source.</td>
               </tr>
               <tr>
                 <td>Build 7–8</td>
                 <td>HIIT 4 × 4 min @ ~120% FTP, 60–70 rpm, 8 min at ~65%</td>
                 <td>Hebisz 2024 (4 × 4, 60–70 rpm, 8-min active rest at ~VT1)</td>
-                <td>Research. ~120% and ~65% are estimated from the paper (no source gives them).</td>
+                <td>Research. ~120% and ~65% are estimated from the paper.</td>
               </tr>
             </tbody>
           </table>
@@ -569,7 +569,7 @@ function renderBody(id: string) {
           </p>
           <p>
             <strong>Who rides it (no source).</strong> Riders new to torque work. The coaches' entry sessions are for them:
-            Wakefield's riders "new to torque work", Henderson's efforts for riders just starting, Schep's "Begin
+            Wakefield's advice for "someone new to this kind of work", Henderson's efforts for riders just starting, Schep's "Begin
             with". If you already ride seated low-cadence intervals and your knees are fine with them, you can start at
             the build. No source says who can skip an entry phase.
           </p>
@@ -594,7 +594,7 @@ function renderBody(id: string) {
             </li>
             <li>
               <strong>How it should feel:</strong> controlled, steady, below your threshold. Heavy legs are normal.
-              Wakefield rates his written session 7/10, so it isn't meant to feel easy (no source; based on his inputs).
+              Wakefield rates his written session 7/10, so it isn't meant to feel easy (read from his 7/10; he doesn't say it in these words).
             </li>
             <li>
               Peak torque: 30.6 Nm in weeks 1–2 (80% at 62.5 rpm), 34.7 Nm in weeks 3–4 (80% at 55 rpm; 40.6 Nm at
@@ -628,8 +628,7 @@ function renderBody(id: string) {
               around 50-60 rpm", "starting with six repetitions and working up to eight". EVOQ warns: "There is an
               increased risk of injury with these intervals", so do the lower-intensity torque intervals first.
               TorqueMax is EVOQ's extension of the Hebisz study to a new format; <strong>no study has tested
-              it.</strong> "TorqueMax" is EVOQ's term ("we have dubbed"). The workout: 6 × 2.5 min at 110% (the top of
-              EVOQ's range), 55 rpm, 4 min recovery (no source). Peak torque ~48 Nm.<Cite sourceKey="evoq" />
+              it.</strong> "TorqueMax" is EVOQ's term ("we have dubbed"). The workout: 6 × 2.5 min at 110% (the top of EVOQ's range) and 55 rpm (inside it; no source picks the point), 4 min recovery (no source). Peak torque ~48 Nm.<Cite sourceKey="evoq" />
             </li>
             <li>
               <strong>Build weeks 7–8, HIIT 4 × 4.</strong> The Hebisz HIIT session at its weeks 1–4 volume: 4 × 4 min at
@@ -748,8 +747,7 @@ function renderBody(id: string) {
             <li>
               <strong>Rüegg VO2max + sprint:</strong> Noemi Rüegg's session, published by EF: 3 × 5 min at 50–60 rpm
               at "VO2 max pace" (EF: 106–120% FTP), 10 min easy between, with an optional 1-min max effort in a lighter
-              gear at the end of each effort. The workout: 110% at 55 rpm (inside EF's range), 3 efforts (EF's text says
-              3–5), shorter warm-up and cool-down than EF's 30 min each (scaled for Zwift).<Cite sourceKey="ef" />
+              gear at the end of each effort. The workout: 110% at 55 rpm (inside EF's ranges; no source picks the point), 3 efforts (EF's text says 3–5), shorter warm-up and cool-down than EF's 30 min each (scaled for Zwift).<Cite sourceKey="ef" />
             </li>
             <li>
               <strong>HIIT 6×4:</strong> the Hebisz weeks 5–8 volume, same intensity and recoveries as HIIT 4×4.
@@ -797,7 +795,7 @@ function renderBody(id: string) {
             <strong>The %FTP numbers are the sources' own.</strong> They are already prescribed at low cadence, so I
             don't lower them further. (On the EVOQ podcast the coaches say low-cadence threshold is
             "most likely going to be lower" than at normal cadence; the source numbers already allow for that.)
-            <Cite sourceKey="evoqPodcast" /> HIIT at ~120% is the exception: it is estimated, with no source, so it is the most uncertain.
+            <Cite sourceKey="evoqPodcast" /> HIIT at ~120% is the exception: it is estimated, so it is the most uncertain.
           </p>
           <p>
             <strong>Tired? Turn it down.</strong> With ERG on, Zwift lets you change the workout intensity (a
@@ -833,7 +831,7 @@ function renderBody(id: string) {
       return (
         <>
           <p>
-            The sessions on this site come from these people; the arrangement and the labelled composites have no source, and I made the Zwift files. Roles are as their own
+            The sessions on this site come from these people; the arrangement and the combining of advice in the adaptation sessions have no source, and I made the Zwift files. Roles are as their own
             pages or the cited source state them.
           </p>
           <h4>Research</h4>
@@ -949,7 +947,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'Zone 2 low-cadence work is too easy to count',
-    'Medium: EVOQ (written), CTS (Pulford, video), my torque arithmetic; no trial',
+    'Medium: EVOQ (written), CTS (Pulford, video), calculated torque; no trial',
   ],
   [
     'Torque intervals are not strength training',
@@ -981,7 +979,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'HIIT at ~120% FTP',
-    "Low: estimated from the paper's Table 2, no source (FTP ≈ VT2 assumed)",
+    "Low: estimated from the paper's Table 2 (FTP ≈ VT2 assumed)",
   ],
   [
     '1–2 sessions a week, not on consecutive days',
