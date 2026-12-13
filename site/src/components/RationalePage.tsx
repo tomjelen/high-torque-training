@@ -195,7 +195,7 @@ function renderBody(id: string) {
             <li>
               <strong>Moderate, threshold-level torque sessions</strong> have thin and mixed evidence: a small,
               tentative positive result (Nimmerichter 2012), a null result at 40 rpm (Kristoffersen 2014), de Pablos'
-              low-load group (5 × 4 min at about 80–85% FTP and 50 rpm), which showed no significant change within the
+              low-load group (5 × 4 min at about 80–85% FTP, estimated, and 50 rpm), which showed no significant change within the
               group but did beat the control group on one measure, and the same protocol in an earlier trial by that
               group, which changed nothing (de Pablos 2025, conference abstract).
             </li>
@@ -454,8 +454,8 @@ function renderBody(id: string) {
           <p>
             Torque intervals are not strength training. Even in "torque training", pedal force stays below about 54%
             of the rider's maximum (abstract only, n = 11).<Cite sourceKey="barrancoGil2024" /> Twelve weeks of
-            40-rpm intervals did not change leg strength (full text),<Cite sourceKey="kristoffersen2014" /> and the same
-            research group's 2026 review concludes that "traditional low-load torque approaches do not provide
+            40-rpm intervals did not change leg strength (full text),<Cite sourceKey="kristoffersen2014" /> and a 2026
+            review by the Barranco-Gil 2024 research group concludes that "traditional low-load torque approaches do not provide
             sufficient mechanical overload for strength development" (full text).<Cite sourceKey="dePablos2026Review" />{' '}
             Henderson describes long big-gear efforts as "truly a muscular endurance type of thing".
             <Cite sourceKey="henderson" />

@@ -47,7 +47,7 @@ The honest summary of the studies below:
 
 - **High intensity at low cadence** has one small positive trial (Hebisz 2024).
 - **Near-maximal force efforts** have two positive trials from one research group (Barranco-Gil and Pallarés 2025, two papers on one trial; de Pablos 2026, HIGH-Load), but in de Pablos 2026 the difference between the high- and low-load groups was not statistically significant. No library workout uses this format.
-- **Moderate, threshold-level torque sessions** have thin and mixed evidence: a small, tentative positive result (Nimmerichter 2012), a null result at 40 rpm (Kristoffersen 2014), de Pablos' low-load group (5 × 4 min at about 80–85% FTP and 50 rpm), which showed no significant change within the group but did beat the control group on one measure, and the same protocol in an earlier trial by that group, which changed nothing (de Pablos 2025, conference abstract).
+- **Moderate, threshold-level torque sessions** have thin and mixed evidence: a small, tentative positive result (Nimmerichter 2012), a null result at 40 rpm (Kristoffersen 2014), de Pablos' low-load group (5 × 4 min at about 80–85% FTP, estimated, and 50 rpm), which showed no significant change within the group but did beat the control group on one measure, and the same protocol in an earlier trial by that group, which changed nothing (de Pablos 2025, conference abstract).
 - Hebisz and de Pablos each tested their own multi-week arrangement. **No study has tested this site's arrangement** (the order of the build, the two weeks per session, what to do after the build).
 
 The moderate sessions in the plan (adaptation, Torque Endurance, Threshold) are **coaching practice**: preparation and muscular endurance. The tested session closest to them, de Pablos' low-load intervals, did not improve anything within the group in either trial. The study with the clearest result is about the above-threshold sessions.
@@ -115,7 +115,7 @@ The same arithmetic puts "similar to VT1" at about 65% FTP (VT1/VT2 = 0.65), so 
 
 ### Nimmerichter 2012: a close cousin of Threshold 5×5
 
-> Nimmerichter A, Eston R, Bachl N, Williams C (2012). Eur J Appl Physiol 112:69–78. [Research, abstract only.]
+> Nimmerichter A, Eston R, Bachl N, Williams C (2012). Eur J Appl Physiol 112(1):69–78. [Research, abstract only.]
 
 18 male cyclists, 4 weeks, twice a week: six 5-minute bouts at the power of the respiratory compensation point (roughly threshold), one group uphill at 60 rpm, one on the flat at 100 rpm, plus a control group. Lab tests showed "no significant group effects". In field time trials the 60-rpm group gained 4.4% uphill and 1.5% on the flat; the 100-rpm group −1.3% uphill and +2.6% on the flat; control +4.0% uphill and −3.5% on the flat. Only the 60-rpm group improved on both, but control gained almost as much uphill, and on the flat the 100-rpm group gained more. Cadence and terrain changed together (60 rpm uphill, 100 rpm on the flat), so the study can't separate the two. The authors say the higher forces "are potentially beneficial". In short: **a small trial with a tentative positive result.**
 
@@ -140,7 +140,7 @@ So every session in the plan is at 80% FTP or above. Why not start with Zone 2 l
 
 ## Torque intervals and the gym
 
-Torque intervals are not strength training. Even in "torque training", pedal force stays below about 54% of the rider's maximum [Barranco-Gil 2024, research, abstract only, n = 11]. Twelve weeks of 40-rpm intervals did not change leg strength [Kristoffersen 2014, research, full text], and the same research group's 2026 review concludes that "traditional low-load torque approaches do not provide sufficient mechanical overload for strength development" [de Pablos 2026 review, research, full text]. Henderson describes long big-gear efforts as "truly a muscular endurance type of thing" (Fast Talk ep. 125).
+Torque intervals are not strength training. Even in "torque training", pedal force stays below about 54% of the rider's maximum [Barranco-Gil 2024, research, abstract only, n = 11]. Twelve weeks of 40-rpm intervals did not change leg strength [Kristoffersen 2014, research, full text], and a 2026 review by the Barranco-Gil 2024 research group concludes that "traditional low-load torque approaches do not provide sufficient mechanical overload for strength development" [de Pablos 2026 review, research, full text]. Henderson describes long big-gear efforts as "truly a muscular endurance type of thing" (Fast Talk ep. 125).
 
 The exception is near-maximal efforts. In one trial, 5 sets of 7 all-out seated pedal strokes at 40–50 rpm, twice a week for 10 weeks, matched full squats at the same relative load for strength, Wingate sprint power and thigh-muscle size [Barranco-Gil 2025, research, abstract only; Pallarés 2025, research, full text; two papers from the same trial]. No library workout is like that.
 
