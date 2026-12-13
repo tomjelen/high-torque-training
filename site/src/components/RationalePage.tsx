@@ -331,8 +331,12 @@ function renderBody(id: string) {
             (which gives a lower "max" than a 1-minute ramp test; no source). It gives no FTP. From the study's own baseline
             values (Table 2: low-cadence group Pmax 268.8 W, VT2 197.7 W, VT1 129.0 W; free-cadence group 259.8,
             195.7, 128.4 W), 90–100% of Pmax is 1.19–1.36 × VT2. Taking FTP ≈ VT2 (the second ventilatory threshold,
-            close to FTP), that is <strong>~120–136% FTP</strong>. The HIIT files use ~120%, the bottom of that range.
-            FTP is usually at or a little below VT2 (no source), so the estimate errs on the easy side.{' '}
+            close to FTP), that is <strong>~120–136% FTP</strong>, using the riders' starting fitness. The low-cadence
+            group's VT2 rose more than its Pmax (+17.5% vs +8.1%), so with the end-of-study values the same prescription
+            is ~113–132% FTP (calculated from Table 2; the paper doesn't say whether targets were updated during the
+            study). The HIIT files use ~120%: the low end against the riders' starting fitness, mid-range against their
+            end-of-study fitness. FTP is usually at or a little below VT2 (no source); if so, ~120% FTP is a little
+            easier than the study's intensity.{' '}
             <strong>It is estimated, and the most uncertain number in the library.</strong>
           </p>
           <p>
@@ -1038,7 +1042,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'HIIT at ~120% FTP',
-    "Low: estimated from the paper's Table 2 (FTP ≈ VT2 assumed)",
+    "Low: estimated from the paper's Table 2 (FTP ≈ VT2 assumed); the low end of the range with the riders' starting values, mid-range with their end-of-study values",
   ],
   [
     '1–2 sessions a week, not on consecutive days',

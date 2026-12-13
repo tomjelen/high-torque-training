@@ -92,7 +92,7 @@ SIT is at **50–60 rpm**, HIIT at **60–70 rpm**. They are not interchangeable
 
 #### Translating the study's intensity to %FTP (estimated)
 
-The study gives HIIT as 90–100% of Pmax, where Pmax came from a test with 3-minute steps rising by 40 W (which gives a lower "max" than a 1-minute ramp test; no source). It gives no FTP. From the study's own baseline values (Table 2: low-cadence group Pmax 268.8 W, VT2 197.7 W, VT1 129.0 W; free-cadence group 259.8, 195.7, 128.4 W), 90–100% of Pmax is 1.19–1.36 × VT2. Taking FTP ≈ VT2 (the second ventilatory threshold, close to FTP), that is **~120–136% FTP**. The HIIT files use ~120%, the bottom of that range. FTP is usually at or a little below VT2 (no source), so the estimate errs on the easy side. **It is estimated, and the most uncertain number in the library.**
+The study gives HIIT as 90–100% of Pmax, where Pmax came from a test with 3-minute steps rising by 40 W (which gives a lower "max" than a 1-minute ramp test; no source). It gives no FTP. From the study's own baseline values (Table 2: low-cadence group Pmax 268.8 W, VT2 197.7 W, VT1 129.0 W; free-cadence group 259.8, 195.7, 128.4 W), 90–100% of Pmax is 1.19–1.36 × VT2. Taking FTP ≈ VT2 (the second ventilatory threshold, close to FTP), that is **~120–136% FTP**, using the riders' starting fitness. The low-cadence group's VT2 rose more than its Pmax (+17.5% vs +8.1%), so with the end-of-study values the same prescription is ~113–132% FTP (calculated from Table 2; the paper doesn't say whether targets were updated during the study). The HIIT files use ~120%: the low end against the riders' starting fitness, mid-range against their end-of-study fitness. FTP is usually at or a little below VT2 (no source); if so, ~120% FTP is a little easier than the study's intensity. **It is estimated, and the most uncertain number in the library.**
 
 The same arithmetic puts "similar to VT1" at about 65% FTP (VT1/VT2 = 0.65), so the in-session recoveries in HIIT and SIT are ~65% FTP (estimated). The study's separate active-rest days were lower, at about 52% FTP by the same arithmetic.
 
@@ -381,7 +381,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 | Riders used to torque work can start at the build | Low: no source (the coaches' entry sessions are for riders new to torque work; none says who can skip one) |
 | The build order (moderate → threshold → above threshold) | Medium: Schep and EVOQ (written), Henderson for sustained efforts (podcast), CTS/Pulford (video) |
 | Two weeks per workout, and the move-on rule | Low: no source |
-| HIIT at ~120% FTP | Low: estimated from the paper's Table 2 (FTP ≈ VT2 assumed) |
+| HIIT at ~120% FTP | Low: estimated from the paper's Table 2 (FTP ≈ VT2 assumed); the low end of the range with the riders' starting values, mid-range with their end-of-study values |
 | 1–2 sessions a week, not on consecutive days | Medium: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial |
 | About one session a month maintains the gains | Low-medium: EVOQ (written, about the race season); no trial |
 | What to ride after the build | None: no source says what to ride |
