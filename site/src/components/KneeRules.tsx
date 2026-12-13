@@ -22,10 +22,10 @@ export default function KneeRules() {
       <div className="px-3 pb-3 pt-1 border-t border-amber-200">
         <ol className="mt-2 mb-0 pl-5 space-y-1 list-decimal">
           <li>
-            <strong className="text-neutral-900">All low-cadence intervals are seated.</strong> Standing lets body weight push the pedal down instead of your muscles.
+            <strong className="text-neutral-900">All low-cadence intervals are seated.</strong> Seated puts less compression on the knee joints.
           </li>
           <li>
-            <strong className="text-neutral-900">Warm up at normal cadence</strong> for about 15 minutes first. Every workout includes this warm-up.
+            <strong className="text-neutral-900">Warm up first.</strong> Every workout starts with about 15 minutes at normal cadence.
           </li>
           <li>
             <strong className="text-neutral-900">If your knees ache during an interval, stop the interval.</strong> Don't push through.
@@ -34,15 +34,16 @@ export default function KneeRules() {
             <strong className="text-neutral-900">Knee pain after a session → repeat last week's session</strong> instead of moving on. If it keeps coming back, stop torque work and see a professional.
           </li>
           <li>
-            <strong className="text-neutral-900">Not below 50 rpm.</strong> No session in the library goes below 50.
+            <strong className="text-neutral-900">Not below 50 rpm.</strong> That is the bottom of the coaches' ranges.
           </li>
           <li>
             <strong className="text-neutral-900">Not on consecutive days.</strong> Leave at least a full day between high-torque sessions.
           </li>
         </ol>
         <p className="mt-2 mb-0 text-xs text-neutral-600">
-          Where these come from: staying seated and stopping when it hurts are coach Neal Henderson's advice. Not
-          on consecutive days is based on the coaching company CTS. The rest are my own safety margins. Sources
+          Where these come from: staying seated and stopping when it hurts are coach Neal Henderson's advice; not
+          on consecutive days is the coaching company CTS's. 50 rpm is the bottom of the coaches' ranges, and the
+          warm-up follows the coaches' sessions, shortened for Zwift. Sources
           and reasons on the <Link to="/rationale" className="text-accent hover:underline">rationale page</Link>.
         </p>
       </div>

@@ -476,25 +476,23 @@ function renderBody(id: string) {
           <h4>Knee rules</h4>
           <ol>
             <li>
-              <strong>All low-cadence intervals are seated.</strong> Henderson's reason is less joint compression. A second reason (no source): standing lets body weight push the pedal down, which bypasses the muscular effort the session is for.
+              <strong>All low-cadence intervals are seated.</strong> Henderson's reason is less joint compression.
             </li>
             <li>
-              <strong>Warm up at normal cadence</strong> for about 15 minutes first (every file does this).
+              <strong>Warm up first.</strong> Every workout starts with about 15 minutes at normal cadence. The coaches' sessions warm up for 30 minutes (Wakefield's article, EF's Rüegg session); the files shorten it for Zwift.
             </li>
             <li>
               <strong>If your knees ache during an interval, stop the interval.</strong> Don't push through
               (Henderson: "if it hurts, stop doing it").
             </li>
             <li>
-              <strong>Knee pain after a session → repeat last week's session</strong> instead of moving on. If it
-              keeps coming back, stop torque work and see a professional.
+              <strong>Knee pain after a session → repeat last week's session</strong> instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (Henderson: "if it hurts, stop doing it") and see a professional.
             </li>
             <li>
-              <strong>Not below 50 rpm.</strong> No session in the library goes below 50. Henderson suggests
-              riders with limitations go nearer 70 rpm.
+              <strong>Not below 50 rpm.</strong> 50 rpm is the bottom of the coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before. Henderson suggests riders with limitations go nearer 70 rpm.
             </li>
             <li>
-              <strong>Not on consecutive days</strong> (no source as a rule for everyone; anchored on CTS/Rutberg: beginner and intermediate riders separate muscle-tension workouts by at least a full day). See "After the build".
+              <strong>Not on consecutive days.</strong> CTS (Rutberg): beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day". Henderson has never asked anyone to do two days in a row. See "After the build".
             </li>
           </ol>
         </>

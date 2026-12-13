@@ -158,12 +158,12 @@ This is the main practical concern.
 
 ### Knee rules
 
-1. **All low-cadence intervals are seated.** Henderson's reason is less joint compression. A second reason (no source): standing lets body weight push the pedal down, which bypasses the muscular effort the session is for.
-2. **Warm up at normal cadence** for about 15 minutes first (every file does this).
+1. **All low-cadence intervals are seated.** Henderson's reason is less joint compression.
+2. **Warm up first.** Every workout starts with about 15 minutes at normal cadence. The coaches' sessions warm up for 30 minutes (Wakefield's article, EF's Rüegg session); the files shorten it for Zwift.
 3. **If your knees ache during an interval, stop the interval.** Don't push through (Henderson: "if it hurts, stop doing it").
-4. **Knee pain after a session → repeat last week's session** instead of moving on. If it keeps coming back, stop torque work and see a professional.
-5. **Not below 50 rpm.** No session in the library goes below 50. Henderson suggests riders with limitations go nearer 70 rpm.
-6. **Not on consecutive days** (no source as a rule for everyone; anchored on CTS/Rutberg: beginner and intermediate riders separate muscle-tension workouts by at least a full day). See "After the build".
+4. **Knee pain after a session → repeat last week's session** instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (Henderson: "if it hurts, stop doing it") and see a professional.
+5. **Not below 50 rpm.** 50 rpm is the bottom of the coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before. Henderson suggests riders with limitations go nearer 70 rpm.
+6. **Not on consecutive days.** CTS (Rutberg): beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day". Henderson has never asked anyone to do two days in a row. See "After the build".
 
 ---
 
