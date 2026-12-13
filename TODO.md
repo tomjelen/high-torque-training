@@ -3,6 +3,7 @@
 ## Next (Tom, 2026-12-09)
 
 - [ ] Re-read the rationale page for content (Tom, 2026-12-09). The layout is approved; this is a read-through of what it says.
+- [ ] Work through the external evidence review of the rationale (2026-12-13): `explorations/2026-12-13-rationale-evidence-review.md`. 25 items: 3 wrong (the Zone 2 torque argument no longer holds at 75% FTP; Hebisz between-group significance is per kg, not absolute; the protocol table's rest/long-ride days), 4 unsupported, 5 outdated (de Pablos 2026 protocol now known from the authors' review; new null results for moderate torque work; knee-load studies), 9 weak wording, 6 nits. Each item has line, source and a suggested fix. Tom decides item by item; research doc and rationale page change together.
 - [ ] Small, open from the review: where the knee line sits on the plan page (deferred item 10 in `explorations/2026-12-review-plan-page.md`), and whether the rationale and research doc drop the word "block" as the site did. Can come with the rationale read-through.
 
 ## After the v2 release (released 2026-11-05)
