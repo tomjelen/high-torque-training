@@ -109,7 +109,8 @@ export default function PlanIntro({ started }: { started: boolean }) {
                 In 56 recreational cyclists riding at 60–100 rpm, crank torque best explained the knee load in each pedal
                 stroke (Ebbecke 2026, full text). At second-threshold power, 90 rpm gave a 29% smaller kneecap
                 compressive force than 70 rpm in 12 competitive cyclists (Bini &amp; Hume 2013, abstract only). Neither
-                went below 60 rpm; applying them to 50–55 rpm is an extrapolation (no source).
+                went below 60 rpm or above about 42 Nm of torque (calculated), and the harder build sessions reach about
+                48 Nm at 250 W FTP; applying them there is an extrapolation (no source).
                 The adaptation weeks combine three coaches' advice for riders new to torque work (Wakefield, Henderson,
                 Schep); the combination, the four-week arrangement and letting riders already used to torque work skip it have no source.
               </p>

@@ -31,7 +31,7 @@ Where no study or coach gives an answer, the text says **no source** and how the
 
 ## The core idea
 
-Most cyclists pedal at 80–100 rpm. Dropping to 50–70 rpm at the same power means each pedal stroke has to carry more force. That is what "high torque" means. Torque in newton-metres (Nm) is power × 60 ÷ (2π × cadence): 300 W at 60 rpm is about 48 Nm. At the same power, 60 rpm is 1.5 times the force per stroke of 90 rpm. [Formula: standard physics, also written out by John Wakefield, Science to Sport, 2026.]
+Most cyclists pedal at 80–100 rpm (no source). Dropping to 50–70 rpm at the same power means each pedal stroke has to carry more force. That is what "high torque" means. Torque in newton-metres (Nm) is power × 60 ÷ (2π × cadence): 300 W at 60 rpm is about 48 Nm. At the same power, 60 rpm is 1.5 times the force per stroke of 90 rpm. [Formula: standard physics, also written out by John Wakefield, Science to Sport, 2026.]
 
 Torque figures in this document assume a 250 W FTP and the middle of the cadence range. They are averages over a pedal revolution at the target power; within each stroke the force peaks well above them.
 
@@ -46,7 +46,7 @@ Torque figures in this document assume a 250 W FTP and the middle of the cadence
 The honest summary of the studies below:
 
 - **High intensity at low cadence** has one small positive trial (Hebisz 2024).
-- **Near-maximal force efforts** have two positive trials from one research group (Barranco-Gil and Pallarés 2025, two papers on one trial; de Pablos 2026, HIGH-Load), but in de Pablos 2026 the difference between the high- and low-load groups was not statistically significant. No library workout uses this format.
+- **Near-maximal force efforts** have two positive trials for strength and sprint power from one research group (Barranco-Gil and Pallarés 2025, two papers on one trial; de Pablos 2026, HIGH-Load), but in de Pablos 2026 the difference between the high- and low-load groups was not statistically significant. No library workout uses this format.
 - **Moderate, threshold-level torque sessions** have thin and mixed evidence: a small, tentative positive result (Nimmerichter 2012), a null result at 40 rpm (Kristoffersen 2014), de Pablos' low-load group (5 × 4 min at about 80–85% FTP, estimated, and 50 rpm), which showed no significant change within the group but did beat the control group on one measure, and the same protocol in an earlier trial by that group, which changed nothing (de Pablos 2025, conference abstract).
 - Hebisz and de Pablos each tested their own multi-week arrangement. **No study has tested this site's arrangement** (the order of the build, the two weeks per session, what to do after the build).
 
@@ -58,11 +58,11 @@ A 2017 systematic review of seven studies found "no strong evidence for a benefi
 
 > Hebisz R, Hebisz P (2024). *Greater improvement in aerobic capacity after a polarized training program including cycling interval training at low cadence (50–70 rpm) than freely chosen cadence (above 80 rpm).* PLoS ONE 19(11):e0311833. [Research, full text read.]
 
-**What they did.** 26 well-trained female cyclists aged 17–20 (two dropped out, 12 per group) followed the same 8-week polarised program, built from a 4-day cycle repeated back to back: sprint intervals (SIT), high-intensity intervals (HIIT), a long easy ride, an active-rest day. One group rode the SIT and HIIT at low cadence, the other at free cadence above 80 rpm.
+**What they did.** 26 well-trained female cyclists aged 17–20 (two excluded due to infections, 12 per group) followed the same 8-week polarised program, built from a 4-day cycle repeated back to back: sprint intervals (SIT), high-intensity intervals (HIIT), a long easy ride, an active-rest day. One group rode the SIT and HIIT at low cadence, the other at free cadence above 80 rpm.
 
 **Who the riders were.** Before day one they had at least 3 years of training, trained at least 10 hours a week, raced at least 15 times a year, and had done 3 months of base training that included core work, running with jumping exercises and lower-limb strength training. So "no lead-in" was true of the low cadence, not of their preparation.
 
-**Where they rode.** Outdoors, uphill on 6–9% grades.
+**Where they rode.** Outdoors; the SIT and HIIT efforts uphill on 6–9% grades.
 
 **Safety valve.** If a rider's morning heart-rate variability (HRV, a readiness measure) was low, that day's HIIT was ridden for the same time at the power of the first ventilatory threshold (VT1, roughly the top of easy riding) instead. In the recovery cycles the main set was cut by 50%. This is the study's own "tired → turn it down".
 
@@ -96,11 +96,11 @@ The study gives HIIT as 90–100% of Pmax, where Pmax came from a test with 3-mi
 
 The same arithmetic puts "similar to VT1" at about 65% FTP (VT1/VT2 = 0.65), so the in-session recoveries in HIIT and SIT are ~65% FTP (estimated). The study's separate active-rest days were lower, at about 52% FTP by the same arithmetic.
 
-### de Pablos 2026: the closest match to this plan
+### de Pablos 2026: torque sessions added to normal training
 
 > de Pablos R, Valenzuela PL, Martínez-Cava A, Alejo LB, Revuelta C, Sánchez-Redondo IR, Barranco-Gil D, Pallarés JG (2026). *The Role of Pedaling Intensity During Torque Training in Cyclists: A Three-Arm Randomized Controlled Trial.* Scand J Med Sci Sports 36(5):e70294. [Research, abstract only.]
 
-46 well-trained men, 10 weeks. A control group (n = 15) kept their usual training. Two groups **added** two torque sessions a week to it: the closest match to adding torque work to your own training.
+46 well-trained men, 10 weeks. A control group (n = 15) kept their usual training. Two groups **added** two torque sessions a week to it: the closest match to adding torque work to your own training, though with two sessions a week, not one.
 
 - **HIGH-Load** (n = 16): all-out pedalling against 70% of maximum dynamic force (the most force a rider can put into a stroke). Improved within the group (Wingate sprint peak and mean power, maximal aerobic power, ventilatory thresholds, thigh-muscle size) and beat control on Wingate power and thigh-muscle size.
 - **LOW-Load** (n = 15): 4-minute intervals against 35% of maximum dynamic force. No significant change within the group, but **beat control on Wingate mean power** (p = 0.008).
@@ -123,7 +123,7 @@ The same arithmetic puts "similar to VT1" at about 65% FTP (VT1/VT2 = 0.65), so 
 
 > Kristoffersen M, Gundersen H, Leirdal S, Iversen VV (2014). Front Physiol 5:34. [Research, full text read.]
 
-22 well-trained veteran cyclists (mean age ~47), 12 weeks. The low-cadence group added 5 × 6 min at 40 rpm at 73–82% of max heart rate twice a week: no significant effect on any measure. The comparison group added 90 min a week at free cadence and the same intensity, and improved. 40 rpm is below this site's 50-rpm floor, intensity was set by heart rate, no group trained without adding anything, and the comparison group spent more time at the target heart rate (90 min a week against 60 min of 40-rpm intervals), so it is not a clean "moderate intensity doesn't work" result.
+22 well-trained veteran cyclists (mean age ~47), 12 weeks. The low-cadence group added 5 × 6 min at 40 rpm at 73–82% of max heart rate twice a week: no significant effect on any measure. The comparison group added 90 min a week at free cadence and the same intensity, and improved within its own group (VO2max, lactate-threshold power, 30-min power); the paper reports no significant difference between the groups except in the change in freely chosen cadence. 40 rpm is below this site's 50-rpm floor, intensity was set by heart rate, no group trained without adding anything, and the comparison group spent more time at the target heart rate (90 min a week against 60 min of 40-rpm intervals), so it is not a clean "moderate intensity doesn't work" result.
 
 ---
 
@@ -142,9 +142,9 @@ Wakefield, the source for adaptation weeks 1–2, puts his efforts "below thresh
 
 ## Torque intervals and the gym
 
-Torque intervals are not strength training. Even in "torque training", pedal force stays below about 54% of the rider's maximum [Barranco-Gil 2024, research, abstract only, n = 11]. Twelve weeks of 40-rpm intervals did not change leg strength [Kristoffersen 2014, research, full text], and a 2026 review by the Barranco-Gil 2024 research group concludes that "traditional low-load torque approaches do not provide sufficient mechanical overload for strength development" [de Pablos 2026 review, research, full text]. Henderson describes long big-gear efforts as "truly a muscular endurance type of thing" (Fast Talk ep. 125).
+Torque intervals are not strength training. Even in "torque training", pedal force stays below about 54% of the rider's maximum [Barranco-Gil 2024, research, abstract only, n = 11]. Twelve weeks of 40-rpm intervals did not change leg strength (only 7 of the low-cadence riders were tested) [Kristoffersen 2014, research, full text], and a 2026 review by the Barranco-Gil 2024 research group concludes that "traditional low-load torque approaches do not provide sufficient mechanical overload for strength development" [de Pablos 2026 review, research, full text]. Henderson describes long big-gear efforts as "truly a muscular endurance type of thing" (Fast Talk ep. 125).
 
-The exception is near-maximal efforts. In one trial, 5 sets of 7 all-out seated pedal strokes at 40–50 rpm, twice a week for 10 weeks, matched full squats at the same relative load for strength, Wingate sprint power and thigh-muscle size [Barranco-Gil 2025, research, abstract only; Pallarés 2025, research, full text; two papers from the same trial]. No library workout is like that.
+The exception is near-maximal efforts. In one trial, 5 sets of 7 all-out seated pedal strokes at 40–50 rpm, twice a week for 10 weeks, matched full squats at the same relative load for strength, Wingate sprint power and thigh-muscle size, measured against a control group of experienced lifters who had stopped their gym work and lost strength; the on-bike group's thigh-muscle gain was a non-significant trend within the group [Barranco-Gil 2025, research, abstract only; Pallarés 2025, research, full text; two papers from the same trial]. No library workout is like that.
 
 The coaches pair torque work with lifting, in different ways:
 
@@ -162,10 +162,10 @@ This site doesn't cover gym training and has no gym programme.
 This is the main practical concern.
 
 - **What the research shows.**
-  - At second-threshold power, 90 rpm gave a 29% smaller kneecap (patellofemoral) compressive force than 70 rpm in 12 competitive cyclists, and at 90 rpm maximal power gave 18% more than threshold power. The main knee-joint forces were "not largely affected" [Bini & Hume 2013, research, abstract only].
+  - At second-threshold power, 90 rpm gave a 29% smaller kneecap (patellofemoral) compressive force than 70 rpm in 12 competitive cyclists, and at 90 rpm maximal power gave 18% more than threshold power. The main knee-joint (tibiofemoral) forces were "not largely affected" [Bini & Hume 2013, research, abstract only].
   - In 56 recreational cyclists (19 with knee osteoarthritis), riding seated at 60, 80 and 100 rpm, crank torque best explained the knee load in each pedal stroke. Over an hour the load was not higher at low cadence: more force per stroke and fewer strokes cancelled out. In the riders with osteoarthritis, one of the knee loads rose more with torque [Ebbecke 2026, research, full text].
-  - Neither study went below 60 rpm; applying them to 50–55 rpm is an extrapolation (no source).
-  - A 2017 systematic review of 14 small studies of low to moderate quality found that cadence, power and bike set-up change the forces around the knee, but found no direct link between any of them and knee injury [Johnston 2017, research, full text].
+  - Neither study went below 60 rpm. Ebbecke's highest torque was about 41.5 Nm (261 W at 60 rpm, calculated); at 250 W FTP the build's threshold and above-threshold sessions reach about 41–48 Nm (calculated), more for a stronger rider. Applying the studies to 50–55 rpm and to those torques is an extrapolation (no source).
+  - A 2017 systematic review of 14 small studies of low to moderate quality found that cadence, power and bike set-up change the forces around the knee, but so few studies included riders with knee pain that it could not link any of them to injury [Johnston 2017, research, full text].
   - In one 10-week trial of near-maximal seated efforts (7 all-out strokes from a standstill, 40–50 rpm), no injuries were recorded in well-trained men [Pallarés 2025, research, full text]. No library workout uses that format, and riders with knee history weren't studied.
 - **Who should avoid it.** EVOQ: riders with a history of overuse injuries, particularly knee pain, should avoid low-cadence training (written). EVOQ doesn't name conditions; patellar tendinopathy and patellofemoral pain are knee overuse injuries, so they likely count (no source; check with a professional).
 - **Henderson:** "And if it hurts, stop doing it." Riders with limitations go to a higher cadence ("70 rpm rather than the 50") and stay seated (less joint compression).
@@ -377,7 +377,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 | Adding torque sessions to normal training helps | Low-medium for near-maximal efforts (de Pablos 2026 HIGH-Load, abstract only; Barranco-Gil/Pallarés 2025); Low for moderate torque intervals (de Pablos 2026 LOW-Load beat control on one measure; de Pablos 2025 null). All these trials added 2 sessions a week, not 1 |
 | Zone 2 low-cadence work is too easy to count | Medium: EVOQ (written, "probably"), CTS (Pulford, video); no trial. Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones |
 | Torque intervals are not strength training | Medium: Barranco-Gil 2024 (pedal force, abstract only, n = 11), Kristoffersen 2014 (no strength change) and the de Pablos 2026 review agree; near-maximal on-bike efforts are the exception (Barranco-Gil/Pallarés 2025) |
-| Knee load per pedal stroke rises with torque, so at low cadence | Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm is an extrapolation (no source); load per hour did not rise at low cadence; no study links cadence to knee injury; Hebisz 2024 did not monitor injuries |
+| Knee load per pedal stroke rises with torque, so at low cadence | Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm and above ~42 Nm is an extrapolation (no source); load per hour did not rise at low cadence; no study links cadence to knee injury; Hebisz 2024 did not monitor injuries |
 | Seated only | Low-medium: Henderson (podcast): joint compression is "a little bit less" seated; making it a rule for every interval has no source |
 | The 4-week adaptation is enough | Low: no source; an arrangement of coach sessions (Wakefield, Henderson, Schep) |
 | Riders used to torque work can start at the build | Low: no source (the coaches' entry sessions are for riders new to torque work; none says who can skip one) |
@@ -387,7 +387,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 | 1–2 sessions a week, not on consecutive days | Medium for 1–2 a week: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders) |
 | About one session a month maintains the gains | Low-medium: EVOQ (written, about the race season); no trial |
 | What to ride after the build | None: no source says what to ride |
-| Applies to recreational riders (~10 h/week) | Unknown: Hebisz studied young competitive women; de Pablos, Nimmerichter and Kristoffersen trained men |
+| Applies to recreational riders (~10 h/week) | Unknown: Hebisz studied young competitive women; de Pablos, Barranco-Gil/Pallarés, Nimmerichter and Kristoffersen trained men. The de Pablos 2026 review: "generalizability to other populations (e.g., recreational, female or master cyclists) remains unknown" |
 
 ---
 
