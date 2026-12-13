@@ -169,7 +169,7 @@ This is the main practical concern.
 
 ## The plan: adaptation and build
 
-**One torque session a week.** All other rides at normal cadence. Each session is ridden twice (two weeks), then you move on if the move-on rule says yes. Progress counts sessions done, not calendar weeks. **The arrangement (an 8-week build, a 4-week adaptation before it for riders new to torque work, in two-week blocks, one session a week) has no source.** Week numbers restart at 1 in each plan. The order comes from the coaches (see "Why this order").
+**One torque session a week.** All other rides at normal cadence. Each session is ridden twice (two weeks), then you move on if the move-on rule says yes. Progress counts sessions done, not calendar weeks. **The arrangement (an 8-week build, a 4-week adaptation before it for riders new to torque work, each session ridden for two weeks, one session a week) has no source.** Week numbers restart at 1 in each plan. The order comes from the coaches (see "Why this order").
 
 | Weeks | Session | Source | How solid |
 |---|---|---|---|
@@ -206,7 +206,7 @@ This is the main practical concern.
 - **Peter Schep (EF, written):** start at 60 rpm and 80–85% FTP; "If those go well, move on to threshold sessions and then go above threshold". The clearest written support for moderate → threshold → above threshold.
 - **EVOQ (Bobo, written):** do the lower-intensity torque intervals before TorqueMax. **EVOQ podcast:** if you're new, start with torque endurance, then add TorqueMax a little at a time.
 - **Housler (written):** the Torque Endurance ladder starts at 4 × 8.
-- **Henderson:** tempo → threshold → VO2max power, **for sustained efforts**. In a full block he puts short seated and standing big-gear starts **first**, so he is not a source for "maximal efforts last".
+- **Henderson:** tempo → threshold → VO2max power, **for sustained efforts**. In his full program he puts short seated and standing big-gear starts **first**, so he is not a source for "maximal efforts last".
 - **CTS (Pulford, video):** low-cadence zone 3–4 work first, then high-force zone 5–6 work later in the build.
 - **Hebisz 2024:** 4 HIIT reps before 6; 8 sprints before 12.
 
@@ -216,7 +216,7 @@ The two-weeks-per-session arrangement and the week counts have no source.
 
 ### The move-on rule (no source)
 
-After the second session of a two-week block, move on to the next block only if all three are true:
+After the second ride of a session, move on to the next session only if all three are true:
 
 1. Your knees were fine, during and after.
 2. You held the cadence.
@@ -253,9 +253,9 @@ After the build you choose:
 
 ### Seasons
 
-The coach sources run torque work as a block or with a seasonal emphasis:
+The coach sources run torque work for a few weeks at a time or with a seasonal emphasis:
 
-- **CTS (Pulford, video):** "Everything has a season including torque training": heavy lifting in base, low-cadence zone 3–4 work for a few weeks in the build, then a block of zone 5–6 low-cadence work.
+- **CTS (Pulford, video):** "Everything has a season including torque training": heavy lifting in base, low-cadence zone 3–4 work for a few weeks in the build, then at least two weeks of zone 5–6 low-cadence work.
 - **CTS (Rutberg, written):** "a two to three-week block" of these intervals.
 - **Wakefield (written):** a 3-week Phase 1.
 - **EVOQ (written):** year-round, with the bulk in base and 1–2 sessions a month in season.
@@ -270,7 +270,7 @@ Taking a break from torque work, and coming back later, fits these sources (no s
 
 **Tired? Turn it down.** With ERG on, Zwift lets you change the workout intensity (a percentage, 100% by default, that you adjust up or down during the ride) by ±25%, so 75–125% of the file's targets, from the Companion app or in game (Zwift support, "Workout Mode for Cycling"). The Hebisz study did the same thing in its own way: on a low HRV morning, that day's HIIT was ridden at VT1 power.
 
-**ERG at low cadence has a trap.** In ERG the trainer raises the resistance when your cadence drops, to hold the target power (Zwift support, "ERG Mode in Workouts"). At low cadence that can spiral: cadence sags → resistance climbs → cadence sags more → you stall. Keep the pedals turning steadily through the block. Zwift doesn't end the block when you stall, but restarting a heavy gear at low cadence is hard, so in practice a stall tends to cost you the rest of that interval (no source). Riders used to hard Zwift workouts know this; newcomers should expect it.
+**ERG at low cadence has a trap.** In ERG the trainer raises the resistance when your cadence drops, to hold the target power (Zwift support, "ERG Mode in Workouts"). At low cadence that can spiral: cadence sags → resistance climbs → cadence sags more → you stall. Keep the pedals turning steadily through the interval. Zwift doesn't end the interval when you stall, but restarting a heavy gear at low cadence is hard, so in practice a stall tends to cost you the rest of that interval (no source). Riders used to hard Zwift workouts know this; newcomers should expect it.
 
 **If you can't hold the power at the cadence (no source; from my own riding).** Lower the workout intensity a few percent rather than grinding. If you have already stalled, switch ERG off from the action bar, spin up to a cadence you can hold, then switch ERG back on or raise the intensity again. Zwift gives no procedure for this; it is built on Zwift's own controls. The adaptation weeks (at 80%) are the low-stakes place to learn it.
 
@@ -301,7 +301,7 @@ Head of sports science at Wahoo at the time of the episode; coaches elite and Wo
 
 - **Just starting:** tempo efforts of 3–5 min at "75 to 85% of threshold power at say 50 to 60 rpm", 3–4 min recovery, about 20 min of work in total.
 - **Threshold:** efforts of 3–6 min at 50–60 rpm "with typically about half time recovery".
-- **His ~6-week block:** seated starts → standing starts → tempo 3 min at 85% with 2 min rest → threshold "five by five minutes at say 95% of FTP at that same 50 to 60 rpm" (no recovery given in this passage) → 2 × (6 × 30 s at 5-min power, 90 s rest, 10 min between sets).
+- **His ~6-week program:** seated starts → standing starts → tempo 3 min at 85% with 2 min rest → threshold "five by five minutes at say 95% of FTP at that same 50 to 60 rpm" (no recovery given in this passage) → 2 × (6 × 30 s at 5-min power, 90 s rest, 10 min between sets).
 - **Frequency:** "Generally I do about one of these sessions a week at most two"; never two days in a row in his practice ("Maybe it could work").
 - **Gym:** "a firm believer in an appropriate strength and conditioning program"; "if you haven't done the gym work, well, this might be too much for you".
 - **Knees:** "And if it hurts, stop doing it"; riders with limitations "go more at 70 rpm rather than the 50" and stay seated.
@@ -340,7 +340,7 @@ EVOQ president, coach and owner; 13× P/1 State Champion and 4 Master's National
 One organisation, two sources.
 
 - **Jim Rutberg, CTS MuscleTension article (written):** CTS coach of over two decades and co-author of *The Time-Crunched Cyclist* (his author bio on the article). Tempo or sweet-spot power, 76–85% or 88–94% of threshold, at about 50–55 rpm; reps of 5–10 min; total time at intensity ~20 min (beginner), 30 (intermediate), 40 (advanced); start with 4 × 5 min; "Recovery between intervals should be equal to the duration of the efforts"; increase workload "by adding intervals"; "a two to three-week block"; beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day"; indoors, "level" or "resistance" mode is better than ERG, which can help beginners focus on cadence.
-- **Adam Pulford, CTS YouTube video:** "Everything has a season including torque training"; heavy lifting in base; build 1: 50–60 rpm at zone 3–4, 1–2 sessions a week for a few weeks; later in the build, a block of at least two weeks of 50–60 rpm zone 5–6 work, twice a week, full recovery, at least 15 min in zone. Low cadence at lower power "doesn't make you stronger".
+- **Adam Pulford, CTS YouTube video:** "Everything has a season including torque training"; heavy lifting in base; build 1: 50–60 rpm at zone 3–4, 1–2 sessions a week for a few weeks; later in the build, at least two weeks of 50–60 rpm zone 5–6 work, twice a week, full recovery, at least 15 min in zone. Low cadence at lower power "doesn't make you stronger".
 
 ### Hebisz & Hebisz 2024 (research)
 

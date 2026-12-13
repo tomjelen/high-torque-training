@@ -36,7 +36,7 @@ Wherever a row says "easy spin", it is 50% FTP (no source gives a recovery %FTP 
 
 ### Moving on
 
-After the second session of each two-week block, move on to the next block only if:
+After the second ride of each session, move on to the next session only if:
 
 - [ ] your knees were fine, during and after;
 - [ ] you held the cadence;

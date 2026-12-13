@@ -504,7 +504,7 @@ function renderBody(id: string) {
           <p>
             <strong>One torque session a week.</strong> All other rides at normal cadence. Each session is ridden twice
             (two weeks), then you move on if the move-on rule says yes. Progress counts sessions done, not calendar
-            weeks. <strong>The arrangement (an 8-week build, a 4-week adaptation before it for riders new to torque work, in two-week blocks, one session a week) has no source.</strong> Week numbers restart at 1 in each plan. The order
+            weeks. <strong>The arrangement (an 8-week build, a 4-week adaptation before it for riders new to torque work, each session ridden for two weeks, one session a week) has no source.</strong> Week numbers restart at 1 in each plan. The order
             comes from the coaches (see "Why this order").
           </p>
           <div className="table-scroll" role="region" aria-label="The plan: adaptation and build" tabIndex={0}>
@@ -654,7 +654,7 @@ function renderBody(id: string) {
             </li>
             <li>
               <strong>Henderson:</strong> tempo → threshold → VO2max power,{' '}
-              <strong>for sustained efforts</strong>. In a full block he puts short seated and standing big-gear starts{' '}
+              <strong>for sustained efforts</strong>. In his full program he puts short seated and standing big-gear starts{' '}
               <strong>first</strong>, so he is not a source for "maximal efforts last".<Cite sourceKey="henderson" />
             </li>
             <li>
@@ -673,7 +673,7 @@ function renderBody(id: string) {
           </p>
 
           <h4 id="move-on" className="scroll-mt-16">The move-on rule (no source)</h4>
-          <p>After the second session of a two-week block, move on to the next block only if all three are true:</p>
+          <p>After the second ride of a session, move on to the next session only if all three are true:</p>
           <ol>
             <li>Your knees were fine, during and after.</li>
             <li>You held the cadence.</li>
@@ -760,12 +760,11 @@ function renderBody(id: string) {
           </ul>
 
           <h4>Seasons</h4>
-          <p>The coach sources run torque work as a block or with a seasonal emphasis:</p>
+          <p>The coach sources run torque work for a few weeks at a time or with a seasonal emphasis:</p>
           <ul>
             <li>
               <strong>CTS (Pulford, video):</strong> "Everything has a season including torque
-              training": heavy lifting in base, low-cadence zone 3–4 work for a few weeks in the build, then a block of
-              zone 5–6 low-cadence work.<Cite sourceKey="ctsPulford" />
+              training": heavy lifting in base, low-cadence zone 3–4 work for a few weeks in the build, then at least two weeks of zone 5–6 low-cadence work.<Cite sourceKey="ctsPulford" />
             </li>
             <li>
               <strong>CTS (Rutberg, written):</strong> "a two to three-week block" of these intervals.
@@ -804,8 +803,7 @@ function renderBody(id: string) {
           <p>
             <strong>ERG at low cadence has a trap.</strong> In ERG the trainer raises the resistance when your cadence
             drops, to hold the target power (Zwift support, "ERG Mode in Workouts"). At low cadence that can spiral:
-            cadence sags → resistance climbs → cadence sags more → you stall. Keep the pedals turning steadily through
-            the block. Zwift doesn't end the block when you stall, but restarting a heavy gear at low cadence is hard,
+            cadence sags → resistance climbs → cadence sags more → you stall. Keep the pedals turning steadily through the interval. Zwift doesn't end the interval when you stall, but restarting a heavy gear at low cadence is hard,
             so in practice a stall tends to cost you the rest of that interval (no source). Riders used to hard Zwift
             workouts know this; newcomers should expect it.
           </p>
