@@ -97,6 +97,22 @@ export const SOURCES: Record<string, Source> = {
       'Johnston TE, Baskins TA, Koppel RV, Oliver SA, Stieber DJ, Hoglund LT (2017). The influence of extrinsic factors on knee biomechanics during cycling: a systematic review of the literature. Int J Sports Phys Ther 12(7):1023–1033. (full text)',
     url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5717478/',
   },
+  ebbecke2026: {
+    key: 'ebbecke2026',
+    category: 'research',
+    shortName: 'Ebbecke 2026',
+    fullCitation:
+      'Ebbecke J, Hansen L, Viellehner J, Edwards WB, Naeckel N, Potthast W (2026). Instantaneous and Cumulative Knee Joint Loading in Cycling With and Without Medial Knee Osteoarthritis. Scand J Med Sci Sports 36(3):e70259. PubMed 41837585. (full text)',
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12990709/',
+  },
+  pallares2025: {
+    key: 'pallares2025',
+    category: 'research',
+    shortName: 'Pallarés 2025',
+    fullCitation:
+      'Pallarés JG, Barranco-Gil D, Rodríguez-Rielves V, de Pablos R, Buendía-Romero Á, Martínez-Cava A, Franco-López F, Sánchez-Redondo IR, Iriberri J, Revuelta C, Lillo-Bevia JR, Valenzuela PL, Lucia A, Hernández-Belmonte A, Alejo LB (2025). Cyclists do not need to incorporate off-bike resistance training to increase strength, muscle-tendon structure, and pedaling performance: Exploring a high-intensity on-bike method. Biol Sport 42(3):185–195. (full text, relevant sections)',
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12244400/',
+  },
   ef: {
     key: 'ef',
     category: 'pro-team',

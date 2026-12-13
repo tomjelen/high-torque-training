@@ -115,7 +115,7 @@ function renderBody(id: string) {
               <tr>
                 <td><strong>Research</strong></td>
                 <td>Peer-reviewed studies. Where only the abstract was read, I say "abstract only" and claim nothing beyond it.</td>
-                <td>Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Barranco-Gil 2024, Hansen &amp; Rønnestad 2017, Ahlquist 1992, Bini &amp; Hume 2013, Johnston 2017</td>
+                <td>Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Barranco-Gil 2024, Hansen &amp; Rønnestad 2017, Ahlquist 1992, Bini &amp; Hume 2013, Johnston 2017, Ebbecke 2026, Pallarés 2025</td>
               </tr>
               <tr>
                 <td><strong>Elite / pro-team coach</strong></td>
@@ -462,13 +462,31 @@ function renderBody(id: string) {
           <p>This is the main practical concern.</p>
           <ul>
             <li>
-              <strong>What the research shows.</strong> At second-threshold power, 90 rpm gave a 29% smaller kneecap
-              (patellofemoral) compressive force than 70 rpm in 12 competitive cyclists; the main knee-joint forces
-              were "not largely affected" (abstract only).<Cite sourceKey="bini2013" /> They tested 70 vs 90 rpm only;
-              applying it to 50–60 rpm is an extrapolation (no source). A review of knee biomechanics in cycling notes that
-              "increasing knee flexion angle can increase forces impacting the knee" and that cadence and workload
-              affect the loads around the knee (full text; the reviewed studies were small and of low to moderate
-              quality).<Cite sourceKey="johnston2017" />
+              <strong>What the research shows.</strong>
+              <ul>
+                <li>
+                  At second-threshold power, 90 rpm gave a 29% smaller kneecap (patellofemoral) compressive force than 70
+                  rpm in 12 competitive cyclists, and at 90 rpm maximal power gave 18% more than threshold power. The main
+                  knee-joint forces were "not largely affected" (abstract only).<Cite sourceKey="bini2013" />
+                </li>
+                <li>
+                  In 56 recreational cyclists (19 with knee osteoarthritis), riding seated at 60, 80 and 100 rpm, crank
+                  torque best explained the knee load in each pedal stroke. Over an hour the load was not higher at low
+                  cadence: more force per stroke and fewer strokes cancelled out. In the riders with osteoarthritis, one
+                  of the knee loads rose more with torque (full text).<Cite sourceKey="ebbecke2026" />
+                </li>
+                <li>Neither study went below 60 rpm; applying them to 50–55 rpm is an extrapolation (no source).</li>
+                <li>
+                  A 2017 systematic review of 14 small studies of low to moderate quality found that cadence, power and
+                  bike set-up change the forces around the knee, but found no direct link between any of them and knee
+                  injury (full text).<Cite sourceKey="johnston2017" />
+                </li>
+                <li>
+                  In one 10-week trial of near-maximal seated efforts (7 all-out strokes from a standstill, about 43 rpm),
+                  no injuries were recorded in well-trained men (full text).<Cite sourceKey="pallares2025" /> No library
+                  workout uses that format, and riders with knee history weren't studied.
+                </li>
+              </ul>
             </li>
             <li>
               <strong>Who should avoid it.</strong> EVOQ: riders with a history of overuse injuries, particularly knee
@@ -958,8 +976,8 @@ const CONFIDENCE_ROWS: [string, string][] = [
     'Medium: Barranco-Gil 2024 (abstract only, n = 11)',
   ],
   [
-    'Knee load rises at low cadence',
-    'Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only), Johnston 2017 review of small studies; 50–60 rpm is an extrapolation (no source); Hebisz 2024 did not monitor injuries',
+    'Knee load per pedal stroke rises with torque, so at low cadence',
+    'Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm is an extrapolation (no source); load per hour did not rise at low cadence; no study links cadence to knee injury; Hebisz 2024 did not monitor injuries',
   ],
   [
     'Seated only',

@@ -20,7 +20,7 @@ Every source in this document carries one of four trust categories:
 
 | Category | What it means | Sources here |
 |---|---|---|
-| **Research** | Peer-reviewed studies. Where only the abstract was read, I say "abstract only" and claim nothing beyond it. | Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Barranco-Gil 2024, Hansen & Rønnestad 2017, Ahlquist 1992, Bini & Hume 2013, Johnston 2017 |
+| **Research** | Peer-reviewed studies. Where only the abstract was read, I say "abstract only" and claim nothing beyond it. | Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Barranco-Gil 2024, Hansen & Rønnestad 2017, Ahlquist 1992, Bini & Hume 2013, Johnston 2017, Ebbecke 2026, Pallarés 2025 |
 | **Elite / pro-team coach** | Coaches who work with elite and WorldTour riders. | Peter Schep (EF Pro Cycling), John Wakefield (Red Bull – BORA – hansgrohe), Neal Henderson |
 | **Coaching business** | Established coaching companies that publish their methods. | EVOQ.BIKE (Landry Bobo, Brendan Housler), CTS (Jim Rutberg, Adam Pulford) |
 | **Media relay** | Outlets that report on other people's work: shows and newsletters where the host or writer relays what coaches and studies say. I follow them to their own sources and never use them as the basis for a number. A podcast where the coach speaks (Fast Talk with Henderson, That Triathlon Show with Wakefield, the EVOQ podcast) counts as that coach's source, not as media relay. | Roadman Cycling Podcast, Knowledge is Watt |
@@ -152,7 +152,12 @@ This site doesn't cover gym training and has no gym programme.
 
 This is the main practical concern.
 
-- **What the research shows.** At second-threshold power, 90 rpm gave a 29% smaller kneecap (patellofemoral) compressive force than 70 rpm in 12 competitive cyclists; the main knee-joint forces were "not largely affected" [Bini & Hume 2013, research, abstract only]. They tested 70 vs 90 rpm only; applying it to 50–60 rpm is an extrapolation (no source). A review of knee biomechanics in cycling notes that "increasing knee flexion angle can increase forces impacting the knee" and that cadence and workload affect the loads around the knee [Johnston 2017, research, full text; the reviewed studies were small and of low to moderate quality].
+- **What the research shows.**
+  - At second-threshold power, 90 rpm gave a 29% smaller kneecap (patellofemoral) compressive force than 70 rpm in 12 competitive cyclists, and at 90 rpm maximal power gave 18% more than threshold power. The main knee-joint forces were "not largely affected" [Bini & Hume 2013, research, abstract only].
+  - In 56 recreational cyclists (19 with knee osteoarthritis), riding seated at 60, 80 and 100 rpm, crank torque best explained the knee load in each pedal stroke. Over an hour the load was not higher at low cadence: more force per stroke and fewer strokes cancelled out. In the riders with osteoarthritis, one of the knee loads rose more with torque [Ebbecke 2026, research, full text].
+  - Neither study went below 60 rpm; applying them to 50–55 rpm is an extrapolation (no source).
+  - A 2017 systematic review of 14 small studies of low to moderate quality found that cadence, power and bike set-up change the forces around the knee, but found no direct link between any of them and knee injury [Johnston 2017, research, full text].
+  - In one 10-week trial of near-maximal seated efforts (7 all-out strokes from a standstill, about 43 rpm), no injuries were recorded in well-trained men [Pallarés 2025, research, full text]. No library workout uses that format, and riders with knee history weren't studied.
 - **Who should avoid it.** EVOQ: riders with a history of overuse injuries, particularly knee pain, should avoid low-cadence training (written). EVOQ doesn't name conditions; patellar tendinopathy and patellofemoral pain are knee overuse injuries, so they likely count (no source; check with a professional).
 - **Henderson:** "And if it hurts, stop doing it." Riders with limitations go to a higher cadence ("70 rpm rather than the 50") and stay seated (less joint compression).
 
@@ -363,7 +368,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 | Adding torque sessions to normal training helps | Low-medium: de Pablos 2026 tested exactly this (2 a week added, abstract only) |
 | Zone 2 low-cadence work is too easy to count | Medium: EVOQ (written), CTS (Pulford, video); no trial |
 | Torque intervals are not strength training | Medium: Barranco-Gil 2024 (abstract only, n = 11) |
-| Knee load rises at low cadence | Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only), Johnston 2017 review of small studies; 50–60 rpm is an extrapolation (no source); Hebisz 2024 did not monitor injuries |
+| Knee load per pedal stroke rises with torque, so at low cadence | Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm is an extrapolation (no source); load per hour did not rise at low cadence; no study links cadence to knee injury; Hebisz 2024 did not monitor injuries |
 | Seated only | Henderson: seated, for less joint compression; making it a rule for every interval has no source |
 | The 4-week adaptation is enough | Low: no source; an arrangement of coach sessions (Wakefield, Henderson, Schep) |
 | Riders used to torque work can start at the build | Low: no source (the coaches' entry sessions are for riders new to torque work; none says who can skip one) |
@@ -390,27 +395,29 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 7. Ahlquist LE, Bassett DR Jr, Sufit R, Nagle FJ, Thomas DP (1992). *The effect of pedaling frequency on glycogen depletion rates in type I and type II quadriceps muscle fibers during submaximal cycling exercise.* Eur J Appl Physiol Occup Physiol 65(4):360–364. doi:10.1007/BF00868141. (abstract only)
 8. Bini RR, Hume PA (2013). *Effects of workload and pedalling cadence on knee forces in competitive cyclists.* Sports Biomech 12(2):93–107. PubMed 23898683. (abstract only)
 9. Johnston TE, Baskins TA, Koppel RV, Oliver SA, Stieber DJ, Hoglund LT (2017). *The influence of extrinsic factors on knee biomechanics during cycling: a systematic review of the literature.* Int J Sports Phys Ther 12(7):1023–1033. https://pmc.ncbi.nlm.nih.gov/articles/PMC5717478/ (full text)
+10. Ebbecke J, Hansen L, Viellehner J, Edwards WB, Naeckel N, Potthast W (2026). *Instantaneous and Cumulative Knee Joint Loading in Cycling With and Without Medial Knee Osteoarthritis.* Scand J Med Sci Sports 36(3):e70259. PubMed 41837585. https://pmc.ncbi.nlm.nih.gov/articles/PMC12990709/ (full text)
+11. Pallarés JG, Barranco-Gil D, Rodríguez-Rielves V, de Pablos R, Buendía-Romero Á, Martínez-Cava A, Franco-López F, Sánchez-Redondo IR, Iriberri J, Revuelta C, Lillo-Bevia JR, Valenzuela PL, Lucia A, Hernández-Belmonte A, Alejo LB (2025). *Cyclists do not need to incorporate off-bike resistance training to increase strength, muscle-tendon structure, and pedaling performance: Exploring a high-intensity on-bike method.* Biol Sport 42(3):185–195. https://pmc.ncbi.nlm.nih.gov/articles/PMC12244400/ (full text, relevant sections)
 
 **Elite / pro-team coaches**
 
-10. EF Pro Cycling, *Pro Workouts: Torque Efforts with Noemi Rueegg* (Noemi Rüegg's session; progression advice from Peter Schep, EF Pro Cycling Head of Performance). https://www.efprocycling.com/tips-recipes/noemi-rueegg-torque-workouts/
-11. John Wakefield, That Triathlon Show #465 (podcast). https://scientifictriathlon.com/tts465/
-12. John Wakefield, Science to Sport article, 6 Feb 2026 (updated 18 Feb 2026).
-13. Neal Henderson on Fast Talk, episode 125 (20 Aug 2020), *Put It in the Big Gear: We Explore Low-Cadence, High-Torque Training*. https://www.fasttalklabs.com/fast-talk/neal-henderson-put-it-in-the-big-gear-we-explore-low-cadence-high-torque-training/
+12. EF Pro Cycling, *Pro Workouts: Torque Efforts with Noemi Rueegg* (Noemi Rüegg's session; progression advice from Peter Schep, EF Pro Cycling Head of Performance). https://www.efprocycling.com/tips-recipes/noemi-rueegg-torque-workouts/
+13. John Wakefield, That Triathlon Show #465 (podcast). https://scientifictriathlon.com/tts465/
+14. John Wakefield, Science to Sport article, 6 Feb 2026 (updated 18 Feb 2026).
+15. Neal Henderson on Fast Talk, episode 125 (20 Aug 2020), *Put It in the Big Gear: We Explore Low-Cadence, High-Torque Training*. https://www.fasttalklabs.com/fast-talk/neal-henderson-put-it-in-the-big-gear-we-explore-low-cadence-high-torque-training/
 
 **Coaching businesses**
 
-14. EVOQ.BIKE (Landry Bobo), *Low Cadence Cycling: How Torque Training Makes You Faster*, 1 Jan 2026. https://www.evoq.bike/blog/low-cadence-cycling-how-torque-training-makes-you-faster
-15. EVOQ.BIKE (Brendan Housler), *Gravel Racing & Training Tips*, 3 Aug 2020. https://www.evoq.bike/blog/gravel-racing-training-tips
-16. EVOQ.BIKE podcast (Housler and Bobo), *Is Your Torque Training Hard Enough for Improvement?* https://www.youtube.com/watch?v=WdNODDcHC18
-17. CTS (Jim Rutberg), *To Climb Faster, Start With This Low-Cadence High-Torque Cycling Workout*, updated 7 Mar 2025. https://trainright.com/cycle-uphill-faster-with-low-cadence-high-torque-workout/
-18. CTS (Adam Pulford), *Low Cadence ≠ Torque Training. Here's What Actually Works* (video). https://www.youtube.com/watch?v=FhEwwMhdekM
+16. EVOQ.BIKE (Landry Bobo), *Low Cadence Cycling: How Torque Training Makes You Faster*, 1 Jan 2026. https://www.evoq.bike/blog/low-cadence-cycling-how-torque-training-makes-you-faster
+17. EVOQ.BIKE (Brendan Housler), *Gravel Racing & Training Tips*, 3 Aug 2020. https://www.evoq.bike/blog/gravel-racing-training-tips
+18. EVOQ.BIKE podcast (Housler and Bobo), *Is Your Torque Training Hard Enough for Improvement?* https://www.youtube.com/watch?v=WdNODDcHC18
+19. CTS (Jim Rutberg), *To Climb Faster, Start With This Low-Cadence High-Torque Cycling Workout*, updated 7 Mar 2025. https://trainright.com/cycle-uphill-faster-with-low-cadence-high-torque-workout/
+20. CTS (Adam Pulford), *Low Cadence ≠ Torque Training. Here's What Actually Works* (video). https://www.youtube.com/watch?v=FhEwwMhdekM
 
 **Media relay**
 
-19. Roadman Cycling Podcast, https://www.youtube.com/watch?v=tcar3G2v73I (the episode that inspired this site, and the nearest source for the move-on rule).
-20. Knowledge is Watt #58, *High Intensity Torque Training Can Increase Cycling Performance*. https://knowledgeiswatt.substack.com/p/58-high-intensity-torque-training (commentary on Hebisz 2024; background reading only).
+21. Roadman Cycling Podcast, https://www.youtube.com/watch?v=tcar3G2v73I (the episode that inspired this site, and the nearest source for the move-on rule).
+22. Knowledge is Watt #58, *High Intensity Torque Training Can Increase Cycling Performance*. https://knowledgeiswatt.substack.com/p/58-high-intensity-torque-training (commentary on Hebisz 2024; background reading only).
 
 **Zwift**
 
-21. Zwift support: "Workout Mode for Cycling" (workout intensity ±25%) and "ERG Mode in Workouts".
+23. Zwift support: "Workout Mode for Cycling" (workout intensity ±25%) and "ERG Mode in Workouts".
