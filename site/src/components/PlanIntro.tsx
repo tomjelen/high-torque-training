@@ -79,7 +79,7 @@ export default function PlanIntro({ started }: { started: boolean }) {
             <p className="m-0">
               <strong className="font-medium text-neutral-900">Why it starts gently.</strong> At the same power, each
               pedal stroke has to carry more force: 60 rpm is 1.5 times the force per stroke of 90 rpm. More force per
-              stroke also means more load on the knees,<sup className="text-neutral-500">2</sup> hence the four-week
+              stroke also means more load on the knee in each stroke,<sup className="text-neutral-500">2</sup> hence the four-week
               adaptation, at a controlled, below-threshold effort, before the harder build sessions. Already riding
               seated low-cadence intervals, with no knee trouble? You can start at the build: Options, in the plan
               below.
@@ -139,14 +139,14 @@ export default function PlanIntro({ started }: { started: boolean }) {
           <Fact term="When">
             Coaches run this work in a stretch of weeks or with a seasonal emphasis (CTS: low-cadence work for a few weeks in the
             build; EVOQ: year-round, the bulk in base, 1–2 sessions a month in season). The build takes {BUILD_LENGTH - ADAPTATION_LENGTH} weeks, {BUILD_LENGTH} with the adaptation first, more if you repeat a week. A suggestion (no source): count back from when your season starts, or use the plan to get
-            dialled in on high-torque work, then keep 1–2 sessions a week in your normal training.
+            dialled in on high-torque work. After it, maintain (about one session a month) or keep going (1–2 a week).
           </Fact>
           <Fact term="Progress">
             No dates: progress is your place in the plan, so a skipped week doesn't put you behind.
           </Fact>
           <Fact term="Who's behind it">
             I'm Tom, a cyclist, not a coach. I want this grounded in studies and named coaches, not bro-science, so
-            everything points to its source. Where none of them gives an answer, I've made the call myself and say so.{' '}
+            everything points to its source. Where none of them gives an answer, the page says "no source" and how I filled the gap.{' '}
             <Link to="/about" className={link}>
               About →
             </Link>

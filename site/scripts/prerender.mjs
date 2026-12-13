@@ -83,7 +83,7 @@ const ROUTES = [
       description,
       url: canonical,
       isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: urlFor('/') },
-      about: 'High-torque (low-cadence, seated, hard) cycling training',
+      about: 'High-torque (low-cadence, seated, at meaningful power) cycling training',
     }),
   },
   {
@@ -103,7 +103,7 @@ const ROUTES = [
       description,
       url: canonical,
       isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: urlFor('/') },
-      about: 'High-torque (low-cadence, seated, hard) cycling workouts for Zwift',
+      about: 'High-torque (low-cadence, seated, at meaningful power) cycling workouts for Zwift',
     }),
   },
   {

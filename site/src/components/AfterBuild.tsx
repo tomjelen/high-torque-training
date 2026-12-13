@@ -12,15 +12,15 @@ export default function AfterBuild() {
         <div className="border border-neutral-300 rounded-sm p-3">
           <p className="m-0 mb-1 font-medium text-neutral-900">Maintain: about one torque session a month</p>
           <p className="m-0 text-neutral-700">
-            EVOQ gives 1–2 a month in season; I use it as the maintenance option.
+            EVOQ gives 1–2 a month in season; using that as the maintenance dose has no source.
             <Cite sourceKey="evoq" />
           </p>
         </div>
         <div className="border border-neutral-300 rounded-sm p-3">
           <p className="m-0 mb-1 font-medium text-neutral-900">Keep going: 1–2 sessions a week, never on consecutive days</p>
           <p className="m-0 text-neutral-700">
-            Combined from three coaches: Jim Rutberg of the coaching company CTS says to separate these workouts "by at
-            least a full day"; coach Neal Henderson does "about one of these sessions a week at most two"; the coaching
+            Combining these has no source: Jim Rutberg of the coaching company CTS says beginner and intermediate riders
+            should separate these workouts "by at least a full day"; coach Neal Henderson does "about one of these sessions a week at most two"; the coaching
             company EVOQ says to start with one a week and work up to two.
             <Cite sourceKey="ctsRutberg" />
             <Cite sourceKey="henderson" />
@@ -31,13 +31,13 @@ export default function AfterBuild() {
       <div className="flex flex-col gap-2">
         <p className="m-0">
           <strong className="font-medium text-neutral-900">Free choice from the library.</strong> No rotation, no "next
-          session". A hint (no source): mix medium sessions (Torque Endurance, Threshold) with hard ones (TorqueMax,
+          session". A hint (no source): mix medium sessions (Torque Endurance, Threshold) with harder ones (TorqueMax,
           Rüegg, HIIT, SIT).
         </p>
         <p className="m-0">
           <strong className="font-medium text-neutral-900">Where the evidence ends.</strong> The research backs particular
-          workouts (Hebisz: HIIT and SIT; de Pablos: near-maximal efforts), each tested inside its own multi-week
-          program. No study tested this site's arrangement. After the build no source says what order to ride things in.
+          workouts, each tested inside its own multi-week program: Hebisz's HIIT and SIT, which the library uses, and
+          de Pablos' near-maximal efforts, which it doesn't. No study tested this site's arrangement. After the build no source says what order to ride things in.
           Each workout keeps its own source label.
         </p>
       </div>

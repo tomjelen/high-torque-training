@@ -549,10 +549,10 @@ function renderBody(id: string) {
           <h4>Knee rules</h4>
           <ol>
             <li>
-              <strong>All low-cadence intervals are seated.</strong> Henderson's reason is less joint compression.
+              <strong>All low-cadence intervals are seated.</strong> Henderson's reason is less joint compression; making it a rule for every interval has no source.
             </li>
             <li>
-              <strong>Warm up first.</strong> Every workout starts with about 15 minutes at normal cadence. The coaches' sessions warm up for 30 minutes (Wakefield's article, EF's Rüegg session); the files shorten it for Zwift.
+              <strong>Warm up first.</strong> Every workout starts with 15–20 minutes at normal cadence. The coaches' sessions warm up for 30 minutes (Wakefield's article, EF's Rüegg session); the files shorten it for Zwift (the shorter warm-up has no source).
             </li>
             <li>
               <strong>If your knees ache during an interval, stop the interval.</strong> Don't push through
@@ -562,10 +562,10 @@ function renderBody(id: string) {
               <strong>Knee pain after a session → repeat last week's session</strong> instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (Henderson: "if it hurts, stop doing it") and see a professional.
             </li>
             <li>
-              <strong>Not below 50 rpm.</strong> 50 rpm is the bottom of the coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before. Henderson suggests riders with limitations go nearer 70 rpm.
+              <strong>Not below 50 rpm.</strong> Making 50 rpm a floor has no source. It is the bottom of most coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before, and Henderson mentions "40 or 50 rpm" for a stronger rider without limitations. He suggests riders with limitations go nearer 70 rpm.
             </li>
             <li>
-              <strong>Not on consecutive days.</strong> CTS (Rutberg): beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day". Henderson has never asked anyone to do two days in a row. See "After the build".
+              <strong>Not on consecutive days.</strong> Making it a rule for everyone has no source. CTS (Rutberg): beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day"; experienced or advanced riders "can often" do them on back-to-back days. Henderson has never asked anyone to do two days in a row. See "After the build".
             </li>
           </ol>
         </>
@@ -792,8 +792,9 @@ function renderBody(id: string) {
             useful when you swap one session of another training plan for one of these at a similar load.
           </p>
           <p>
-            <strong>Where the evidence ends.</strong> The research backs particular workouts (Hebisz: HIIT and SIT; de
-            Pablos: near-maximal efforts), each tested inside its own multi-week program. No study tested this site's
+            <strong>Where the evidence ends.</strong> The research backs particular workouts, each tested inside its own
+            multi-week program: Hebisz's HIIT and SIT, which the library uses, and de Pablos' near-maximal efforts,
+            which it doesn't. No study tested this site's
             arrangement. The build order comes from the coaches; the week counts have no source; after the build no source
             says what order to ride things in. Each workout keeps its own source label.
           </p>
@@ -818,7 +819,7 @@ function renderBody(id: string) {
             <li>
               <strong>Rüegg VO2max + sprint:</strong> Noemi Rüegg's session, published by EF: 3 × 5 min at 50–60 rpm
               at "VO2 max pace" (EF: 106–120% FTP), 10 min easy between, with an optional 1-min max effort in a lighter
-              gear at the end of each effort. The workout: 110% at 55 rpm (inside EF's ranges; no source picks the point), 3 efforts (EF's text says 3–5), shorter warm-up and cool-down than EF's 30 min each (scaled for Zwift).<Cite sourceKey="ef" />
+              gear at the end of each effort. The workout: 110% at 55 rpm (inside EF's ranges; no source picks the point), 3 efforts (EF's text says 3–5), 50% FTP for EF's "easy pace" recoveries (no source), shorter warm-up and cool-down than EF's 30 min each (scaled for Zwift).<Cite sourceKey="ef" />
             </li>
             <li>
               <strong>HIIT 6×4:</strong> the Hebisz weeks 5–8 volume, same intensity and recoveries as HIIT 4×4.
@@ -912,7 +913,8 @@ function renderBody(id: string) {
             <li>
               <strong>R. de Pablos, P.L. Valenzuela, A. Martínez-Cava, L.B. Alejo, C. Revuelta, I.R.
               Sánchez-Redondo, D. Barranco-Gil and J.G. Pallarés</strong>: authors of the 2026 trial that added torque
-              sessions to riders' usual training.<Cite sourceKey="dePablos2026" />
+              sessions to riders' usual training. No workout here uses their formats; their results are evidence on this
+              page, not the source of a session.<Cite sourceKey="dePablos2026" />
             </li>
           </ul>
           <h4>Elite / pro-team</h4>
@@ -930,8 +932,8 @@ function renderBody(id: string) {
             <li>
               <strong>John Wakefield</strong>: Science to Sport coach and co-founder; Director of Coaching, Sports
               Science and Technical Development at Red Bull – BORA – hansgrohe; previously 4 years at UAE Team
-              Emirates (his own author bio). Source for the adaptation weeks 1–2 cadence, the 4 × 4 and rest = rep.
-              <Cite sourceKey="wakefieldTts465" />
+              Emirates (his own author bio).<Cite sourceKey="wakefieldS2S" /> Source for the adaptation weeks 1–2
+              cadence, the 4 × 4 and rest = rep.<Cite sourceKey="wakefieldTts465" />
             </li>
             <li>
               <strong>Neal Henderson</strong>: head of sports science at Wahoo at the time of Fast Talk episode 125
@@ -951,9 +953,9 @@ function renderBody(id: string) {
               Endurance.<Cite sourceKey="housler" />
             </li>
             <li>
-              <strong>Jim Rutberg</strong> (CTS): long-time CTS coach and co-author of <em>The Time-Crunched
+              <strong>Jim Rutberg</strong> (CTS): CTS Pro Endurance Coach "with over two decades of experience", co-author of <em>The Time-Crunched
               Cyclist</em>; wrote the CTS MuscleTension article (rest = rep, time-at-intensity dose, separating
-              sessions by a full day, resistance mode vs ERG).<Cite sourceKey="ctsRutberg" />
+              sessions by a full day for beginner and intermediate riders, resistance mode vs ERG).<Cite sourceKey="ctsRutberg" />
             </li>
             <li>
               <strong>Adam Pulford</strong> (CTS): the CTS video on torque training: the intensity
@@ -1052,7 +1054,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     '1–2 sessions a week, not on consecutive days',
-    'Medium: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial',
+    'Medium for 1–2 a week: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders)',
   ],
   [
     'About one session a month maintains the gains',

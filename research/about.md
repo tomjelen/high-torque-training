@@ -19,7 +19,8 @@ what they were doing, read the studies it referenced, then the studies those ref
 up what I found, turned the protocols into Zwift workouts so I could actually do them, kept
 reading, kept refining. At some point it became clear the writeups and workouts might be useful
 to other recreational-competitive riders in the same spot — so I polished it into this site.
-Everything here is traceable to a source; where the evidence is weak, the rationale page says so.
+Everything here says where it comes from: a study, a named coach, or "no source" where I had to fill a gap.
+Where the evidence is weak, the rationale page says so.
 
 ---
 

@@ -172,12 +172,12 @@ This is the main practical concern.
 
 ### Knee rules
 
-1. **All low-cadence intervals are seated.** Henderson's reason is less joint compression.
-2. **Warm up first.** Every workout starts with about 15 minutes at normal cadence. The coaches' sessions warm up for 30 minutes (Wakefield's article, EF's Rüegg session); the files shorten it for Zwift.
+1. **All low-cadence intervals are seated.** Henderson's reason is less joint compression; making it a rule for every interval has no source.
+2. **Warm up first.** Every workout starts with 15–20 minutes at normal cadence. The coaches' sessions warm up for 30 minutes (Wakefield's article, EF's Rüegg session); the files shorten it for Zwift (the shorter warm-up has no source).
 3. **If your knees ache during an interval, stop the interval.** Don't push through (Henderson: "if it hurts, stop doing it").
 4. **Knee pain after a session → repeat last week's session** instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (Henderson: "if it hurts, stop doing it") and see a professional.
-5. **Not below 50 rpm.** 50 rpm is the bottom of the coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before. Henderson suggests riders with limitations go nearer 70 rpm.
-6. **Not on consecutive days.** CTS (Rutberg): beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day". Henderson has never asked anyone to do two days in a row. See "After the build".
+5. **Not below 50 rpm.** Making 50 rpm a floor has no source. It is the bottom of most coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before, and Henderson mentions "40 or 50 rpm" for a stronger rider without limitations. He suggests riders with limitations go nearer 70 rpm.
+6. **Not on consecutive days.** Making it a rule for everyone has no source. CTS (Rutberg): beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day"; experienced or advanced riders "can often" do them on back-to-back days. Henderson has never asked anyone to do two days in a row. See "After the build".
 
 ---
 
@@ -253,7 +253,7 @@ After the build you choose:
 
 **Free choice from the library.** After the build there is no rotation and no "next session". Pick from the ten library workouts (Torque Endurance (TE) 3×8, TE 4×8, TE 3×15, Threshold 5×5, TorqueMax, Rüegg, HIIT 4×4, HIIT 6×4, SIT 2 sets, SIT 3 sets). A few plain hints (no source): mix moderate sessions (Torque Endurance, Threshold) with above-threshold ones (TorqueMax, Rüegg, HIIT, SIT); the smaller and bigger variants are useful when you swap one session of another training plan for one of these at a similar load.
 
-**Where the evidence ends.** The research backs particular workouts (Hebisz: HIIT and SIT; de Pablos: near-maximal efforts), each tested inside its own multi-week program. No study tested this site's arrangement. The build order comes from the coaches; the week counts have no source; after the build no source says what order to ride things in. Each workout keeps its own source label.
+**Where the evidence ends.** The research backs particular workouts, each tested inside its own multi-week program: Hebisz's HIIT and SIT, which the library uses, and de Pablos' near-maximal efforts, which it doesn't. No study tested this site's arrangement. The build order comes from the coaches; the week counts have no source; after the build no source says what order to ride things in. Each workout keeps its own source label.
 
 **Fitting it into ~10 hours/week (no source).** de Pablos' riders added two sessions to their usual training. At ~10 hours/week, swapping a torque session for one of your existing interval sessions is usually easier than adding one on top. Keep the long endurance ride and all other rides at normal cadence. All targets are %FTP, so they scale when your FTP changes.
 
@@ -261,7 +261,7 @@ After the build you choose:
 
 - **TE 4×8** at 95%, 60–70 rpm, 8 min easy spin: Housler's unscaled start (EVOQ, written).
 - **TE 3×15** at 90%, 50–60 rpm (the workout uses 55 rpm), 15 min easy spin: Housler's later step ("Eventually move to 50-60rpm, and extend out to 3 x 15m"), at the floor of his 90–105% range (no source picks the point). 45 min of work is above CTS's ~40 min for advanced riders, and its 15-min reps are longer than CTS's 5–10 min.
-- **Rüegg VO2max + sprint:** Noemi Rüegg's session, published by EF: 3 × 5 min at 50–60 rpm at "VO2 max pace" (EF: 106–120% FTP), 10 min easy between, with an optional 1-min max effort in a lighter gear at the end of each effort. The workout: 110% at 55 rpm (inside EF's ranges; no source picks the point), 3 efforts (EF's text says 3–5), shorter warm-up and cool-down than EF's 30 min each (scaled for Zwift).
+- **Rüegg VO2max + sprint:** Noemi Rüegg's session, published by EF: 3 × 5 min at 50–60 rpm at "VO2 max pace" (EF: 106–120% FTP), 10 min easy between, with an optional 1-min max effort in a lighter gear at the end of each effort. The workout: 110% at 55 rpm (inside EF's ranges; no source picks the point), 3 efforts (EF's text says 3–5), 50% FTP for EF's "easy pace" recoveries (no source), shorter warm-up and cool-down than EF's 30 min each (scaled for Zwift).
 - **HIIT 6×4:** the Hebisz weeks 5–8 volume, same intensity and recoveries as HIIT 4×4.
 - **SIT 2 sets / 3 sets:** the Hebisz SIT session at its weeks 1–4 (8 sprints) and weeks 5–8 (12 sprints) volumes, 50–60 rpm. The sprints have no power target (ERG switches off for them); you set the force. 90 s at ~65% between sprints; the 25-min break between sets is also at ~65% (no source: the paper says only "also at low intensity" and gives no reason for the length). No lead-in session exists in any source; the study riders did it from day one, after the preparation described above. The Rüegg sprint is in a light gear at free cadence, so it is not a lead-in to SIT.
 
@@ -384,7 +384,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 | The build order (moderate → threshold → above threshold) | Medium: Schep and EVOQ (written), Henderson for sustained efforts (podcast), CTS/Pulford (video) |
 | Two weeks per workout, and the move-on rule | Low: no source |
 | HIIT at ~120% FTP | Low: estimated from the paper's Table 2 (FTP ≈ VT2 assumed); the low end of the range with the riders' starting values, mid-range with their end-of-study values |
-| 1–2 sessions a week, not on consecutive days | Medium: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial |
+| 1–2 sessions a week, not on consecutive days | Medium for 1–2 a week: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders) |
 | About one session a month maintains the gains | Low-medium: EVOQ (written, about the race season); no trial |
 | What to ride after the build | None: no source says what to ride |
 | Applies to recreational riders (~10 h/week) | Unknown: Hebisz studied young competitive women; de Pablos, Nimmerichter and Kristoffersen trained men |

@@ -107,7 +107,7 @@ export default function SessionLog({ entries: sortedLog, setState }: Props) {
         <p className="m-0 px-4 py-2 border-b border-amber-300 bg-amber-50 text-sm text-amber-900">
           <span aria-hidden="true">▲ </span>
           {twoToday ? 'Two sessions logged today.' : 'Your last session was yesterday.'} Leave at least a full day
-          between high-torque sessions.
+          between high-torque sessions (CTS's advice for beginner and intermediate riders).
           <Cite sourceKey="ctsRutberg" />
         </p>
       )}

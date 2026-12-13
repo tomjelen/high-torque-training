@@ -69,8 +69,8 @@ After the second ride of each session, move on to the next session only if:
 
 Choose one (the sources are in the research document):
 
-- **Maintain:** about one torque session a month (EVOQ gives 1–2 a month in season).
-- **Keep going:** 1–2 sessions a week, **never on consecutive days** (CTS/Rutberg: separate them by at least a full day; Henderson: one, at most two, a week).
+- **Maintain:** about one torque session a month (EVOQ gives 1–2 a month in season; using that as the maintenance dose has no source).
+- **Keep going:** 1–2 sessions a week, **never on consecutive days** (no source; combining these: CTS/Rutberg says beginner and intermediate riders should separate them by at least a full day; Henderson: one, at most two, a week).
 
 **Free choice from the library.** No rotation, no "next session". A plain hint (no source): mix moderate sessions (Torque Endurance, Threshold) with above-threshold ones (TorqueMax, Rüegg, HIIT, SIT). The research backs particular workouts inside their own study programs; no study tested this site's arrangement, and no source says what order to ride things in after the build.
 
@@ -83,7 +83,7 @@ Choose one (the sources are in the research document):
 | [Torque Endurance 3×15](/workouts/High%20Torque%20-%20Library/TE_3x15_90pct.zwo) | 3×15 min @ 90% FTP, 15 min easy spin | 50–60 rpm | ~100 min | EVOQ / Housler; 90% is the floor of Housler's 90–105% (no source picks the point); rest = rep has no source for this session (Wakefield and CTS use it) |
 | [Threshold 5×5](/workouts/High%20Torque%20-%20Library/Threshold_5x5_95pct.zwo) | 5×5 min @ 95% FTP, 2:30 easy spin | 50–60 rpm | ~60 min | Henderson; 2:30 calculated from his half-time rule |
 | [TorqueMax](/workouts/High%20Torque%20-%20Library/TorqueMax_110pct.zwo) | 6×2.5 min @ 110% FTP, 4 min easy spin | 50–60 rpm | ~65 min | EVOQ (Bobo): 6×2–3 min @ 105–110%; no source picks 2.5 min or 110%, or gives the 4-min recovery |
-| [Rüegg VO2max + Sprint](/workouts/High%20Torque%20-%20Library/Ruegg_VO2max_Sprint.zwo) | 3×(5 min @ 110% FTP + 1 min max effort in a lighter gear), 10 min easy between | 50–60 rpm (sprint at free cadence) | ~70 min | EF Pro Cycling (Noemi Rüegg's session; progression advice: Peter Schep) (scaled: shorter warm-up and cool-down for Zwift) |
+| [Rüegg VO2max + Sprint](/workouts/High%20Torque%20-%20Library/Ruegg_VO2max_Sprint.zwo) | 3×(5 min @ 110% FTP + 1 min max effort in a lighter gear), 10 min easy between | 50–60 rpm (sprint at free cadence) | ~70 min | EF Pro Cycling (Noemi Rüegg's session; progression advice: Peter Schep); 110%, 55 rpm and 3 efforts sit inside EF's ranges (no source picks the point); the sprint is EF's optional variation; 50% recoveries have no source (EF: "easy pace") (scaled: shorter warm-up and cool-down for Zwift) |
 | [HIIT 4×4](/workouts/High%20Torque%20-%20Library/HIIT_4x4_120pct.zwo) | 4×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~70 min | Hebisz 2024; ~120% and ~65% are estimated from the paper |
 | [HIIT 6×4](/workouts/High%20Torque%20-%20Library/HIIT_6x4_120pct.zwo) | 6×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~95 min | Hebisz 2024 (weeks 5–8 volume); ~120% and ~65% are estimated from the paper |
 | [SIT (2 sets)](/workouts/High%20Torque%20-%20Library/SIT_2sets.zwo) | 2×(4×30 s max), 90 s @ ~65% between sprints, 25 min @ ~65% between sets | 50–60 rpm | ~75 min | Hebisz 2024 (weeks 1–4 volume); ~65% between sprints is estimated from the paper; using it for the set break too has no source |
