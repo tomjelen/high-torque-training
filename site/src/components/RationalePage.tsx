@@ -449,6 +449,12 @@ function renderBody(id: string) {
             So every session in the plan is at 80% FTP or above. Why not start with Zone 2 low-cadence riding? EVOQ
             and CTS both say to go harder than zone 2. No trial has tested where the floor lies.
           </p>
+          <p>
+            Wakefield, the source for adaptation weeks 1–2, puts his efforts "below thresholds", at "upper zone 2 into
+            middle zone 3" on his own zone model. Zone boundaries differ between models, so "zone 2" is not one number.
+            The plan's 80% FTP sits inside Henderson's and Schep's ranges; no source picks the exact point.
+            <Cite sourceKey="wakefieldTts465" />
+          </p>
         </>
       )
 

@@ -2,7 +2,7 @@
 
 ## Next (Tom, 2026-12-09)
 
-- [ ] Work through the external evidence review of the rationale (2026-12-13): `explorations/2026-12-13-rationale-evidence-review.md`. 25 items: 3 wrong (the Zone 2 torque argument no longer holds at 75% FTP; Hebisz between-group significance is per kg, not absolute; the protocol table's rest/long-ride days), 4 unsupported, 5 outdated (de Pablos 2026 protocol now known from the authors' review; new null results for moderate torque work; knee-load studies), 9 weak wording, 6 nits. Each item has line, source and a suggested fix. Tom decides item by item; research doc and rationale page change together.
+- [ ] Paywalled full texts (Tom: library login or email the authors), then upgrade the "abstract only" labels: de Pablos 2026 trial (confirms the protocols now taken from the authors' review), Whitty 2016 (its cadence, about 74 rpm or 50, decides whether it goes in), Barranco-Gil 2024 (basis for "not strength training"). Lower value: Barranco-Gil 2025, Bini & Hume 2013, Nimmerichter 2012. Drop PDFs in `explorations/2026-09-review-sources/`. Open items are in `explorations/2026-11-evidence.md`, "Still to verify".
 
 ## After the v2 release (released 2026-11-05)
 
