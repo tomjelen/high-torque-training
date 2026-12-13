@@ -113,6 +113,30 @@ export const SOURCES: Record<string, Source> = {
       'Pallarés JG, Barranco-Gil D, Rodríguez-Rielves V, de Pablos R, Buendía-Romero Á, Martínez-Cava A, Franco-López F, Sánchez-Redondo IR, Iriberri J, Revuelta C, Lillo-Bevia JR, Valenzuela PL, Lucia A, Hernández-Belmonte A, Alejo LB (2025). Cyclists do not need to incorporate off-bike resistance training to increase strength, muscle-tendon structure, and pedaling performance: Exploring a high-intensity on-bike method. Biol Sport 42(3):185–195. (full text, relevant sections)',
     url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12244400/',
   },
+  dePablos2026Review: {
+    key: 'dePablos2026Review',
+    category: 'research',
+    shortName: 'de Pablos 2026 (review)',
+    fullCitation:
+      'de Pablos R, Sánchez-Redondo IR, Alejo LB, Pallarés JG, Barranco-Gil D, Valenzuela PL (2026). Resistance Training for Cyclists: Scientific Evidence and Practical Recommendations. Scand J Med Sci Sports 36(10):e70377. PubMed 42828469. (full text, torque training section and Table 2)',
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13633594/',
+  },
+  dePablos2025: {
+    key: 'dePablos2025',
+    category: 'research',
+    shortName: 'de Pablos 2025 (conference abstract)',
+    fullCitation:
+      'de Pablos R, Pallarés JG, Alejo LB, Martínez-Cava A, Valenzuela PL, Sánchez-Redondo IR, Revuelta C, Lucía A, Barranco-Gil D (2025). Traditional Resistance Training versus Torque Training: A Randomized Controlled Trial. J Sci Cycling 14(2), article 7 (Science and Cycling conference, Lille 2025). (conference abstract, read in full)',
+    url: 'https://www.jsc-journal.com/index.php/JSC/article/download/1017/859/5648',
+  },
+  barrancoGil2025: {
+    key: 'barrancoGil2025',
+    category: 'research',
+    shortName: 'Barranco-Gil 2025',
+    fullCitation:
+      'Barranco-Gil D, Hernández-Belmonte A, Rodríguez-Rielves V, Iriberri J, Martínez-Cava A, Buendía-Romero Á, Alejo LB, Franco-López F, Sánchez-Redondo IR, de Pablos R, Lucia A, Valenzuela PL, Pallarés JG (2025). Off- and On-Bike Resistance Training in Cyclists: A Randomized Controlled Trial. Med Sci Sports Exerc 57(2):296–304. PubMed 39231694. (abstract only)',
+    url: 'https://pubmed.ncbi.nlm.nih.gov/39231694/',
+  },
   ef: {
     key: 'ef',
     category: 'pro-team',

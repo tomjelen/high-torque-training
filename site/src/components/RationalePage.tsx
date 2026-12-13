@@ -115,7 +115,7 @@ function renderBody(id: string) {
               <tr>
                 <td><strong>Research</strong></td>
                 <td>Peer-reviewed studies. Where only the abstract was read, I say "abstract only" and claim nothing beyond it.</td>
-                <td>Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Barranco-Gil 2024, Hansen &amp; Rønnestad 2017, Ahlquist 1992, Bini &amp; Hume 2013, Johnston 2017, Ebbecke 2026, Pallarés 2025</td>
+                <td>Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Barranco-Gil 2024, Hansen &amp; Rønnestad 2017, Ahlquist 1992, Bini &amp; Hume 2013, Johnston 2017, Ebbecke 2026, Pallarés 2025, Barranco-Gil 2025, de Pablos 2025 (conference abstract), de Pablos 2026 review</td>
               </tr>
               <tr>
                 <td><strong>Elite / pro-team coach</strong></td>
@@ -187,14 +187,17 @@ function renderBody(id: string) {
               <strong>High intensity at low cadence</strong> has one small positive trial (Hebisz 2024).
             </li>
             <li>
-              <strong>Near-maximal force efforts</strong> have one positive trial (de Pablos 2026, HIGH-Load), but the
-              difference between its high- and moderate-load groups was not statistically significant.
+              <strong>Near-maximal force efforts</strong> have two positive trials from one research group (Barranco-Gil
+              and Pallarés 2025, two papers on one trial; de Pablos 2026, HIGH-Load), but in de Pablos 2026 the
+              difference between the high- and low-load groups was not statistically significant. No library workout
+              uses this format.
             </li>
             <li>
               <strong>Moderate, threshold-level torque sessions</strong> have thin and mixed evidence: a small,
-              tentative positive result (Nimmerichter 2012), a null result at 40 rpm (Kristoffersen 2014), and de
-              Pablos' moderate group, which showed no significant change within the group but did beat the control
-              group on one measure.
+              tentative positive result (Nimmerichter 2012), a null result at 40 rpm (Kristoffersen 2014), de Pablos'
+              low-load group (5 × 4 min at about 80–85% FTP and 50 rpm), which showed no significant change within the
+              group but did beat the control group on one measure, and the same protocol in an earlier trial by that
+              group, which changed nothing (de Pablos 2025, conference abstract).
             </li>
             <li>
               Hebisz and de Pablos each tested their own multi-week arrangement.{' '}
@@ -204,7 +207,9 @@ function renderBody(id: string) {
           </ul>
           <p>
             The moderate sessions in the plan (adaptation, Torque Endurance, Threshold) are{' '}
-            <strong>coaching practice</strong>: preparation and muscular endurance. The study with the clearest result
+            <strong>coaching practice</strong>: preparation and muscular endurance. The tested session closest to
+            them, de Pablos' low-load intervals, did not improve anything within the group in either trial. The study
+            with the clearest result
             is about the above-threshold sessions.
           </p>
           <p>
@@ -360,9 +365,30 @@ function renderBody(id: string) {
             </li>
           </ul>
           <p>
-            The abstract gives no cadence, %FTP or rep count for either group, so I cannot say which of the plan's sessions
-            LOW-Load resembles. No library workout uses the near-maximal HIGH-Load format, so de Pablos is not
-            evidence for the SIT sessions.
+            <strong>The protocols</strong> come from the same authors' 2026 review (full text):
+            <Cite sourceKey="dePablos2026Review" />
+          </p>
+          <ul>
+              <li>
+                <strong>LOW-Load:</strong> 5 × 4 min at 70% of maximal aerobic power at 50 rpm. That is roughly 80–85%
+                FTP (estimated: in the group's 2025 trial, 70% of maximal aerobic power was 79–86% of the respiratory
+                compensation point, which is about VT2, taken here as FTP). It is close to the adaptation weeks 3–4
+                session (4 × 4 min at 80% FTP, 50–60 rpm). The review calls low-load torque work "representative of
+                traditional torque practices", with "limited or inconsistent effects".
+              </li>
+              <li>
+                <strong>HIGH-Load:</strong> 5 sets of 7 all-out pedal strokes on a 6% slope, in a gear heavy enough for
+                70% of maximum force (40–50 rpm). In the group's 2025 trial the same format was ridden seated from a
+                standstill.<Cite sourceKey="pallares2025" /> No library workout uses it, so de Pablos is not evidence
+                for the SIT sessions.
+              </li>
+          </ul>
+          <p>
+            <strong>An earlier trial by the same group</strong> (conference abstract, read in full): 27 well-trained
+            men, 10 weeks, 9 per group. The torque group did the same 5 × 4 min at 70% of maximal aerobic power and 50
+            rpm (2 min rest), twice a week: no significant change in any measure. A squat group (5 × 7 at 70% of the
+            one-rep maximum) improved maximal aerobic power by 5% and both ventilatory thresholds by 4%. It is not
+            known whether its riders overlap with the 2026 trial.<Cite sourceKey="dePablos2025" />
           </p>
 
           <h4>Nimmerichter 2012: a close cousin of Threshold 5×5</h4>
@@ -427,8 +453,19 @@ function renderBody(id: string) {
         <>
           <p>
             Torque intervals are not strength training. Even in "torque training", pedal force stays below about 54%
-            of the rider's maximum (abstract only, n = 11).<Cite sourceKey="barrancoGil2024" /> Henderson describes
-            long big-gear efforts as "truly a muscular endurance type of thing".<Cite sourceKey="henderson" />
+            of the rider's maximum (abstract only, n = 11).<Cite sourceKey="barrancoGil2024" /> Twelve weeks of
+            40-rpm intervals did not change leg strength (full text),<Cite sourceKey="kristoffersen2014" /> and the same
+            research group's 2026 review concludes that "traditional low-load torque approaches do not provide
+            sufficient mechanical overload for strength development" (full text).<Cite sourceKey="dePablos2026Review" />{' '}
+            Henderson describes long big-gear efforts as "truly a muscular endurance type of thing".
+            <Cite sourceKey="henderson" />
+          </p>
+          <p>
+            The exception is near-maximal efforts. In one trial, 5 sets of 7 all-out seated pedal strokes at 40–50
+            rpm, twice a week for 10 weeks, matched full squats at the same relative load for strength, Wingate sprint
+            power and thigh-muscle size (Barranco-Gil 2025, abstract only; Pallarés 2025, full text; two papers from
+            the same trial).<Cite sourceKey="barrancoGil2025" />
+            <Cite sourceKey="pallares2025" /> No library workout is like that.
           </p>
           <p>The coaches pair torque work with lifting, in different ways:</p>
           <ul>
@@ -482,7 +519,7 @@ function renderBody(id: string) {
                   injury (full text).<Cite sourceKey="johnston2017" />
                 </li>
                 <li>
-                  In one 10-week trial of near-maximal seated efforts (7 all-out strokes from a standstill, about 43 rpm),
+                  In one 10-week trial of near-maximal seated efforts (7 all-out strokes from a standstill, 40–50 rpm),
                   no injuries were recorded in well-trained men (full text).<Cite sourceKey="pallares2025" /> No library
                   workout uses that format, and riders with knee history weren't studied.
                 </li>
@@ -956,16 +993,16 @@ const CONFIDENCE_ROWS: [string, string][] = [
     'Low-medium: one small study of 24 young women; intervals ridden outdoors uphill; every hard session at low cadence; no other trial of this format',
   ],
   [
-    'The best evidence is for high intensity at low cadence',
-    'Medium: Hebisz positive; de Pablos HIGH-Load positive but not significantly better than LOW-Load; Nimmerichter small positive at threshold',
+    'The best evidence is for hard efforts at low cadence (high power or near-maximal force)',
+    'Low-medium: Hebisz 2024 for high power (one study); de Pablos 2026 HIGH-Load and Barranco-Gil/Pallarés 2025 for near-maximal force (one research group; HIGH vs LOW not significant)',
   ],
   [
     'Moderate, threshold-level torque sessions help',
-    'Low: thin and mixed (Nimmerichter 2012 small positive; Kristoffersen 2014 null at 40 rpm; de Pablos LOW-Load no significant within-group change but beat control on Wingate mean power)',
+    'Low: thin and mixed (Nimmerichter 2012 small positive; Kristoffersen 2014 null at 40 rpm; de Pablos 2026 LOW-Load no significant within-group change but beat control on Wingate mean power; de Pablos 2025 null, conference abstract)',
   ],
   [
     'Adding torque sessions to normal training helps',
-    'Low-medium: de Pablos 2026 tested exactly this (2 a week added, abstract only)',
+    'Low-medium for near-maximal efforts (de Pablos 2026 HIGH-Load, abstract only; Barranco-Gil/Pallarés 2025); Low for moderate torque intervals (de Pablos 2026 LOW-Load beat control on one measure; de Pablos 2025 null). All these trials added 2 sessions a week, not 1',
   ],
   [
     'Zone 2 low-cadence work is too easy to count',
@@ -973,7 +1010,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'Torque intervals are not strength training',
-    'Medium: Barranco-Gil 2024 (abstract only, n = 11)',
+    'Medium: Barranco-Gil 2024 (pedal force, abstract only, n = 11), Kristoffersen 2014 (no strength change) and the de Pablos 2026 review agree; near-maximal on-bike efforts are the exception (Barranco-Gil/Pallarés 2025)',
   ],
   [
     'Knee load per pedal stroke rises with torque, so at low cadence',
