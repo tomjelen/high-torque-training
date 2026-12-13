@@ -95,7 +95,13 @@ export default function NextSession({ step, week, nextLabel, stepEnds, onDone, o
         </div>
       )}
 
-      {/* Phones: the rules and Done first, the interval table after them. */}
+      {/* Before you ride: the knee rules, full width under the chart so the
+          line reads without wrapping (Tom, 2026-12-13). */}
+      <div className="px-4 py-2 border-b border-neutral-200">
+        <KneeRules />
+      </div>
+
+      {/* Phones: Done first, the interval table after it. */}
       <div className="flex flex-col lg:grid lg:grid-cols-2">
         <div className="order-2 lg:order-none px-4 py-3 border-t border-neutral-200 lg:border-t-0 lg:border-r">
           <h3 className="m-0 mb-1 text-sm font-medium text-neutral-700">Intervals</h3>
@@ -125,9 +131,6 @@ export default function NextSession({ step, week, nextLabel, stepEnds, onDone, o
               </Link>
             </p>
           </div>
-
-          {/* Before you ride: the knee rules, right where you act. */}
-          <KneeRules />
 
           <p className="m-0 text-neutral-700">
             {stepEnds
