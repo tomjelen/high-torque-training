@@ -20,7 +20,7 @@
             <textevent timeoffset="5" duration="15" message="Warm up at your normal cadence. No low cadence until the first interval." />
             <textevent timeoffset="30" duration="30" message="This session comes from coach Brendan Housler at EVOQ: 'Eventually move to 50-60rpm, and extend out to 3 x 15m.'" />
             <textevent timeoffset="75" duration="20" message="All the research behind this program: high-torque.jelen.dk" />
-            <textevent timeoffset="120" duration="25" message="Today: 90% FTP, the bottom of Housler's range. These are long reps." />
+            <textevent timeoffset="120" duration="30" message="Housler: 'Aim for 90-105% FTP, but the goal is to really focus on cadence.' Today: 90%, the bottom of his range. These are long reps." />
             <textevent timeoffset="240" duration="30" message="45 minutes of work in total. That's more than the coaches at CTS give even advanced riders (~40 min). A big session." />
             <textevent timeoffset="360" duration="25" message="Recovery is as long as the rep: 15 minutes. Coach John Wakefield and CTS's Jim Rutberg rest the same way." />
             <textevent timeoffset="480" duration="30" message="Stay seated for every interval. Coach Neal Henderson's reason: seated riding puts less compression on your joints." />

@@ -12,7 +12,7 @@ All low-cadence intervals are **seated**. If your knees ache during an interval,
 
 An 8-week build, with a 4-week adaptation before it if you are new to torque work. If you already ride seated low-cadence intervals and your knees are fine with them, you can start at the build (no source; see the research document's "Who rides it"). Week numbers restart at 1 in each part.
 
-**One torque session a week.** All other rides at normal cadence. Each session is ridden in two consecutive weeks. Progress counts sessions done, not calendar weeks. The two-weeks-per-session arrangement has no source; the order comes from the coaches (Schep, EVOQ, Henderson for sustained efforts, CTS).
+**One torque session a week.** All other rides at normal cadence. Each session is ridden in two consecutive weeks. Progress counts sessions done, not calendar weeks. The two-weeks-per-session arrangement has no source; the order comes from the coaches (Schep, EVOQ, Henderson for tempo before threshold, CTS).
 
 ### Adaptation (4 weeks)
 

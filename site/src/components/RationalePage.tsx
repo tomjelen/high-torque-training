@@ -479,7 +479,7 @@ function renderBody(id: string) {
               the gym". EVOQ suggests lifting in the morning and doing torque intervals later the same day, and calls the reasoning behind it "totally theoretical".<Cite sourceKey="evoq" />
             </li>
             <li>
-              <strong>CTS (Pulford, video):</strong> heavy lifting is the focus in base; low-cadence torque intervals start in the build to "transfer" that strength to the bike, and from the first peak into the race season he keeps strength work in the gym at a lower load. Unlike EVOQ, he doesn't put the bulk of torque work in base.
+              <strong>CTS (Pulford, video):</strong> heavy lifting is the focus in base; low-cadence torque intervals start in the build to "transfer" that strength to the bike, and from the first peak into the race season he keeps strength work in the gym at a lower load. Unlike EVOQ, he starts the on-bike low-cadence intervals in the build, not in base.
               <Cite sourceKey="ctsPulford" />
             </li>
             <li>
@@ -714,8 +714,7 @@ function renderBody(id: string) {
               <Cite sourceKey="housler" />
             </li>
             <li>
-              <strong>Henderson:</strong> tempo → threshold → VO2max power,{' '}
-              <strong>for the longer efforts (tempo, threshold), then short VO2-power efforts</strong>. In his ~6-week progression he puts short seated and standing big-gear starts{' '}
+              <strong>Henderson:</strong> tempo → threshold → <strong>short efforts at VO2max power</strong>. In his ~6-week progression he puts short seated and standing big-gear starts{' '}
               <strong>first</strong>, so he is not a source for "maximal efforts last".<Cite sourceKey="henderson" />
             </li>
             <li>
@@ -741,7 +740,7 @@ function renderBody(id: string) {
             <li>You weren't wrecked the next day.</li>
           </ol>
           <p>
-            Any "no" → repeat last week's session. No source gives the rule. The nearest sources are Peter Schep's "If those go well, move on" (EF, written), the Roadman Cycling Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; host
+            Any "no" → repeat last week's session. No source gives the rule. The nearest sources are Peter Schep's "If those go well, move on" (EF, written),<Cite sourceKey="ef" /> the Roadman Cycling Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; host
             Anthony Walsh)<Cite sourceKey="roadman" /> and Henderson's "if it hurts, stop doing
             it".<Cite sourceKey="henderson" />
           </p>
@@ -831,7 +830,7 @@ function renderBody(id: string) {
               <Cite sourceKey="ctsRutberg" />
             </li>
             <li>
-              <strong>Wakefield (written):</strong> a 3-week Phase 1. On the podcast he still prescribes some low-cadence work for his pros into the spring classics.<Cite sourceKey="wakefieldS2S" />
+              <strong>Wakefield (written):</strong> a 3-week Phase 1.<Cite sourceKey="wakefieldS2S" /> On the podcast he still prescribes some low-cadence work for his pros into the spring classics.<Cite sourceKey="wakefieldTts465" />
             </li>
             <li>
               <strong>EVOQ (written):</strong> year-round, with the bulk in base and 1–2 sessions a month in season.
@@ -895,12 +894,6 @@ function renderBody(id: string) {
             <li>
               <strong>R. Hebisz and P. Hebisz</strong>: authors of the 2024 PLoS ONE study behind the HIIT and SIT
               sessions.<Cite sourceKey="hebisz2024" />
-            </li>
-            <li>
-              <strong>R. de Pablos, P.L. Valenzuela, A. Martínez-Cava, L.B. Alejo, C. Revuelta, I.R.
-              Sánchez-Redondo, D. Barranco-Gil and J.G. Pallarés</strong>: authors of the 2026 trial that added torque
-              sessions to riders' usual training. No workout here uses their formats; their results are evidence on this
-              page, not the source of a session.<Cite sourceKey="dePablos2026" />
             </li>
           </ul>
           <h4>Elite / pro-team</h4>
@@ -1012,7 +1005,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'Knee load per pedal stroke rises with torque, so at low cadence',
-    'Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm and above ~42 Nm is an extrapolation (no source); load per hour did not rise at low cadence; no study links cadence to knee injury; Hebisz 2024 did not monitor injuries',
+    "Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm (and above Ebbecke's ~42 Nm) is an extrapolation (no source); load per hour did not rise at low cadence; no study links cadence to knee injury; Hebisz 2024 did not monitor injuries",
   ],
   [
     'Seated only',
@@ -1028,7 +1021,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'The build order (moderate → threshold → above threshold)',
-    'Medium: Schep and EVOQ (written), Henderson for sustained efforts (podcast), CTS/Pulford (video)',
+    'Medium: Schep and EVOQ (written), Henderson for tempo before threshold (podcast), CTS/Pulford (video)',
   ],
   [
     'Two weeks per workout, and the move-on rule',

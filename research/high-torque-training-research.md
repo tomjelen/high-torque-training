@@ -149,7 +149,7 @@ The exception is near-maximal efforts. In one trial, 5 sets of 7 all-out seated 
 The coaches pair torque work with lifting, in different ways:
 
 - **EVOQ (written):** the bulk of torque work in base season "when you are also lifting in the gym". EVOQ suggests lifting in the morning and doing torque intervals later the same day, and calls the reasoning behind it "totally theoretical".
-- **CTS (Pulford, video):** heavy lifting is the focus in base; low-cadence torque intervals start in the build to "transfer" that strength to the bike, and from the first peak into the race season he keeps strength work in the gym at a lower load. Unlike EVOQ, he doesn't put the bulk of torque work in base.
+- **CTS (Pulford, video):** heavy lifting is the focus in base; low-cadence torque intervals start in the build to "transfer" that strength to the bike, and from the first peak into the race season he keeps strength work in the gym at a lower load. Unlike EVOQ, he starts the on-bike low-cadence intervals in the build, not in base.
 - **EF (written):** Noemi Rüegg does gym work (squats, box jumps) in winter and torque work on the bike in season.
 - **Henderson:** "a firm believer in an appropriate strength and conditioning program"; "if you haven't done the gym work, well, this might be too much for you".
 
@@ -220,7 +220,7 @@ This is the main practical concern.
 - **Peter Schep (EF, written):** start at 60 rpm and 80–85% FTP; "If those go well, move on to threshold sessions and then go above threshold". The clearest written support for moderate → threshold → above threshold.
 - **EVOQ (Bobo, written):** do the lower-intensity torque intervals before TorqueMax. **EVOQ podcast:** if you're new, start with torque endurance, then add TorqueMax a little at a time.
 - **Housler (written):** the Torque Endurance ladder starts at 4 × 8.
-- **Henderson:** tempo → threshold → VO2max power, **for the longer efforts (tempo, threshold), then short VO2-power efforts**. In his ~6-week progression he puts short seated and standing big-gear starts **first**, so he is not a source for "maximal efforts last".
+- **Henderson:** tempo → threshold → **short efforts at VO2max power**. In his ~6-week progression he puts short seated and standing big-gear starts **first**, so he is not a source for "maximal efforts last".
 - **CTS (Pulford, video):** low-cadence zone 3–4 work first, then high-force zone 5–6 work later in the build.
 - **Hebisz 2024:** 4 HIIT reps before 6; 8 sprints before 12.
 
@@ -271,7 +271,7 @@ The coach sources run torque work for a few weeks at a time or with a seasonal e
 
 - **CTS (Pulford, video):** "Everything has a season including torque training": heavy lifting in base, low-cadence zone 3–4 work for a few weeks in the build, then, "if you or your coach have determined that you need more high force work", at least two weeks of zone 5–6 low-cadence work. He counts "trying to do torque work all year round" among the mistakes he sees; EVOQ (below) keeps 1–2 sessions a month in season, and the "Maintain" option after the build follows EVOQ.
 - **CTS (Rutberg, written):** "a two to three-week block" of these intervals.
-- **Wakefield (written):** a 3-week Phase 1. On the podcast he still prescribes some low-cadence work for his pros into the spring classics.
+- **Wakefield (written):** a 3-week Phase 1. On the podcast (That Triathlon Show #465) he still prescribes some low-cadence work for his pros into the spring classics.
 - **EVOQ (written):** year-round, with the bulk in base and 1–2 sessions a month in season.
 
 Taking a break from torque work, and coming back later, fits these sources (no source says so directly). This site doesn't say when your season starts. The plan and the tracker work the same whenever you begin.
@@ -377,11 +377,11 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 | Adding torque sessions to normal training helps | Low-medium for near-maximal efforts (de Pablos 2026 HIGH-Load, abstract only; Barranco-Gil/Pallarés 2025); Low for moderate torque intervals (de Pablos 2026 LOW-Load beat control on one measure; de Pablos 2025 null). All these trials added 2 sessions a week, not 1 |
 | Zone 2 low-cadence work is too easy to count | Medium: EVOQ (written, "probably"), CTS (Pulford, video); no trial. Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones |
 | Torque intervals are not strength training | Medium: Barranco-Gil 2024 (pedal force, abstract only, n = 11), Kristoffersen 2014 (no strength change) and the de Pablos 2026 review agree; near-maximal on-bike efforts are the exception (Barranco-Gil/Pallarés 2025) |
-| Knee load per pedal stroke rises with torque, so at low cadence | Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm and above ~42 Nm is an extrapolation (no source); load per hour did not rise at low cadence; no study links cadence to knee injury; Hebisz 2024 did not monitor injuries |
+| Knee load per pedal stroke rises with torque, so at low cadence | Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm (and above Ebbecke's ~42 Nm) is an extrapolation (no source); load per hour did not rise at low cadence; no study links cadence to knee injury; Hebisz 2024 did not monitor injuries |
 | Seated only | Low-medium: Henderson (podcast): joint compression is "a little bit less" seated; making it a rule for every interval has no source |
 | The 4-week adaptation is enough | Low: no source; an arrangement of coach sessions (Wakefield, Henderson, Schep) |
 | Riders used to torque work can start at the build | Low: no source (the coaches' entry sessions are for riders new to torque work; none says who can skip one) |
-| The build order (moderate → threshold → above threshold) | Medium: Schep and EVOQ (written), Henderson for sustained efforts (podcast), CTS/Pulford (video) |
+| The build order (moderate → threshold → above threshold) | Medium: Schep and EVOQ (written), Henderson for tempo before threshold (podcast), CTS/Pulford (video) |
 | Two weeks per workout, and the move-on rule | Low: no source |
 | HIIT at ~120% FTP | Low: estimated from the paper's Table 2 (FTP ≈ VT2 assumed); the low end of the range with the riders' starting values, mid-range with their end-of-study values |
 | 1–2 sessions a week, not on consecutive days | Medium for 1–2 a week: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders) |
