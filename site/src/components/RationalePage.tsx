@@ -140,10 +140,10 @@ function renderBody(id: string) {
           </table>
           </div>
           <p>
-            Anything labelled <strong>mine</strong> (my choice, my estimate, my reading, my arithmetic) is my own
-            call, not taken from a study or coach. I'm a cyclist, not a coach (see <Link to="/about">About</Link>):
-            these fill gaps where no source gives an answer. They may rest on sourced inputs, but the result is
-            mine.
+            Where no study or coach gives an answer, the text says <strong>no source</strong> and how the gap was
+            filled, usually with a sensible value inside what the sources do give. Numbers worked out from other numbers
+            are marked <strong>calculated</strong>, and values worked out from a paper's data{' '}
+            <strong>estimated</strong>. I'm a cyclist, not a coach (see <Link to="/about">About</Link>).
           </p>
         </>
       )
@@ -154,13 +154,11 @@ function renderBody(id: string) {
           <p>
             Most cyclists pedal at 80–100 rpm. Dropping to 50–70 rpm at the same power means each pedal stroke has to
             carry more force. That is what "high torque" means. Torque in newton-metres (Nm) is power × 60 ÷ (2π ×
-            cadence): 300 W at 60 rpm is about 48 Nm. At the same power, 60 rpm is 1.5 times the force per stroke of
-            90 rpm (my arithmetic). The formula is standard physics, also written out by John Wakefield.
+            cadence): 300 W at 60 rpm is about 48 Nm. At the same power, 60 rpm is 1.5 times the force per stroke of 90 rpm. The formula is standard physics, also written out by John Wakefield.
             <Cite sourceKey="wakefieldS2S" />
           </p>
           <p>
-            Torque figures on this page assume a 250 W FTP and the middle of the cadence range. They scale in
-            proportion to your FTP (mine).
+            Torque figures on this page assume a 250 W FTP and the middle of the cadence range.
           </p>
           <p>
             <strong>Fibre recruitment (indirect evidence).</strong> In eight men riding 30 min at ~85% of aerobic
@@ -182,7 +180,7 @@ function renderBody(id: string) {
     case 'evidence':
       return (
         <>
-          <p>The honest summary (my wording on the studies below):</p>
+          <p>The honest summary (no source: a summary of the studies below):</p>
           <ul>
             <li>
               <strong>High intensity at low cadence</strong> has one small positive trial (Hebisz 2024).
@@ -316,19 +314,19 @@ function renderBody(id: string) {
             The paper gives no reason for the 25-minute break between SIT sets.
           </p>
 
-          <p><strong>Translating the study's intensity to %FTP (mine).</strong></p>
+          <p><strong>Translating the study's intensity to %FTP (estimated).</strong></p>
           <p>
             The study gives HIIT as 90–100% of Pmax, where Pmax came from a test with 3-minute steps rising by 40 W
             (which gives a lower "max" than a 1-minute ramp test). It gives no FTP. From the study's own baseline
             values (Table 2: low-cadence group Pmax 268.8 W, VT2 197.7 W, VT1 129.0 W; free-cadence group 259.8,
             195.7, 128.4 W), 90–100% of Pmax is 1.19–1.36 × VT2. Taking FTP ≈ VT2 (the second ventilatory threshold,
-            close to FTP), that is <strong>~120–136% FTP</strong>. My HIIT files use ~120%, the bottom of that range.
-            In my judgement FTP is usually at or a little below VT2, so the estimate errs on the easy side.{' '}
-            <strong>This is my estimate and the most uncertain number in the library.</strong>
+            close to FTP), that is <strong>~120–136% FTP</strong>. The HIIT files use ~120%, the bottom of that range.
+            FTP is usually at or a little below VT2 (no source), so the estimate errs on the easy side.{' '}
+            <strong>No source gives this number: it is estimated, and the most uncertain number in the library.</strong>
           </p>
           <p>
             The same arithmetic puts "similar to VT1" at about 65% FTP (VT1/VT2 = 0.65), so the in-session recoveries
-            in HIIT and SIT are ~65% FTP (mine). The study's separate active-rest days were lower, at about 52% FTP by
+            in HIIT and SIT are ~65% FTP (estimated). The study's separate active-rest days were lower, at about 52% FTP by
             the same arithmetic.
           </p>
 
@@ -369,7 +367,7 @@ function renderBody(id: string) {
             60-rpm group gained 4.4% uphill and 1.5% on the flat; the 100-rpm group −1.3% uphill and +2.6% on the
             flat; control +4.0% uphill and −3.5% on the flat. Only the 60-rpm group improved on both, but control
             gained almost as much uphill, and on the flat the 100-rpm group gained more. The authors say the higher
-            forces "are potentially beneficial". My reading: <strong>a small trial with a tentative positive
+            forces "are potentially beneficial". In short (no source; a summary): <strong>a small trial with a tentative positive
             result.</strong>
             <Cite sourceKey="nimmerichter2012" />
           </p>
@@ -411,8 +409,7 @@ function renderBody(id: string) {
           </ul>
           <p>
             So every session in the plan is at 80% FTP or above. Why not start with Zone 2 low-cadence riding? It puts
-            less force on the pedals than ordinary riding at FTP and 90 rpm (about 23–25 Nm vs 26.5 Nm, my
-            arithmetic), and EVOQ and CTS both say to go harder than zone 2.
+            less force on the pedals than ordinary riding at FTP and 90 rpm (about 23–25 Nm vs 26.5 Nm, calculated), and EVOQ and CTS both say to go harder than zone 2.
           </p>
         </>
       )
@@ -460,15 +457,14 @@ function renderBody(id: string) {
               <strong>What the research shows.</strong> At second-threshold power, 90 rpm gave a 29% smaller kneecap
               (patellofemoral) compressive force than 70 rpm in 12 competitive cyclists; the main knee-joint forces
               were "not largely affected" (abstract only).<Cite sourceKey="bini2013" /> They tested 70 vs 90 rpm only;
-              applying it to 50–60 rpm is my extrapolation. A review of knee biomechanics in cycling notes that
+              applying it to 50–60 rpm is an extrapolation (no source). A review of knee biomechanics in cycling notes that
               "increasing knee flexion angle can increase forces impacting the knee" and that cadence and workload
               affect the loads around the knee (full text; the reviewed studies were small and of low to moderate
               quality).<Cite sourceKey="johnston2017" />
             </li>
             <li>
               <strong>Who should avoid it.</strong> EVOQ: riders with a history of overuse injuries, particularly knee
-              pain, should avoid low-cadence training (written).<Cite sourceKey="evoq" /> I read that as including
-              patellar tendinopathy and patellofemoral pain (mine; check with a professional).
+              pain, should avoid low-cadence training (written).<Cite sourceKey="evoq" /> That would include patellar tendinopathy and patellofemoral pain (no source; check with a professional).
             </li>
             <li>
               <strong>Henderson:</strong> "And if it hurts, stop doing it." Riders with
@@ -480,12 +476,10 @@ function renderBody(id: string) {
           <h4>Knee rules</h4>
           <ol>
             <li>
-              <strong>All low-cadence intervals are seated.</strong> Henderson's reason is less joint compression. My
-              added reason: standing lets body weight push the pedal down, which bypasses
-              the muscular effort the session is for (mine).
+              <strong>All low-cadence intervals are seated.</strong> Henderson's reason is less joint compression. A second reason (no source): standing lets body weight push the pedal down, which bypasses the muscular effort the session is for.
             </li>
             <li>
-              <strong>Warm up at normal cadence</strong> for about 15 minutes first (every file does this; mine).
+              <strong>Warm up at normal cadence</strong> for about 15 minutes first (every file does this).
             </li>
             <li>
               <strong>If your knees ache during an interval, stop the interval.</strong> Don't push through
@@ -493,14 +487,14 @@ function renderBody(id: string) {
             </li>
             <li>
               <strong>Knee pain after a session → repeat last week's session</strong> instead of moving on. If it
-              keeps coming back, stop torque work and see a professional (mine).
+              keeps coming back, stop torque work and see a professional.
             </li>
             <li>
-              <strong>Not below 50 rpm.</strong> No session in the library goes below 50 (mine). Henderson suggests
+              <strong>Not below 50 rpm.</strong> No session in the library goes below 50. Henderson suggests
               riders with limitations go nearer 70 rpm.
             </li>
             <li>
-              <strong>Not on consecutive days</strong> (mine, anchored on CTS/Rutberg: beginner and intermediate riders separate muscle-tension workouts by at least a full day). See "After the build".
+              <strong>Not on consecutive days</strong> (no source as a rule for everyone; anchored on CTS/Rutberg: beginner and intermediate riders separate muscle-tension workouts by at least a full day). See "After the build".
             </li>
           </ol>
         </>
@@ -512,7 +506,7 @@ function renderBody(id: string) {
           <p>
             <strong>One torque session a week.</strong> All other rides at normal cadence. Each session is ridden twice
             (two weeks), then you move on if the move-on rule says yes. Progress counts sessions done, not calendar
-            weeks. <strong>The arrangement (an 8-week build, a 4-week adaptation before it for riders new to torque work, in two-week blocks, one session a week) is mine.</strong> Week numbers restart at 1 in each plan. The order
+            weeks. <strong>The arrangement (an 8-week build, a 4-week adaptation before it for riders new to torque work, in two-week blocks, one session a week) has no source.</strong> Week numbers restart at 1 in each plan. The order
             comes from the coaches (see "Why this order").
           </p>
           <div className="table-scroll" role="region" aria-label="The plan: adaptation and build" tabIndex={0}>
@@ -524,48 +518,48 @@ function renderBody(id: string) {
               <tr>
                 <td>Adaptation 1–2</td>
                 <td>4 × 4 min @ 80% FTP (inside the coaches' 80–85%), 60–65 rpm, 4 min easy spin</td>
-                <td>Wakefield (cadence, 4 × 4, rest = rep: recovery as long as the interval); 80% my pick inside Henderson's 75–85% and Schep's 80–85%</td>
-                <td>Composite, mine.</td>
+                <td>Wakefield (cadence, 4 × 4, rest = rep: recovery as long as the interval); 80% inside Henderson's 75–85% and Schep's 80–85% (no source picks the point)</td>
+                <td>Composite; the combination has no source.</td>
               </tr>
               <tr>
                 <td>Adaptation 3–4</td>
                 <td>4 × 4 min @ 80% FTP (inside the coaches' 80–85%), 50–60 rpm, 4 min easy spin</td>
                 <td>Henderson (cadence, 75–85%); Schep (80–85%, ~15 min of work); Wakefield (4 × 4, rest = rep)</td>
                 <td>
-                  Composite, mine. 16 min of work is a little under Henderson's "20 or so".
+                  Composite; the combination has no source. 16 min of work is a little under Henderson's "20 or so".
                 </td>
               </tr>
               <tr>
                 <td>Build 1–2</td>
                 <td>Torque Endurance 3 × 8 min @ 95% FTP, 60–70 rpm, 8 min easy spin</td>
-                <td>EVOQ / Housler (scaled: 3 reps instead of 4); rest = rep is my choice, as Wakefield and CTS (Rutberg) use</td>
-                <td>Housler written. Scaling and recovery mine.</td>
+                <td>EVOQ / Housler (scaled: 3 reps instead of 4); rest = rep has no source for this session; Wakefield and CTS (Rutberg) use it</td>
+                <td>Housler written. Scaling and recovery: no source.</td>
               </tr>
               <tr>
                 <td>Build 3–4</td>
                 <td>Threshold 5 × 5 min @ 95% FTP, 50–60 rpm, 2:30 easy spin</td>
                 <td>Henderson (5 × 5 @ 95%, 50–60 rpm); 2:30 is Henderson's half-time rule (recover for half the interval time), applied by me</td>
-                <td>Derivation mine.</td>
+                <td>Derived (no source).</td>
               </tr>
               <tr>
                 <td>Build 5–6</td>
                 <td>TorqueMax 6 × 2.5 min @ 110% FTP, 50–60 rpm, 4 min easy spin</td>
                 <td>EVOQ (Bobo): 2–3 min at 105–110%, 50–60 rpm, start with 6 reps</td>
-                <td>Written. 2.5 min and 110% are my picks inside the range; the 4-min recovery is mine.</td>
+                <td>Written. 2.5 min and 110% are picks inside the range (no source picks the point); the 4-min recovery has no source.</td>
               </tr>
               <tr>
                 <td>Build 7–8</td>
                 <td>HIIT 4 × 4 min @ ~120% FTP, 60–70 rpm, 8 min at ~65%</td>
                 <td>Hebisz 2024 (4 × 4, 60–70 rpm, 8-min active rest at ~VT1)</td>
-                <td>Research. ~120% and ~65% are my estimates from the paper.</td>
+                <td>Research. ~120% and ~65% are estimated from the paper (no source gives them).</td>
               </tr>
             </tbody>
           </table>
           </div>
           <p>
             <strong>Recovery power.</strong> In adaptation, Torque Endurance, Threshold and TorqueMax, the recoveries
-            are easy spin at 50% FTP. No source gives an easy-recovery %FTP for these sessions; it is mine. HIIT and
-            SIT recoveries follow the study (~65% FTP, my estimate of "similar to VT1").
+            are easy spin at 50% FTP. No source gives an easy-recovery %FTP for these sessions. HIIT and
+            SIT recoveries follow the study (~65% FTP, estimated from "similar to VT1").
           </p>
 
           <h4>Adaptation (4 weeks)</h4>
@@ -574,17 +568,16 @@ function renderBody(id: string) {
             below-threshold effort before the build sessions.
           </p>
           <p>
-            <strong>Who rides it (mine).</strong> Riders new to torque work. The coaches' entry sessions are for them:
+            <strong>Who rides it (no source).</strong> Riders new to torque work. The coaches' entry sessions are for them:
             Wakefield's riders "new to torque work", Henderson's efforts for riders just starting, Schep's "Begin
             with". If you already ride seated low-cadence intervals and your knees are fine with them, you can start at
-            the build. No source says who can skip an entry phase; where I draw that line is mine.
+            the build. No source says who can skip an entry phase.
           </p>
           <ul>
             <li>
               <strong>Weeks 1–2</strong> rest on John Wakefield (That Triathlon Show #465): riders
               new to torque work start "at 60–65 rpm", do "four repetitions of four minutes each" the first time, take
-              "equal rest", and stay "below threshold".<Cite sourceKey="wakefieldTts465" /> Wakefield gives no %FTP. 80% is
-              my pick inside Henderson's 75–85% and Schep's 80–85%. Peter Schep's written entry session ("Begin with
+              "equal rest", and stay "below threshold".<Cite sourceKey="wakefieldTts465" /> Wakefield gives no %FTP. 80% sits inside Henderson's 75–85% and Schep's 80–85%; no source picks the point. Peter Schep's written entry session ("Begin with
               strength training sessions at 60 rpms at 80 to 85% of your FTP for 15 minutes") is almost the same
               session: the strongest single anchor for weeks 1–2.<Cite sourceKey="ef" />
             </li>
@@ -601,11 +594,11 @@ function renderBody(id: string) {
             </li>
             <li>
               <strong>How it should feel:</strong> controlled, steady, below your threshold. Heavy legs are normal.
-              Wakefield rates his written session 7/10, so it isn't meant to feel easy (my wording, based on his inputs).
+              Wakefield rates his written session 7/10, so it isn't meant to feel easy (no source; based on his inputs).
             </li>
             <li>
               Peak torque: 30.6 Nm in weeks 1–2 (80% at 62.5 rpm), 34.7 Nm in weeks 3–4 (80% at 55 rpm; 40.6 Nm at
-              85% and 50 rpm). My arithmetic, at 250 W FTP.
+              85% and 50 rpm). Calculated at 250 W FTP.
             </li>
           </ul>
 
@@ -636,11 +629,11 @@ function renderBody(id: string) {
               increased risk of injury with these intervals", so do the lower-intensity torque intervals first.
               TorqueMax is EVOQ's extension of the Hebisz study to a new format; <strong>no study has tested
               it.</strong> "TorqueMax" is EVOQ's term ("we have dubbed"). The workout: 6 × 2.5 min at 110% (the top of
-              EVOQ's range), 55 rpm, 4 min recovery (mine). Peak torque ~48 Nm.<Cite sourceKey="evoq" />
+              EVOQ's range), 55 rpm, 4 min recovery (no source). Peak torque ~48 Nm.<Cite sourceKey="evoq" />
             </li>
             <li>
               <strong>Build weeks 7–8, HIIT 4 × 4.</strong> The Hebisz HIIT session at its weeks 1–4 volume: 4 × 4 min at
-              60–70 rpm, 8 min active rest. At ~120% FTP (my estimate, see above) it is much harder on the lungs.
+              60–70 rpm, 8 min active rest. At ~120% FTP (estimated, see above) it is much harder on the lungs.
               Peak torque depends on cadence: ~41–48 Nm at 70–60 rpm (~44 Nm at 65 rpm). Ridden indoors at a %FTP
               target, not outdoors uphill as in the study.<Cite sourceKey="hebisz2024" />
             </li>
@@ -675,14 +668,14 @@ function renderBody(id: string) {
               <strong>Hebisz 2024:</strong> 4 HIIT reps before 6; 8 sprints before 12.<Cite sourceKey="hebisz2024" />
             </li>
           </ul>
-          <p>The two-weeks-per-session arrangement and the week counts are mine.</p>
+          <p>The two-weeks-per-session arrangement and the week counts have no source.</p>
           <p>
-            <strong>How the load steps up</strong> (my arithmetic, 250 W FTP): peak torque per stroke goes 30.6 → 34.7
-            → 34.9 → 41.2 → 47.7 → 44.1 Nm (+13%, 0%, +18%, +16%, −8%). A rough load number (mine): torque per stroke × minutes at that torque. It goes ≈ 490 → 555 → 840 → 1,030 → 715 → 705. Build weeks 1–2 are the biggest jump, which is why Torque Endurance is
+            <strong>How the load steps up</strong> (calculated, 250 W FTP): peak torque per stroke goes 30.6 → 34.7
+            → 34.9 → 41.2 → 47.7 → 44.1 Nm (+13%, 0%, +18%, +16%, −8%). A rough load number (no source): torque per stroke × minutes at that torque. It goes ≈ 490 → 555 → 840 → 1,030 → 715 → 705. Build weeks 1–2 are the biggest jump, which is why Torque Endurance is
             scaled to 3 reps there.
           </p>
 
-          <h4 id="move-on" className="scroll-mt-16">The move-on rule (mine)</h4>
+          <h4 id="move-on" className="scroll-mt-16">The move-on rule (no source)</h4>
           <p>After the second session of a two-week block, move on to the next block only if all three are true:</p>
           <ol>
             <li>Your knees were fine, during and after.</li>
@@ -690,7 +683,7 @@ function renderBody(id: string) {
             <li>You weren't wrecked the next day.</li>
           </ol>
           <p>
-            Any "no" → repeat last week's session. The rule is mine. The nearest sources are the Roadman Cycling
+            Any "no" → repeat last week's session. No source gives the rule. The nearest sources are the Roadman Cycling
             Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; host
             Anthony Walsh)<Cite sourceKey="roadman" /> and Henderson's "if it hurts, stop doing
             it".<Cite sourceKey="henderson" />
@@ -698,8 +691,7 @@ function renderBody(id: string) {
 
           <h4>After a break</h4>
           <p>
-            After illness or travel, the adaptation weeks 3–4 session is a good one to come back with. This is a suggestion, not a
-            rule (mine). After a long break, restart the adaptation or the build, as you see fit (mine).
+            After illness or travel, the adaptation weeks 3–4 session is a good one to come back with. This is a suggestion, not a rule. After a long break, restart the adaptation or the build, as you see fit.
           </p>
         </>
       )
@@ -711,12 +703,10 @@ function renderBody(id: string) {
           <ul>
             <li>
               <strong>Maintain:</strong> about one torque session a month. EVOQ (written) gives "1-2x per month
-              depending on your training schedule is sufficient" during the race season; I use it as the maintenance
-              option (mine).<Cite sourceKey="evoq" />
+              depending on your training schedule is sufficient" during the race season; I use it as the maintenance option (no source).<Cite sourceKey="evoq" />
             </li>
             <li>
-              <strong>Keep going:</strong> 1–2 sessions a week, <strong>never on consecutive days</strong> (mine,
-              combining these). CTS (Jim Rutberg, written): beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day"; "Experienced and/or advanced riders can often do MuscleTension
+              <strong>Keep going:</strong> 1–2 sessions a week, <strong>never on consecutive days</strong> (no source; combining these). CTS (Jim Rutberg, written): beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day"; "Experienced and/or advanced riders can often do MuscleTension
               intervals on back-to-back days".<Cite sourceKey="ctsRutberg" /> Henderson:
               "Generally I do about one of these sessions a week at most two", because it is "a bit more stressful
               from a muscular skeletal standpoint"; he has never asked anyone to do two days in a row, though he adds
@@ -727,18 +717,18 @@ function renderBody(id: string) {
           <p>
             <strong>Free choice from the library.</strong> After the build there is no rotation and no "next session".
             Pick from the ten library workouts (Torque Endurance (TE) 3×8, TE 4×8, TE 3×15, Threshold 5×5, TorqueMax, Rüegg, HIIT 4×4,
-            HIIT 6×4, SIT 2 sets, SIT 3 sets). A few plain hints (mine): mix moderate sessions (Torque Endurance,
+            HIIT 6×4, SIT 2 sets, SIT 3 sets). A few plain hints (no source): mix moderate sessions (Torque Endurance,
             Threshold) with above-threshold ones (TorqueMax, Rüegg, HIIT, SIT); the smaller and bigger variants are
             useful when you swap one session of another training plan for one of these at a similar load.
           </p>
           <p>
             <strong>Where the evidence ends.</strong> The research backs particular workouts (Hebisz: HIIT and SIT; de
             Pablos: near-maximal efforts), each tested inside its own multi-week program. No study tested this site's
-            arrangement. The build order comes from the coaches; the week counts are mine; after the build no source
+            arrangement. The build order comes from the coaches; the week counts have no source; after the build no source
             says what order to ride things in. Each workout keeps its own source label.
           </p>
           <p>
-            <strong>Fitting it into ~10 hours/week (mine).</strong> de Pablos' riders added two sessions to their usual
+            <strong>Fitting it into ~10 hours/week (no source).</strong> de Pablos' riders added two sessions to their usual
             training. At ~10 hours/week, swapping a torque session for one of your existing interval sessions is
             usually easier than adding one on top. Keep the long endurance ride and all other rides at normal cadence.
             All targets are %FTP, so they scale when your FTP changes.
@@ -752,8 +742,7 @@ function renderBody(id: string) {
             </li>
             <li>
               <strong>TE 3×15</strong> at 90%, 50–60 rpm (the workout uses 55 rpm), 15 min easy spin: Housler's later step
-              ("Eventually move to 50-60rpm, and extend out to 3 x 15m"), at the floor of his 90–105% range (my
-              choice). 45 min of work is above CTS's ~40 min for advanced riders, and its 15-min reps are longer than
+              ("Eventually move to 50-60rpm, and extend out to 3 x 15m"), at the floor of his 90–105% range (no source picks the point). 45 min of work is above CTS's ~40 min for advanced riders, and its 15-min reps are longer than
               CTS's 5–10 min.<Cite sourceKey="housler" /><Cite sourceKey="ctsRutberg" />
             </li>
             <li>
@@ -768,8 +757,7 @@ function renderBody(id: string) {
             </li>
             <li>
               <strong>SIT 2 sets / 3 sets:</strong> the Hebisz SIT session at its weeks 1–4 (8 sprints) and weeks 5–8
-              (12 sprints) volumes, 50–60 rpm. The sprints have no power target (ERG switches off for them); you set the force. 90 s at ~65% between sprints; the 25-min break between sets is also at ~65% (mine: the paper says
-              only "also at low intensity" and gives no reason for the length). No lead-in session exists in any
+              (12 sprints) volumes, 50–60 rpm. The sprints have no power target (ERG switches off for them); you set the force. 90 s at ~65% between sprints; the 25-min break between sets is also at ~65% (no source: the paper says only "also at low intensity" and gives no reason for the length). No lead-in session exists in any
               source; the study riders did it from day one, after the preparation described above. The Rüegg sprint is
               in a light gear at free cadence, so it is not a lead-in to SIT.<Cite sourceKey="hebisz2024" />
             </li>
@@ -796,7 +784,7 @@ function renderBody(id: string) {
             </li>
           </ul>
           <p>
-            Taking a break from torque work, and coming back later, fits these sources (my reading). This site
+            Taking a break from torque work, and coming back later, fits these sources (no source says so directly). This site
             doesn't say when your season starts. The plan and the tracker work the same whenever you begin.
           </p>
         </>
@@ -809,8 +797,7 @@ function renderBody(id: string) {
             <strong>The %FTP numbers are the sources' own.</strong> They are already prescribed at low cadence, so I
             don't lower them further. (On the EVOQ podcast the coaches say low-cadence threshold is
             "most likely going to be lower" than at normal cadence; the source numbers already allow for that.)
-            <Cite sourceKey="evoqPodcast" /> HIIT at ~120% is the exception: it is my estimate, so it is the most
-            uncertain.
+            <Cite sourceKey="evoqPodcast" /> HIIT at ~120% is the exception: it is estimated, with no source, so it is the most uncertain.
           </p>
           <p>
             <strong>Tired? Turn it down.</strong> With ERG on, Zwift lets you change the workout intensity (a
@@ -823,14 +810,14 @@ function renderBody(id: string) {
             drops, to hold the target power (Zwift support, "ERG Mode in Workouts"). At low cadence that can spiral:
             cadence sags → resistance climbs → cadence sags more → you stall. Keep the pedals turning steadily through
             the block. Zwift doesn't end the block when you stall, but restarting a heavy gear at low cadence is hard,
-            so in practice a stall tends to cost you the rest of that interval (mine). Riders used to hard Zwift
+            so in practice a stall tends to cost you the rest of that interval (no source). Riders used to hard Zwift
             workouts know this; newcomers should expect it.
           </p>
           <p>
-            <strong>If you can't hold the power at the cadence (my tip, from my own riding).</strong> Lower the
+            <strong>If you can't hold the power at the cadence (no source; from my own riding).</strong> Lower the
             workout intensity a few percent rather than grinding. If you have already stalled, switch ERG
             off from the action bar, spin up to a cadence you can hold, then switch ERG back on or raise the intensity
-            again. Zwift gives no procedure for this; it is mine, built on Zwift's own controls. The adaptation weeks
+            again. Zwift gives no procedure for this; it is built on Zwift's own controls. The adaptation weeks
             (at 80%) are the low-stakes place to learn it.
           </p>
           <p>
@@ -846,8 +833,7 @@ function renderBody(id: string) {
       return (
         <>
           <p>
-            The sessions on this site come from these people; the arrangement, the labelled composites and the Zwift
-            files are mine. Roles are as their own
+            The sessions on this site come from these people; the arrangement and the labelled composites have no source, and I made the Zwift files. Roles are as their own
             pages or the cited source state them.
           </p>
           <h4>Research</h4>
@@ -979,22 +965,22 @@ const CONFIDENCE_ROWS: [string, string, string][] = [
   ],
   [
     'Knee load rises at low cadence',
-    'Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only), Johnston 2017 review of small studies; 50–60 rpm is my extrapolation; Hebisz 2024 did not monitor injuries',
+    'Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only), Johnston 2017 review of small studies; 50–60 rpm is an extrapolation (no source); Hebisz 2024 did not monitor injuries',
     'Knee-force or injury data at 50–60 rpm',
   ],
   [
     'Seated only',
-    'Henderson: seated, for less joint compression; making it a rule for every interval is mine',
+    'Henderson: seated, for less joint compression; making it a rule for every interval has no source',
     'Evidence that standing low-cadence work is as safe and as useful',
   ],
   [
     'The 4-week adaptation is enough',
-    'Low: my arrangement of coach sessions (Wakefield, Henderson, Schep)',
+    'Low: no source; an arrangement of coach sessions (Wakefield, Henderson, Schep)',
     'Injury data from structured torque programs; a study of gradual vs fast introduction',
   ],
   [
     'Riders used to torque work can start at the build',
-    "Low: mine (the coaches' entry sessions are for riders new to torque work; none says who can skip one)",
+    "Low: no source (the coaches' entry sessions are for riders new to torque work; none says who can skip one)",
     'A coach source on when to skip an entry phase; knee reports from riders who started at the build',
   ],
   [
@@ -1004,12 +990,12 @@ const CONFIDENCE_ROWS: [string, string, string][] = [
   ],
   [
     'Two weeks per workout, and the move-on rule',
-    'Low: mine',
+    'Low: no source',
     'Rider feedback; a coach source that gives block lengths',
   ],
   [
     'HIIT at ~120% FTP',
-    "Low: my estimate from the paper's Table 2 (FTP ≈ VT2 assumed)",
+    "Low: estimated from the paper's Table 2, no source (FTP ≈ VT2 assumed)",
     'A study or coach that maps Pmax from a 3-min step test to FTP',
   ],
   [
@@ -1024,7 +1010,7 @@ const CONFIDENCE_ROWS: [string, string, string][] = [
   ],
   [
     'What to ride after the build',
-    'None: no source says; free choice is mine',
+    'None: no source says what to ride',
     'A study or coach source on sequencing after a build',
   ],
   [
