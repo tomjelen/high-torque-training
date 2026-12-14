@@ -540,7 +540,7 @@ function renderBody(id: string) {
           <h4>Knee rules</h4>
           <ol>
             <li>
-              <strong>All low-cadence intervals are seated.</strong> Henderson keeps big-gear efforts seated, mainly to recruit the glutes, and says joint compression is "a little bit less" seated. Making it a rule for every interval has no source; for big-gear sprints Henderson says standing is "clearly good", so seated SIT sprints are this site's rule.
+              <strong>All low-cadence intervals are seated.</strong> Henderson keeps most big-gear efforts seated, mainly to recruit the glutes, and says joint compression is "a little bit less" seated. Making it a rule for every interval has no source; for big-gear sprints Henderson says standing is "clearly good", so seated SIT sprints are this site's rule.
             </li>
             <li>
               <strong>Warm up first.</strong> Every workout starts with 15–20 minutes at normal cadence. The coaches' sessions warm up for 30 minutes (Wakefield's article, EF's Rüegg session); the files shorten it for Zwift (the shorter warm-up has no source).
@@ -1010,7 +1010,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'Seated only',
-    'Low-medium: Henderson (podcast) keeps big-gear efforts seated, mainly for the glutes; joint compression is "a little bit less" seated; making it a rule for every interval has no source',
+    'Low-medium: Henderson (podcast) keeps most big-gear efforts seated, mainly for the glutes; joint compression is "a little bit less" seated; making it a rule for every interval has no source',
   ],
   [
     'The 4-week adaptation is enough',

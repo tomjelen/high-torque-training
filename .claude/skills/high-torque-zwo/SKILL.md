@@ -65,7 +65,7 @@ Between `<?xml ?>` and `<workout_file>`:
 **What a good message sounds like:**
 
 - **Spoken, not written.** Plain words a coach would say, using the names the rider sees in Zwift ("workout intensity", not "FTP bias"; "this session", not "weeks 1-2").
-- **People credited by name and role**, the way the home page does it: "coach John Wakefield", "Coach Neal Henderson's reason: …", "EVOQ (Landry Bobo): '…'", "A 2024 study on …". No "Source:" headings, no labels for how a source was captured (machine transcript, auto-captions, abstract only, written). That trail lives in the research doc, the rationale page and the workout's `<description>`.
+- **People credited by name and role**, the way the home page does it: "coach John Wakefield", "Coach Neal Henderson: '…'", "EVOQ (Landry Bobo): '…'", "A 2024 study on …". No "Source:" headings, no labels for how a source was captured (machine transcript, auto-captions, abstract only, written). That trail lives in the research doc, the rationale page and the workout's `<description>`.
 - **No author's bookkeeping.** No "my choice", "my arrangement", "my rule", "my added reason". Where the advice is the author's own, just give it as advice ("Tip: …", "Ready to drop the cadence? …"). Honesty still holds the other way: never put a coach's or study's name on something that is the author's call.
 - **Worth knowing.** About this ride, what comes next, or a relevant, interesting fact about high-torque training. A study finding can start with "Fact:" and should be honest about weak evidence in plain words ("in one small study"). Leave out technical bookkeeping, like where a %FTP came from or how it was calculated: that's for the rationale.
 - **Fits the moment.** During work blocks: one short cue ("Halfway. Smooth pedal strokes."). Longer things go in recovery blocks and the warm-up. A message longer than a few words gets a `duration` (about 20 s for a sentence, 25–30 s for two); split long ones in two rather than cramming.
@@ -78,7 +78,7 @@ Between `<?xml ?>` and `<workout_file>`:
 Warm up at your normal cadence. No low cadence until the first interval.
 This structure comes from coach John Wakefield: when you're new to torque work, start around 60-65 rpm and do four 4-minute reps.
 This is the start of a 4-week adaptation: one session a week to get your legs and knees used to high torque.
-Stay seated for every interval. Coach Neal Henderson keeps big-gear efforts seated, mainly to work the glutes; seated riding also puts a little less compression on your joints.
+Stay seated for every interval. Coach Neal Henderson keeps most big-gear efforts seated, mainly to work the glutes; seated riding also puts a little less compression on your joints.
 ```
 
 ### What every workout covers

@@ -22,7 +22,7 @@ export default function KneeRules() {
       <div className="px-3 pb-3 pt-1 border-t border-amber-200">
         <ol className="mt-2 mb-0 pl-5 space-y-1 list-decimal">
           <li>
-            <strong className="text-neutral-900">All low-cadence intervals are seated.</strong> Coach Neal Henderson keeps big-gear efforts seated, mainly to work the glutes; joint compression is also a little lower.
+            <strong className="text-neutral-900">All low-cadence intervals are seated.</strong> Coach Neal Henderson keeps most big-gear efforts seated, mainly to work the glutes; joint compression is also a little lower.
           </li>
           <li>
             <strong className="text-neutral-900">Warm up first.</strong> Every workout starts with 15–20 minutes at normal cadence.
@@ -41,7 +41,7 @@ export default function KneeRules() {
           </li>
         </ol>
         <p className="mt-2 mb-0 text-xs text-neutral-600">
-          Where these come from: coach Neal Henderson keeps big-gear efforts seated and says "if it hurts, stop doing it"; not on consecutive days follows the coaching company CTS's advice for beginner and intermediate
+          Where these come from: coach Neal Henderson keeps most big-gear efforts seated and says "if it hurts, stop doing it"; not on consecutive days follows the coaching company CTS's advice for beginner and intermediate
           riders. Making these rules for every interval and every rider, stopping for the day, repeating the week after knee pain, the 50 rpm floor and the shorter warm-up
           (the coaches' sessions use 30 minutes) have no source. Sources and reasons on the{' '}
           <Link to="/rationale#knee" className="text-accent hover:underline">rationale page</Link>.

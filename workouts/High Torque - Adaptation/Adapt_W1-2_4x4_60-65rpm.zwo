@@ -23,7 +23,7 @@
             <textevent timeoffset="120" duration="20" message="This is the start of a 4-week adaptation: one session a week to get your legs and knees used to high torque." />
             <textevent timeoffset="150" duration="25" message="You ride this one for the first two weeks, at 60-65 rpm. Then two more weeks of the same 4x4, with the cadence dropped to 50-60 rpm." />
             <textevent timeoffset="185" duration="20" message="50-60 rpm is the lowest cadence the 8-week build uses, so you start the build already used to it." />
-            <textevent timeoffset="420" duration="20" message="Stay seated for every interval. Coach Neal Henderson keeps big-gear efforts seated, mainly to work the glutes; seated riding also puts a little less compression on your joints." />
+            <textevent timeoffset="420" duration="20" message="Stay seated for every interval. Coach Neal Henderson keeps most big-gear efforts seated, mainly to work the glutes; seated riding also puts a little less compression on your joints." />
             <textevent timeoffset="600" duration="25" message="Target cadence: 60-65 rpm. In ERG mode, just drop to this cadence. The trainer raises the resistance to hold 80% FTP." />
             <textevent timeoffset="720" duration="20" message="If your knees ache at any point, stop the low-cadence work for today and spin easy at normal cadence. Don't push through knee discomfort." />
             <textevent timeoffset="820" duration="20" message="Controlled: steady, below your threshold. Heavy legs are normal." />

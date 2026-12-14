@@ -74,7 +74,7 @@ export default function PlanIntro({ started }: { started: boolean }) {
               <strong className="font-medium">+8.8%</strong> and max aerobic power by{' '}
               <strong className="font-medium">+8.1%</strong>, all significant. The same intervals at free cadence above
               80 rpm gave +4.6% absolute VO2max (significant), but the +3.7% per kg and +3.0% max aerobic power were not
-              significant. That is one small study of young women.
+              significant. These are the study's results, not this plan's: one small study of young women. I read it as evidence that hard low-cadence work can help; the plan is not a copy of it, and only build weeks 7–8 use its sessions.
             </p>
             <p className="m-0">
               <strong className="font-medium text-neutral-900">Why it starts gently.</strong> At the same power, each
@@ -99,8 +99,7 @@ export default function PlanIntro({ started }: { started: boolean }) {
                   training at low cadence (50–70 rpm) than freely chosen cadence (above 80 rpm),"
                 </a>{' '}
                 PLoS ONE (full text read). 24 well-trained female cyclists aged 17–20 finished, 12 per group. The
-                often-quoted "+8.7% vs +4.6%" is absolute VO2max (litres per minute), not per kg. The difference between
-                the groups was significant for max aerobic power and VO2max per kg. The paper reports no monitoring of
+                often-quoted "+8.7% vs +4.6%" is absolute VO2max (litres per minute), not per kg. The difference between the groups was significant for max aerobic power and VO2max per kg, but not for absolute VO2max. The paper reports no monitoring of
                 knee pain or injuries, and every hard session was at low cadence, which is not the same as adding one
                 torque session a week. The other studies are thin and mixed; the rationale page goes through them.
               </p>

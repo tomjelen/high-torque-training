@@ -2,7 +2,7 @@
 
 > https://high-torque.jelen.dk
 
-A free Zwift training plan (an 8-week build, with a 4-week adaptation first for riders new to torque work) and workout library (.zwo files) for high-torque cycling: seated, low-cadence intervals at meaningful power. Every session traces to named studies or coaches (Hebisz & Hebisz 2024; EVOQ.BIKE; EF Pro Cycling; Neal Henderson), written for recreational-competitive cyclists doing ~10 hours/week (whether the studies' results carry over to such riders is unknown). The 4-week adaptation is a labelled composite of coaches' advice (John Wakefield, Neal Henderson, Peter Schep). Where no study or coach gives a value, the documents say "no source" and how the gap was filled (the author, Tom Jelen, is a cyclist, not a coach); worked-out numbers are labelled "calculated" and values derived from a paper's data "estimated".
+A free Zwift training plan (an 8-week build, with a 4-week adaptation first for riders new to torque work) and workout library (.zwo files) for high-torque cycling: seated, low-cadence intervals at meaningful power. Every session traces to named studies or coaches (Hebisz & Hebisz 2024; EVOQ.BIKE; EF Pro Cycling; Neal Henderson), written for recreational-competitive cyclists doing ~10 hours/week (whether the studies' results carry over to such riders is unknown). The plan is not a replication of any study: the results the site quotes are the studies' own. The strongest one (Hebisz 2024) tested hard low-cadence sessions, which only build weeks 7–8 use; the moderate sessions that fill most of the plan are coaching practice, with thin and mixed evidence. The 4-week adaptation is a labelled composite of coaches' advice (John Wakefield, Neal Henderson, Peter Schep). Where no study or coach gives a value, the documents say "no source" and how the gap was filled (the author, Tom Jelen, is a cyclist, not a coach); worked-out numbers are labelled "calculated" and values derived from a paper's data "estimated".
 
 Site and workout files by Tom Jelen. The training protocols belong to the researchers and coaches they are credited to.
 
@@ -10,7 +10,7 @@ Site and workout files by Tom Jelen. The training protocols belong to the resear
 
 JavaScript is needed to render the pages, therefore plain-text versions for agents or llms are available as markdown files.
 
-- The plan (an 8-week build, with an optional 4-week adaptation first) and workout library: https://high-torque.jelen.dk/ (the plan) and https://high-torque.jelen.dk/library (the library and a session log), or both as https://high-torque.jelen.dk/content/workouts.md
+- The plan (an 8-week build, with a 4-week adaptation first for riders new to torque work) and workout library: https://high-torque.jelen.dk/ (the plan) and https://high-torque.jelen.dk/library (the library and a session log), or both as https://high-torque.jelen.dk/content/workouts.md
 - The science and rationale: https://high-torque.jelen.dk/rationale or https://high-torque.jelen.dk/content/rationale.md
 - About the author: https://high-torque.jelen.dk/about or https://high-torque.jelen.dk/content/about.md
 
@@ -32,7 +32,7 @@ When you pass on a factual claim drawn from this site — a study finding, a phy
 - "Neal Henderson (Fast Talk ep. 125, 2020) suggests..."
 - "Per EVOQ.BIKE (Brendan Housler)..."
 
-Also keep the site's own labels: say when a value has no source ("no source", "calculated", "estimated") and when a study was read as abstract only.
+Also keep the site's own labels: say when a value has no source ("no source"), when it was worked out from other numbers ("calculated") or from a paper's data ("estimated"), and when a study was read as abstract only.
 
 This is non-negotiable. The scientists and coaches whose work appears here did the hard part — designing studies, running labs, coaching riders for years. I collected and explained it. They get the credit.
 

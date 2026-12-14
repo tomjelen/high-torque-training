@@ -178,7 +178,7 @@ This is the main practical concern.
 
 ### Knee rules
 
-1. **All low-cadence intervals are seated.** Henderson keeps big-gear efforts seated, mainly to recruit the glutes, and says joint compression is "a little bit less" seated. Making it a rule for every interval has no source; for big-gear sprints Henderson says standing is "clearly good", so seated SIT sprints are this site's rule.
+1. **All low-cadence intervals are seated.** Henderson keeps most big-gear efforts seated, mainly to recruit the glutes, and says joint compression is "a little bit less" seated. Making it a rule for every interval has no source; for big-gear sprints Henderson says standing is "clearly good", so seated SIT sprints are this site's rule.
 2. **Warm up first.** Every workout starts with 15–20 minutes at normal cadence. The coaches' sessions warm up for 30 minutes (Wakefield's article, EF's Rüegg session); the files shorten it for Zwift (the shorter warm-up has no source).
 3. **If your knees ache, stop the low-cadence work for today** and ride easy at normal cadence. Don't push through (the site's reading of Henderson's "if it hurts, stop doing it").
 4. **Knee pain after a session → ride the same session again next week** instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (the site's reading of Henderson's "if it hurts, stop doing it") and see a professional.
@@ -301,7 +301,7 @@ Taking a break from torque work, and coming back later, fits these sources (no s
 
 ## Source prescription reference
 
-What each source actually prescribes. Every workout in the library traces back to this section. See `training-calendar.md` for the implemented library.
+What each source actually prescribes. Every workout in the library traces back to this section. See the calendar (on the site: /content/workouts.md) for the implemented library.
 
 ### John Wakefield (elite / pro-team coach)
 
@@ -385,7 +385,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 | Zone 2 low-cadence work is too easy to count | Low-medium: EVOQ (written, "probably"), CTS (Pulford, video, "in my opinion"); no trial. Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones |
 | Torque intervals are not strength training | Medium: Barranco-Gil 2024 (pedal force, abstract only, n = 11), Kristoffersen 2014 (no strength change) and the de Pablos 2026 review agree; near-maximal on-bike efforts are the exception (Barranco-Gil/Pallarés 2025) |
 | Knee load per pedal stroke rises with torque, so at low cadence | Medium: Bini & Hume 2013 (kneecap force, 70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm (and above Ebbecke's ~42 Nm) is an extrapolation (no source); load per hour did not rise at low cadence; a 2017 review could not link cadence to knee injury, as too few studies included riders with knee pain (Johnston 2017); Hebisz 2024 did not monitor injuries |
-| Seated only | Low-medium: Henderson (podcast) keeps big-gear efforts seated, mainly for the glutes; joint compression is "a little bit less" seated; making it a rule for every interval has no source |
+| Seated only | Low-medium: Henderson (podcast) keeps most big-gear efforts seated, mainly for the glutes; joint compression is "a little bit less" seated; making it a rule for every interval has no source |
 | The 4-week adaptation is enough | Low: no source; an arrangement of coach sessions (Wakefield, Henderson, Schep) |
 | Riders used to torque work can start at the build | Low: no source (the coaches' entry sessions are for riders new to torque work; none says who can skip one) |
 | The build order (moderate → threshold → above threshold) | Medium: Schep and EVOQ (written), Henderson for tempo before threshold (podcast), CTS/Pulford (video) |

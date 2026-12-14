@@ -2,9 +2,20 @@
 
 An 8-week torque build, one session a week, with a 4-week adaptation first if you are new to torque work, then your choice: maintain, or keep going with free choice from the library.
 
-This calendar is the source of truth for **what** to ride: which workouts exist, their parameters and durations. See `high-torque-training-research.md` for **why**, and for the source behind every number. Durations are each file's total ride time, rounded to the nearest 5 minutes.
+This calendar is the source of truth for **what** to ride: which workouts exist, their parameters and durations. See the research document (on the site: /content/rationale.md) for **why**, and for the source behind every number. Durations are each file's total ride time, rounded to the nearest 5 minutes.
 
-All low-cadence intervals are **seated**. If your knees ache, stop the low-cadence work for today and ride easy at normal cadence.
+**Knee safety, every session:**
+
+- All low-cadence intervals are **seated**.
+- Warm up first: every workout starts with 15–20 minutes at normal cadence.
+- If your knees ache, stop the low-cadence work for today and ride easy at normal cadence.
+- Knee pain after a session → ride the same session again next week instead of moving on. If it keeps coming back, stop torque work and see a professional.
+- Not below 50 rpm.
+- Not on consecutive days.
+
+Henderson keeps most big-gear efforts seated and says "if it hurts, stop doing it"; not on consecutive days follows CTS's advice for beginner and intermediate riders. Making these rules for every interval and every rider, stopping for the day, repeating the week after knee pain, the 50 rpm floor and the shorter warm-up (the coaches' sessions use 30 minutes) have no source. Reasons and sources: the research document's "Knee safety" section.
+
+**Not for:** riders with a history of overuse injuries, particularly knee pain (EVOQ.BIKE).
 
 ---
 
@@ -33,6 +44,8 @@ How it should feel: controlled, steady, below your threshold. Heavy legs are nor
 | 7–8 | [HIIT 4×4](/workouts/High%20Torque%20-%20Library/HIIT_4x4_120pct.zwo) | 4×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~70 min | Hebisz 2024 (4×4, 60–70 rpm, 8-min active rest); ~120% and ~65% are estimated from the paper |
 
 Wherever a row says "easy spin", it is 50% FTP (no source gives a recovery %FTP for these sessions). HIIT recovers at ~65%, estimated from the study's "similar to VT1".
+
+TorqueMax: EVOQ warns of "an increased risk of injury with these intervals" and says to start with the lower-intensity torque intervals; no study has tested this format.
 
 ### Moving on
 
@@ -88,6 +101,8 @@ Choose one (the sources are in the research document):
 | [HIIT 6×4](/workouts/High%20Torque%20-%20Library/HIIT_6x4_120pct.zwo) | 6×4 min @ ~120% FTP, 8 min @ ~65% | 60–70 rpm | ~95 min | Hebisz 2024 (weeks 5–8 volume); ~120% and ~65% are estimated from the paper |
 | [SIT (2 sets)](/workouts/High%20Torque%20-%20Library/SIT_2sets.zwo) | 2×(4×30 s max), 90 s @ ~65% between sprints, 25 min @ ~65% between sets | 50–60 rpm | ~75 min | Hebisz 2024 (weeks 1–4 volume); ~65% between sprints is estimated from the paper; using it for the set break too has no source |
 | [SIT (3 sets)](/workouts/High%20Torque%20-%20Library/SIT_3sets.zwo) | 3×(4×30 s max), same recoveries | 50–60 rpm | ~105 min | Hebisz 2024 (weeks 5–8 volume); ~65% between sprints is estimated from the paper; using it for the set break too has no source |
+
+TorqueMax: EVOQ warns of "an increased risk of injury with these intervals" and says to start with the lower-intensity torque intervals; no study has tested this format.
 
 SIT sprints have no power target: you set the force. No source gives a lead-in to SIT; the study riders did it from day one, after years of training and three months of base work that included strength and jumping exercises.
 
