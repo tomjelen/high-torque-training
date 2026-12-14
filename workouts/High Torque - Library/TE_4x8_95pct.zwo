@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   High Torque Training — Zwift workout
-  Last updated: 2026-12-13
+  Last updated: 2026-12-14
 
   Site:      https://high-torque.jelen.dk/
   Calendar:  https://high-torque.jelen.dk/content/workouts.md
@@ -37,7 +37,6 @@
         <SteadyState Duration="480" Power="0.50">
             <textevent timeoffset="10" duration="20" message="Recovery: 8 minutes, as long as the rep. Easy spin at any cadence." />
             <textevent timeoffset="60" duration="25" message="Tip: if you can't hold the power at this cadence, lower the workout intensity a few percent rather than grinding." />
-            <textevent timeoffset="180" duration="30" message="Where this leads, in Housler's words: 'Eventually move to 50-60rpm, and extend out to 3 x 15m.'" />
             <textevent timeoffset="420" message="Next interval in 1 minute. Seated." />
         </SteadyState>
 
@@ -75,7 +74,6 @@
         <Cooldown Duration="600" PowerLow="0.50" PowerHigh="0.40">
             <textevent timeoffset="30" message="Cool down. Spin easy at normal cadence." />
             <textevent timeoffset="120" duration="25" message="Note how your knees feel. Any ache? If it keeps coming back, stop torque work and see a professional." />
-            <textevent timeoffset="270" duration="25" message="'Torque Endurance' is the name the EVOQ coaches use for these long low-cadence intervals." />
             <textevent timeoffset="420" duration="25" message="Leave at least a full day before your next torque session. No back-to-back days." />
         </Cooldown>
     </workout>

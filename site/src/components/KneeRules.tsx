@@ -43,7 +43,7 @@ export default function KneeRules() {
         <p className="mt-2 mb-0 text-xs text-neutral-600">
           Where these come from: coach Neal Henderson gives the reason for staying seated and the advice to stop
           when it hurts; not on consecutive days follows the coaching company CTS's advice for beginner and intermediate
-          riders. Making these rules for every interval and every rider, the 50 rpm floor and the shorter warm-up
+          riders. Making these rules for every interval and every rider, repeating the week after knee pain, the 50 rpm floor and the shorter warm-up
           (the coaches' sessions use 30 minutes) have no source. Sources and reasons on the{' '}
           <Link to="/rationale#knee" className="text-accent hover:underline">rationale page</Link>.
         </p>

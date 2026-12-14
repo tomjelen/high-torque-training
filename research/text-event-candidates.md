@@ -19,8 +19,10 @@ Facts and quotes already in the workouts, so they aren't added twice. Not a full
 | Fact: in one small lab study of 11 cyclists, pedal force stayed below about 54% of their maximum (Barranco-Gil 2024) | abstract only | TE 3×8, Threshold 5×5 |
 | Fact: low-cadence group's VO2max per kg about +9%, maximal aerobic power about +8%; the normal-cadence group's gains on both smaller and not significant (Hebisz 2024, Table 2) | full text | HIIT 4×4, HIIT 6×4 |
 | "One small study: well-trained women aged 17-20, 12 per group… Promising, not proven." (Hebisz 2024) | full text | HIIT 4×4, SIT 2 sets |
-| The study riders rode outdoors, uphill on 6-9% (Hebisz 2024) | full text | HIIT, SIT |
+| The study riders rode outdoors, uphill on 6-9% (Hebisz 2024) | full text | HIIT 4×4, HIIT 6×4 |
 | Rüegg's tip: a target torque number in Nm; EF: the sprint helps "transfer torque into power" | written | Rüegg |
+| Housler: "Eventually move to 50-60rpm, and extend out to 3 x 15m." | written | TE 3×8, TE 3×15 |
+| "'Torque Endurance' is the name the EVOQ coaches use" | podcast | TE 3×8, TE 3×15 |
 | Henderson: "Generally I do about one of these sessions a week at most two" | machine transcript | Threshold 5×5, TorqueMax |
 | Henderson: "the first thing I would do is a little bit of tempo…" | machine transcript | Adaptation weeks 3–4 |
 | Schep: "60 rpms at 80 to 85% of your FTP" | written | Adaptation weeks 1–2 |

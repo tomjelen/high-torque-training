@@ -20,7 +20,7 @@ Every source in this document carries one of four trust categories:
 
 | Category | What it means | Sources here |
 |---|---|---|
-| **Research** | Peer-reviewed studies. Where only the abstract was read, I say "abstract only" and claim nothing beyond it. | Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Paton 2009, Barranco-Gil 2024, Hansen & Rønnestad 2017, Ahlquist 1992, Bini & Hume 2013, Johnston 2017, Ebbecke 2026, Pallarés 2025, Barranco-Gil 2025, de Pablos 2025 (conference abstract), de Pablos 2026 review |
+| **Research** | Peer-reviewed studies, plus one conference abstract, marked as such. Where only the abstract was read, I say "abstract only" and claim nothing beyond it. | Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Paton 2009, Barranco-Gil 2024, Hansen & Rønnestad 2017, Ahlquist 1992, Bini & Hume 2013, Johnston 2017, Ebbecke 2026, Pallarés 2025, Barranco-Gil 2025, de Pablos 2025 (conference abstract), de Pablos 2026 review |
 | **Elite / pro-team coach** | Coaches who work with elite and WorldTour riders. | Peter Schep (EF Pro Cycling), John Wakefield (Red Bull – BORA – hansgrohe), Neal Henderson |
 | **Coaching business** | Established coaching companies that publish their methods. | EVOQ.BIKE (Landry Bobo, Brendan Housler), CTS (Jim Rutberg, Adam Pulford) |
 | **Media relay** | Outlets that report on other people's work: shows and newsletters where the host or writer relays what coaches and studies say. I follow them to their own sources and never use them as the basis for a number. A podcast where the coach speaks (Fast Talk with Henderson, That Triathlon Show with Wakefield, the EVOQ podcast) counts as that coach's source, not as media relay. | Roadman Cycling Podcast, Knowledge is Watt |
@@ -46,7 +46,7 @@ Torque figures in this document assume a 250 W FTP and the middle of the cadence
 The honest summary of the studies below:
 
 - **High intensity at low cadence** has one small positive trial against free cadence (Hebisz 2024), and an older, smaller trial of low-cadence sprints mixed with jumps points the same way (Paton 2009, abstract only).
-- **Near-maximal force efforts** have two positive trials for strength and sprint power from one research group (Barranco-Gil and Pallarés 2025, two papers on one trial; de Pablos 2026, HIGH-Load), but in de Pablos 2026 the difference between the high- and low-load groups was not statistically significant. No library workout uses this format.
+- **Near-maximal force efforts** have two positive trials from one research group: Barranco-Gil and Pallarés 2025 (two papers on one trial) for strength and sprint power, and de Pablos 2026 (HIGH-Load) for sprint power and thigh-muscle size. In de Pablos 2026 the difference between the high- and low-load groups was not statistically significant. No library workout uses this format.
 - **Moderate, threshold-level torque sessions** have thin and mixed evidence: a small, tentative positive result (Nimmerichter 2012), a null result at 40 rpm (Kristoffersen 2014), de Pablos' low-load group (5 × 4 min at about 80–85% FTP, estimated, and 50 rpm), which showed no significant change within the group but did beat the control group on one measure, and the same protocol in an earlier trial by that group, which changed nothing (de Pablos 2025, conference abstract).
 - Hebisz and de Pablos each tested their own multi-week arrangement. **No study has tested this site's arrangement** (the order of the build, the two weeks per session, what to do after the build).
 
@@ -391,7 +391,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 | The build order (moderate → threshold → above threshold) | Medium: Schep and EVOQ (written), Henderson for tempo before threshold (podcast), CTS/Pulford (video) |
 | Two weeks per workout, and the move-on rule | Low: no source |
 | HIIT at ~120% FTP | Low: estimated from the paper's Table 2 (FTP ≈ VT2 assumed); the low end of the range with the riders' starting values, mid-range with their end-of-study values |
-| 1–2 sessions a week, not on consecutive days | Medium for 1–2 a week: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders) |
+| 1–2 sessions a week, not on consecutive days | Medium for 1–2 a week: CTS (Pulford, video), EVOQ (written), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders) |
 | About one session a month maintains the gains | Low-medium: EVOQ (written, about the race season); no trial |
 | What to ride after the build | None: no source says what to ride |
 | Applies to recreational riders (~10 h/week) | Unknown: Hebisz studied young competitive women; de Pablos, Barranco-Gil/Pallarés, Nimmerichter and Kristoffersen trained men. The de Pablos 2026 review: "generalizability to other populations (e.g., recreational, female or master cyclists) remains unknown" |

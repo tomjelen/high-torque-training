@@ -114,7 +114,7 @@ function renderBody(id: string) {
             <tbody>
               <tr>
                 <td><strong>Research</strong></td>
-                <td>Peer-reviewed studies. Where only the abstract was read, I say "abstract only" and claim nothing beyond it.</td>
+                <td>Peer-reviewed studies, plus one conference abstract, marked as such. Where only the abstract was read, I say "abstract only" and claim nothing beyond it.</td>
                 <td>Hebisz 2024, de Pablos 2026, Nimmerichter 2012, Kristoffersen 2014, Paton 2009, Barranco-Gil 2024, Hansen &amp; Rønnestad 2017, Ahlquist 1992, Bini &amp; Hume 2013, Johnston 2017, Ebbecke 2026, Pallarés 2025, Barranco-Gil 2025, de Pablos 2025 (conference abstract), de Pablos 2026 review</td>
               </tr>
               <tr>
@@ -187,9 +187,7 @@ function renderBody(id: string) {
               <strong>High intensity at low cadence</strong> has one small positive trial against free cadence (Hebisz 2024), and an older, smaller trial of low-cadence sprints mixed with jumps points the same way (Paton 2009, abstract only).
             </li>
             <li>
-              <strong>Near-maximal force efforts</strong> have two positive trials for strength and sprint power from one research group (Barranco-Gil
-              and Pallarés 2025, two papers on one trial; de Pablos 2026, HIGH-Load), but in de Pablos 2026 the
-              difference between the high- and low-load groups was not statistically significant. No library workout
+              <strong>Near-maximal force efforts</strong> have two positive trials from one research group: Barranco-Gil and Pallarés 2025 (two papers on one trial) for strength and sprint power, and de Pablos 2026 (HIGH-Load) for sprint power and thigh-muscle size. In de Pablos 2026 the difference between the high- and low-load groups was not statistically significant. No library workout
               uses this format.
             </li>
             <li>
@@ -420,7 +418,7 @@ function renderBody(id: string) {
 
           <h4>Paton 2009: low-cadence sprints, an older and smaller trial</h4>
           <p>
-            18 road cyclists, 4 weeks. Both groups replaced part of their usual training with eight 30-minute sessions: sets of explosive single-leg jumps alternating with sets of high-intensity sprints on an ergometer, at 60–70 rpm or at 110–120 rpm. The low-cadence group improved more than the high-cadence group: by 2.5% in 60-second mean power, 3.6% in peak power in an incremental test and 7.0% in power at 4 mM lactate. Only the last is clear of zero within the study's 90% confidence limits (±4.8%, ±3.7% and ±5.9%). The authors conclude that low cadence is &quot;probably more effective&quot;. The comparison was 110–120 rpm, not free cadence; jumps were part of every session; and the sessions replaced training rather than adding to it. No library workout includes the jumps; the nearest is the SIT session (Hebisz; 30-second sprints at 50–60 rpm, a little lower than Paton's 60–70). In short: <strong>a small trial pointing the same way as Hebisz, with wide margins.</strong>
+            18 road cyclists, 4 weeks (abstract only). Both groups replaced part of their usual training with eight 30-minute sessions: sets of explosive single-leg jumps alternating with sets of high-intensity sprints on an ergometer, at 60–70 rpm or at 110–120 rpm. The low-cadence group improved more than the high-cadence group: by 2.5% in 60-second mean power, 3.6% in peak power in an incremental test and 7.0% in power at 4 mM lactate. Only the last is clear of zero within the study's 90% confidence limits (±4.8%, ±3.7% and ±5.9%). The authors conclude that low cadence is &quot;probably more effective&quot;. The comparison was 110–120 rpm, not free cadence; jumps were part of every session; and the sessions replaced training rather than adding to it. No library workout includes the jumps; the nearest is the SIT session (Hebisz; 30-second sprints at 50–60 rpm, a little lower than Paton's 60–70). In short: <strong>a small trial pointing the same way as Hebisz, with wide margins.</strong>
             <Cite sourceKey="paton2009" />
           </p>
         </>
@@ -1044,7 +1042,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     '1–2 sessions a week, not on consecutive days',
-    'Medium for 1–2 a week: CTS (Rutberg, written), EVOQ (written), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders)',
+    'Medium for 1–2 a week: CTS (Pulford, video), EVOQ (written), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders)',
   ],
   [
     'About one session a month maintains the gains',
