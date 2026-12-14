@@ -82,7 +82,7 @@ After the second ride of each session, move on to the next session only if:
 
 Choose one (the sources are in the research document):
 
-- **Maintain:** about one torque session a month (EVOQ gives 1–2 a month in season; using that as the maintenance dose has no source).
+- **Maintain:** about one torque session a month (EVOQ gives 1–2 a month to maintain in season; using it after the build whatever the season, and picking one a month, has no source).
 - **Keep going:** 1–2 sessions a week, **never on consecutive days** (no source; combining these: CTS/Rutberg says beginner and intermediate riders should separate them by at least a full day; Henderson: one, at most two, a week).
 
 **Free choice from the library.** No rotation, no "next session". A plain hint (no source): mix moderate sessions (Torque Endurance, Threshold) with above-threshold ones (TorqueMax, Rüegg, HIIT, SIT). The research backs particular workouts inside their own study programs; no study tested this site's arrangement, and no source says what order to ride things in after the build.

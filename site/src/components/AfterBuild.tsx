@@ -12,7 +12,7 @@ export default function AfterBuild() {
         <div className="border border-neutral-300 rounded-sm p-3">
           <p className="m-0 mb-1 font-medium text-neutral-900">Maintain: about one torque session a month</p>
           <p className="m-0 text-neutral-700">
-            EVOQ gives 1–2 a month in season; using that as the maintenance dose has no source.
+            EVOQ gives 1–2 a month to maintain in season; using it after the build whatever the season, and picking one a month, has no source.
             <Cite sourceKey="evoq" />
           </p>
         </div>

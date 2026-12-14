@@ -46,6 +46,9 @@ export default function KneeRules() {
           (the coaches' sessions use 30 minutes) have no source. Sources and reasons on the{' '}
           <Link to="/rationale#knee" className="text-accent hover:underline">rationale page</Link>.
         </p>
+        <p className="mt-2 mb-0 text-xs text-neutral-600">
+          Not for riders with a history of overuse injuries, particularly knee pain (coaching company EVOQ.BIKE).
+        </p>
       </div>
     </details>
   )
