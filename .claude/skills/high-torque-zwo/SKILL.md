@@ -76,9 +76,9 @@ Between `<?xml ?>` and `<workout_file>`:
 
 ```
 Warm up at your normal cadence. No low cadence until the first interval.
-This session comes from coach John Wakefield: when you're new to torque work, start around 60-65 rpm and do four 4-minute reps.
+This structure comes from coach John Wakefield: when you're new to torque work, start around 60-65 rpm and do four 4-minute reps.
 This is the start of a 4-week adaptation: one session a week to get your legs and knees used to high torque.
-Stay seated for every interval. Coach Neal Henderson's reason: seated riding puts less compression on your joints.
+Stay seated for every interval. Coach Neal Henderson keeps big-gear efforts seated, mainly to work the glutes; seated riding also puts a little less compression on your joints.
 ```
 
 ### What every workout covers
@@ -89,9 +89,9 @@ Same intent in every file, in words that fit that session. `site/src/content-con
 |---|---|---|
 | Who this session comes from, and the idea behind it | Early in the warm-up (~30 s) | Name the coach, study or rider. |
 | Where to read more | ~60–90 s | Point to the research only (`high-torque.jelen.dk`, `/rationale`), never the plan or logger: the workouts may sit in someone else's plan. |
-| Stay seated, with the real reason | Warm-up, and a short "STAY SEATED" cue in every low-cadence interval | Non-negotiable. The sourced reason is Henderson's: less joint compression. |
-| If your knees hurt, stop | Warm-up, and a reminder later in the session | Plain: if it aches, stop the interval; don't push through. |
-| Knee check after the ride | Cool-down | Adaptation files: if they ached, repeat this session next week instead of moving on. Library files: no "moving on" (they are also ridden outside the plan); just "if it keeps coming back, stop torque work and see a professional". |
+| Stay seated, with the real reason | Warm-up, and a short "STAY SEATED" cue in every low-cadence interval | Non-negotiable. Henderson's reasons (mainly glute recruitment; joint compression "a little bit less") go in the two adaptation files only; elsewhere just the instruction (a fact in at most two files). Don't credit Henderson for seated sprints: he says standing is fine for big-gear sprints. |
+| If your knees hurt, stop | Warm-up, and a reminder later in the session | Plain: if it aches, stop the low-cadence work for today and spin easy at normal cadence; don't push through. Before the last rep: "Any knee ache? Then stop here." |
+| Knee check after the ride | Cool-down | Adaptation files: if they ached, repeat this session next week instead of moving on. Library files (also ridden outside the plan): "repeat this session next time instead of stepping up", then "if it keeps coming back, stop torque work and see a professional". |
 | Can't hold the power at this cadence? | A recovery block | Lower the workout intensity a few percent rather than grinding (ERG raises the resistance as cadence drops). Zwift shows it as a percentage (100% by default) that you adjust up or down during the ride; call it "workout intensity". Never say "Trainer Difficulty", which is a different setting. Not in the SIT files: their sprints are `FreeRide`, with no power target. |
 | What the rest is | Each recovery block | Plain effort ("Easy spin at any cadence", "Active rest, about 65% FTP"). |
 

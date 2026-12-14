@@ -540,17 +540,16 @@ function renderBody(id: string) {
           <h4>Knee rules</h4>
           <ol>
             <li>
-              <strong>All low-cadence intervals are seated.</strong> Henderson's reason is less joint compression; making it a rule for every interval has no source.
+              <strong>All low-cadence intervals are seated.</strong> Henderson keeps big-gear efforts seated, mainly to recruit the glutes, and says joint compression is "a little bit less" seated. Making it a rule for every interval has no source; for big-gear sprints Henderson says standing is "clearly good", so seated SIT sprints are this site's rule.
             </li>
             <li>
               <strong>Warm up first.</strong> Every workout starts with 15–20 minutes at normal cadence. The coaches' sessions warm up for 30 minutes (Wakefield's article, EF's Rüegg session); the files shorten it for Zwift (the shorter warm-up has no source).
             </li>
             <li>
-              <strong>If your knees ache during an interval, stop the interval.</strong> Don't push through
-              (Henderson: "if it hurts, stop doing it").
+              <strong>If your knees ache, stop the low-cadence work for today</strong> and ride easy at normal cadence. Don't push through (the site's reading of Henderson's "if it hurts, stop doing it").
             </li>
             <li>
-              <strong>Knee pain after a session → repeat last week's session</strong> instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (the site's reading of Henderson's "if it hurts, stop doing it") and see a professional.
+              <strong>Knee pain after a session → ride the same session again next week</strong> instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (the site's reading of Henderson's "if it hurts, stop doing it") and see a professional.
             </li>
             <li>
               <strong>Not below 50 rpm.</strong> Making 50 rpm a floor has no source. It is the bottom of most coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before, and Henderson mentions "40 or 50 rpm" for a stronger rider without limitations. He suggests riders with limitations go nearer 70 rpm.
@@ -742,7 +741,7 @@ function renderBody(id: string) {
             <li>You weren't wrecked the next day.</li>
           </ol>
           <p>
-            Any "no" → repeat last week's session. No source gives the rule. The nearest sources are Peter Schep's "If those go well, move on" (EF, written),<Cite sourceKey="ef" /> the Roadman Cycling Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; host
+            Any "no" → ride the same session again next week. No source gives the rule. The nearest sources are Peter Schep's "If those go well, move on" (EF, written),<Cite sourceKey="ef" /> the Roadman Cycling Podcast's "push down towards that 50 rpm if your joints feel good" (media relay; host
             Anthony Walsh)<Cite sourceKey="roadman" /> and Henderson's "if it hurts, stop doing
             it".<Cite sourceKey="henderson" />
           </p>
@@ -1011,7 +1010,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'Seated only',
-    'Low-medium: Henderson (podcast): joint compression is "a little bit less" seated; making it a rule for every interval has no source',
+    'Low-medium: Henderson (podcast) keeps big-gear efforts seated, mainly for the glutes; joint compression is "a little bit less" seated; making it a rule for every interval has no source',
   ],
   [
     'The 4-week adaptation is enough',

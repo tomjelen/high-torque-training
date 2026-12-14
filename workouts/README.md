@@ -10,7 +10,7 @@ workouts/
 
 The program is an 8-week build, one session a week, with a 4-week adaptation first if you're new to torque work. The adaptation uses the two files in `High Torque - Adaptation`. The build uses four files from `High Torque - Library`, each ridden twice: Torque Endurance 3×8 (build weeks 1–2), Threshold 5×5 (weeks 3–4), TorqueMax (weeks 5–6) and HIIT 4×4 (weeks 7–8). After the build you pick freely from the whole library.
 
-All low-cadence intervals are seated. If your knees ache during an interval, stop the interval; if knee pain keeps coming back, stop torque work and see a professional. The site (high-torque.jelen.dk) and `research/training-calendar.md` have the full plan and the rule for moving on. Each subfolder becomes a named folder inside Zwift's custom workout menu.
+All low-cadence intervals are seated. If your knees ache, stop the low-cadence work for today and ride easy at normal cadence; if knee pain keeps coming back, stop torque work and see a professional. The site (high-torque.jelen.dk) and `research/training-calendar.md` have the full plan and the rule for moving on. Each subfolder becomes a named folder inside Zwift's custom workout menu.
 
 ## How to install
 

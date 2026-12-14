@@ -188,7 +188,7 @@ export default function NextSession({ step, week, nextLabel, stepEnds, onDone, o
               </ul>
             )}
             <p className="m-0 mb-4 text-neutral-600">
-              {stepEnds ? 'Any "no"' : 'Knee pain'} → ride this session again next week instead. Knee pain that keeps
+              {stepEnds ? 'Any "no"' : 'Knee pain'} → ride the same session again next week instead. Knee pain that keeps
               coming back → stop torque work and see a professional.
             </p>
             <div className="flex flex-col sm:flex-row gap-2">

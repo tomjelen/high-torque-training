@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   High Torque Training — Zwift workout
-  Last updated: 2026-12-13
+  Last updated: 2026-12-14
 
   Site:      https://high-torque.jelen.dk/
   Calendar:  https://high-torque.jelen.dk/content/workouts.md
@@ -22,9 +22,9 @@
             <textevent timeoffset="75" duration="20" message="Full research and protocol rationale at high-torque.jelen.dk" />
             <textevent timeoffset="120" duration="30" message="Why three reps: Housler's four would be a big jump in time under load at 95%. Three is a gentler first step." />
             <textevent timeoffset="240" duration="25" message="Recovery is as long as the rep: 8 minutes. Coach John Wakefield and CTS's Jim Rutberg rest the same way." />
-            <textevent timeoffset="420" duration="30" message="Stay seated for every interval. Coach Neal Henderson's reason: seated riding puts less compression on your joints." />
+            <textevent timeoffset="420" duration="30" message="Stay seated for every interval." />
             <textevent timeoffset="600" duration="25" message="Target cadence: 60-70 rpm. In ERG mode, just drop to this cadence. The trainer raises the resistance to hold 95% FTP." />
-            <textevent timeoffset="720" duration="20" message="If your knees ache at any point during an interval, stop the interval. Don't push through knee discomfort." />
+            <textevent timeoffset="720" duration="20" message="If your knees ache at any point, stop the low-cadence work for today and spin easy at normal cadence. Don't push through knee discomfort." />
             <textevent timeoffset="820" duration="20" message="Each rep is 8 minutes at 95%. Settle into a steady rhythm from the start." />
         </Warmup>
 
@@ -51,7 +51,7 @@
         <SteadyState Duration="480" Power="0.50">
             <textevent timeoffset="10" message="Recovery. Easy spin. Two down, one to go." />
             <textevent timeoffset="60" duration="30" message="At 250 W FTP, 95% at 65 rpm is about 35 Nm per pedal stroke: about the same force per stroke as 80% at 55 rpm, but held for longer and at higher power." />
-            <textevent timeoffset="300" duration="20" message="If your knees are aching, skip the final interval. Protecting the joints is always the right call on torque work." />
+            <textevent timeoffset="300" duration="20" message="Any knee ache? Then stop here and spin easy. Protecting the joints is always the right call on torque work." />
             <textevent timeoffset="420" message="Final interval in 1 minute. Seated." />
         </SteadyState>
 
@@ -63,7 +63,7 @@
 
         <Cooldown Duration="600" PowerLow="0.50" PowerHigh="0.40">
             <textevent timeoffset="30" message="Cool down. Spin easy at normal cadence." />
-            <textevent timeoffset="120" duration="25" message="Note how your knees feel. Any ache? If it keeps coming back, stop torque work and see a professional." />
+            <textevent timeoffset="120" duration="25" message="Note how your knees feel. Any ache? Then repeat this session next time instead of stepping up. If it keeps coming back, stop torque work and see a professional." />
             <textevent timeoffset="270" duration="25" message="'Torque Endurance' is the name the EVOQ coaches use for these long low-cadence intervals." />
             <textevent timeoffset="420" duration="25" message="Leave at least a full day before your next torque session. No back-to-back days." />
         </Cooldown>

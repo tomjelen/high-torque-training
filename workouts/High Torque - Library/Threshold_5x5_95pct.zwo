@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   High Torque Training — Zwift workout
-  Last updated: 2026-12-13
+  Last updated: 2026-12-14
 
   Site:      https://high-torque.jelen.dk/
   Calendar:  https://high-torque.jelen.dk/content/workouts.md
@@ -21,10 +21,10 @@
             <textevent timeoffset="30" duration="30" message="This session comes from coach Neal Henderson: 'five by five minutes at say 95% of FTP at that same 50 to 60 rpm'." />
             <textevent timeoffset="90" duration="20" message="Full research and protocol rationale at high-torque.jelen.dk" />
             <textevent timeoffset="120" duration="30" message="Short rests today: 2:30. Henderson gives threshold efforts 'typically about half time recovery', and half of 5 minutes is 2:30." />
-            <textevent timeoffset="240" duration="25" message="In Henderson's ~6-week block this threshold step comes after tempo efforts at 85% and before short efforts at 5-minute power." />
-            <textevent timeoffset="420" duration="30" message="Stay seated for every interval. Coach Neal Henderson's reason: seated riding puts less compression on your joints." />
+            <textevent timeoffset="240" duration="25" message="In Henderson's ~6-week progression this threshold step comes after tempo efforts at 85% and before short efforts at 5-minute power." />
+            <textevent timeoffset="420" duration="30" message="Stay seated for every interval." />
             <textevent timeoffset="600" duration="25" message="Target cadence: 50-60 rpm. In ERG mode, just drop to this cadence. The trainer raises the resistance to hold 95% FTP." />
-            <textevent timeoffset="780" duration="25" message="If your knees ache at any point, stop the interval. At threshold intensity, the temptation to push through is high. Don't." />
+            <textevent timeoffset="780" duration="25" message="If your knees ache at any point, stop the low-cadence work for today and spin easy at normal cadence. At threshold intensity, the temptation to push through is high. Don't." />
         </Warmup>
 
         <SteadyState Duration="300" Power="0.95" Cadence="55">
@@ -70,7 +70,7 @@
 
         <SteadyState Duration="150" Power="0.50">
             <textevent timeoffset="10" message="Recovery. Easy spin. One more interval." />
-            <textevent timeoffset="40" duration="20" message="If your knees are aching, skip the final interval. Protecting the joints is always the right call on torque work." />
+            <textevent timeoffset="40" duration="20" message="Any knee ache? Then stop here and spin easy. Protecting the joints is always the right call on torque work." />
             <textevent timeoffset="120" message="Final interval next. Seated." />
         </SteadyState>
 
@@ -82,7 +82,7 @@
 
         <Cooldown Duration="600" PowerLow="0.50" PowerHigh="0.40">
             <textevent timeoffset="30" message="Cool down. Easy spin at normal cadence." />
-            <textevent timeoffset="120" duration="25" message="Note how your knees feel. Any ache? If it keeps coming back, stop torque work and see a professional." />
+            <textevent timeoffset="120" duration="25" message="Note how your knees feel. Any ache? Then repeat this session next time instead of stepping up. If it keeps coming back, stop torque work and see a professional." />
             <textevent timeoffset="270" duration="30" message="Coach Neal Henderson: 'Generally I do about one of these sessions a week at most two', because they are 'a bit more stressful from a muscular skeletal standpoint'." />
             <textevent timeoffset="420" duration="25" message="Leave at least a full day before your next torque session. No back-to-back days." />
         </Cooldown>

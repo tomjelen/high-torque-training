@@ -27,7 +27,7 @@ export default function UsageGuidelines() {
           </ul>
           <p className="m-0 mt-2 mb-1 font-medium text-neutral-900">If any answer is no:</p>
           <ul className="m-0 pl-5 space-y-1 list-disc">
-            <li>repeat last week's session;</li>
+            <li>ride the same session again next week;</li>
             <li>if knee pain keeps coming back, stop torque work and see a professional.</li>
           </ul>
           <p className="m-0 mt-2 text-xs text-neutral-600">

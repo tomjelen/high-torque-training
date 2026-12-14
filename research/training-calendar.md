@@ -4,7 +4,7 @@ An 8-week torque build, one session a week, with a 4-week adaptation first if yo
 
 This calendar is the source of truth for **what** to ride: which workouts exist, their parameters and durations. See `high-torque-training-research.md` for **why**, and for the source behind every number. Durations are each file's total ride time, rounded to the nearest 5 minutes.
 
-All low-cadence intervals are **seated**. If your knees ache during an interval, stop the interval.
+All low-cadence intervals are **seated**. If your knees ache, stop the low-cadence work for today and ride easy at normal cadence.
 
 ---
 
@@ -42,9 +42,9 @@ After the second ride of each session, move on to the next session only if:
 - [ ] you held the cadence;
 - [ ] you weren't wrecked the next day.
 
-**Any "no" → repeat last week's session.** No source gives this rule (nearest sources: Schep's "If those go well, move on", Roadman's "if your joints feel good" (media relay), Henderson's "if it hurts, stop doing it").
+**Any "no" → ride the same session again next week.** No source gives this rule (nearest sources: Schep's "If those go well, move on", Roadman's "if your joints feel good" (media relay), Henderson's "if it hurts, stop doing it").
 
-**Knee pain → repeat last week's session** instead of moving on. If it keeps coming back, stop torque work and see a professional.
+**Knee pain → ride the same session again next week** instead of moving on. If it keeps coming back, stop torque work and see a professional.
 
 **After a break** (illness, travel): the adaptation weeks 3–4 session is a good one to come back with. A suggestion, not a rule. After a long break, restart the adaptation or the build, as you see fit.
 
