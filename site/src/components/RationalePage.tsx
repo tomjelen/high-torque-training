@@ -408,7 +408,7 @@ function renderBody(id: string) {
           <h4>Kristoffersen 2014: a null result at 40 rpm</h4>
           <p>
             22 well-trained veteran cyclists (mean age ~47), 12 weeks (full text read). The low-cadence group added 5 ×
-            6 min at 40 rpm at 73–82% of max heart rate twice a week: no significant effect on any measure. The comparison group added 90 min a week at free cadence and the same intensity, and improved within its own group (VO2max, lactate-threshold power, 30-min power); the only difference between the groups the paper reports is in the change in freely chosen cadence. 40 rpm is below this site's 50-rpm floor, intensity was set by heart rate at what the authors call zone 2 (lower than Nimmerichter's 85–90% of max heart rate), no group trained without adding anything, and the
+            6 min at 40 rpm at 73–82% of max heart rate twice a week: no significant effect on any measure. The comparison group added 90 min a week at free cadence and the same intensity, and improved within its own group (VO2max, lactate-threshold power, 30-min power); the only significant difference between the groups the paper reports is in the change in freely chosen cadence. 40 rpm is below this site's 50-rpm floor, intensity was set by heart rate at what the authors call zone 2 (they put Nimmerichter's sessions higher, at 85–90% of max heart rate), no group trained without adding anything, and the
             comparison group spent more time at the target heart rate (90 min a week against 60 min of 40-rpm
             intervals), so it is not a clean "moderate intensity doesn't work" result.
             <Cite sourceKey="kristoffersen2014" />
@@ -514,7 +514,7 @@ function renderBody(id: string) {
                   cadence: more force per stroke and fewer strokes cancelled out. In the riders with osteoarthritis, one
                   of the knee loads rose more with torque (full text).<Cite sourceKey="ebbecke2026" />
                 </li>
-                <li>Neither study went below 60 rpm. Ebbecke's highest torque was about 41.5 Nm (261 W at 60 rpm, calculated); at 250 W FTP the build's threshold and above-threshold sessions reach about 41–48 Nm (calculated), more for a stronger rider. Applying the studies to 50–55 rpm and to those torques is an extrapolation (no source). The library's SIT sprints are all-out at 50–60 rpm, so their torque is higher still; no study measured knee load there.</li>
+                <li>Neither study went below 60 rpm. Ebbecke's highest torque was about 41.5 Nm (261 W at 60 rpm, calculated); at 250 W FTP the build's threshold and above-threshold sessions reach about 41–48 Nm (calculated), more for a stronger rider. Applying the studies to 50–55 rpm and to those torques is an extrapolation (no source). The library's SIT sprints are all-out at 50–60 rpm, so their torque is higher still (no source); no study measured knee load there.</li>
                 <li>
                   A 2017 systematic review of 14 small studies of low to moderate quality found that cadence, power and
                   bike set-up change the forces around the knee, but so few studies included riders with knee pain that it could not link any of them to injury (full text).<Cite sourceKey="johnston2017" />
@@ -672,7 +672,7 @@ function renderBody(id: string) {
               8m @ 95% at 60-70rpm. Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP, but the goal is to really focus on cadence."
               <Cite sourceKey="housler" /> I start with one rep fewer (scaled: 3 reps instead of 4), same intensity.
               Why: 4 × 8 would double the time under load in one step (16 → 32 min) while power rises from 80% to 95%. 3 × 8 = 24 min of work, between CTS's ~20 min (beginner) and ~30 min (intermediate) time at intensity (CTS's dose is for 76–94% of threshold; applying it at 95% is a small extrapolation), and CTS says to progress "by adding intervals" (Rutberg, written).
-              <Cite sourceKey="ctsRutberg" /> Wakefield's ten-minute intervals go up to three or five reps (on air: "typically, the maximum I do"; the episode page: "between three and five"), so three reps is inside his range. Torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
+              <Cite sourceKey="ctsRutberg" /> Wakefield does his ten-minute intervals as three or five reps, after a first-time 4 × 4 (on air: "I either do three or five by tens"; the episode page: "between three and five"), so three reps is inside his range. Torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
               time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast; Bobo claims only "TorqueMax".<Cite sourceKey="evoqPodcast" />
             </li>
             <li>
