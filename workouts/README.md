@@ -35,7 +35,7 @@ In ERG mode (the default in Zwift workouts), the trainer holds the power for you
 
 If your cadence sags below target, lower the workout intensity a few percent rather than grinding (no source; from the author's own riding). At low cadence, ERG can spiral: cadence sags, resistance climbs, cadence sags more. See "Riding it in Zwift: ERG and adapting to the day" in the research document.
 
-Riding by feel in level or resistance mode is a fine alternative: CTS (Jim Rutberg) prefers it to ERG for these intervals.
+Riding in level or resistance mode, holding the power yourself, is a fine alternative: CTS (Jim Rutberg) prefers it to ERG for these intervals.
 
 The max-effort sprints are the exception: they are `FreeRide` blocks, so ERG is off and you do pick a gear (a hard one where the cadence target is 50–60 rpm).
 

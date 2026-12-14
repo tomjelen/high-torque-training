@@ -184,15 +184,15 @@ function renderBody(id: string) {
           <p>The honest summary of the studies below:</p>
           <ul>
             <li>
-              <strong>High intensity at low cadence</strong> has one small positive trial against free cadence (Hebisz 2024), and an older, smaller trial of low-cadence sprints mixed with jumps points the same way (Paton 2009, abstract only).
+              <strong>High intensity at low cadence</strong> has one small positive trial against free cadence (Hebisz 2024), and an older, smaller trial of low-cadence sprints mixed with jumps points the same way (Paton 2009, abstract only; compared with 110–120 rpm, not free cadence).
             </li>
             <li>
-              <strong>Near-maximal force efforts</strong> have two positive trials from one research group: Barranco-Gil and Pallarés 2025 (two papers on one trial) for strength and sprint power, and de Pablos 2026 (HIGH-Load) for sprint power and thigh-muscle size. In de Pablos 2026 the difference between the high- and low-load groups was not statistically significant. No library workout
+              <strong>Near-maximal force efforts</strong> have two positive trials from one research group: Barranco-Gil and Pallarés 2025 (two papers on one trial) for strength and sprint power, against a control group of lifters who had stopped lifting, and de Pablos 2026 (HIGH-Load) for sprint power and thigh-muscle size. In de Pablos 2026 the difference between the high- and low-load groups was not statistically significant. No library workout
               uses this format.
             </li>
             <li>
               <strong>Moderate, threshold-level torque sessions</strong> have thin and mixed evidence: a small,
-              tentative positive result (Nimmerichter 2012), a null result at 40 rpm (Kristoffersen 2014), de Pablos'
+              tentative positive result (Nimmerichter 2012), a null result at 40 rpm and an intensity its authors call zone 2 (Kristoffersen 2014), de Pablos'
               low-load group (5 × 4 min at about 80–85% FTP, estimated, and 50 rpm), which showed no significant change within the
               group but did beat the control group on one measure, and the same protocol in an earlier trial by that
               group, which changed nothing (de Pablos 2025, conference abstract).
@@ -396,8 +396,7 @@ function renderBody(id: string) {
           <p>
             18 male cyclists, 4 weeks, twice a week (abstract only): six 5-minute bouts at the power of the
             respiratory compensation point (roughly threshold), one group uphill at 60 rpm, one on the flat at 100
-            rpm, plus a control group. Lab tests showed "no significant group effects". In field time trials the
-            60-rpm group gained 4.4% uphill and 1.5% on the flat; the 100-rpm group −1.3% uphill and +2.6% on the
+            rpm, plus a control group. Lab tests showed "no significant group effects". In 20-minute uphill and flat time trials the 60-rpm group gained 4.4% uphill and 1.5% on the flat; the 100-rpm group −1.3% uphill and +2.6% on the
             flat; control +4.0% uphill and −3.5% on the flat. Only the 60-rpm group improved on both, but control
             gained almost as much uphill, and on the flat the 100-rpm group gained more. Cadence and terrain changed
             together (60 rpm uphill, 100 rpm on the flat), so the study can't separate the two. The authors say the
@@ -409,8 +408,7 @@ function renderBody(id: string) {
           <h4>Kristoffersen 2014: a null result at 40 rpm</h4>
           <p>
             22 well-trained veteran cyclists (mean age ~47), 12 weeks (full text read). The low-cadence group added 5 ×
-            6 min at 40 rpm at 73–82% of max heart rate twice a week: no significant effect on any measure. The comparison group added 90 min a week at free cadence and the same intensity, and improved within its own group (VO2max, lactate-threshold power, 30-min power); the paper reports no significant difference between the groups except in the change in freely chosen cadence. 40 rpm is below
-            this site's 50-rpm floor, intensity was set by heart rate, no group trained without adding anything, and the
+            6 min at 40 rpm at 73–82% of max heart rate twice a week: no significant effect on any measure. The comparison group added 90 min a week at free cadence and the same intensity, and improved within its own group (VO2max, lactate-threshold power, 30-min power); the only difference between the groups the paper reports is in the change in freely chosen cadence. 40 rpm is below this site's 50-rpm floor, intensity was set by heart rate at what the authors call zone 2 (lower than Nimmerichter's 85–90% of max heart rate), no group trained without adding anything, and the
             comparison group spent more time at the target heart rate (90 min a week against 60 min of 40-rpm
             intervals), so it is not a clean "moderate intensity doesn't work" result.
             <Cite sourceKey="kristoffersen2014" />
@@ -435,8 +433,7 @@ function renderBody(id: string) {
               <Cite sourceKey="evoq" />
             </li>
             <li>
-              <strong>CTS (Adam Pulford, video):</strong> low cadence at lower power "doesn't make you
-              stronger"; go harder than zone 2 to see a benefit.<Cite sourceKey="ctsPulford" />
+              <strong>CTS (Adam Pulford, video):</strong> low cadence at lower power "doesn't make you stronger"; "in my opinion, you should go harder than zone two in order to see benefit here."<Cite sourceKey="ctsPulford" />
             </li>
             <li>
               <strong>CTS (Jim Rutberg, written):</strong> tempo or sweet-spot power, 76–85% or 88–94% of threshold,
@@ -471,8 +468,7 @@ function renderBody(id: string) {
             <Cite sourceKey="henderson" />
           </p>
           <p>
-            The exception is near-maximal efforts. In one trial, 5 sets of 7 all-out seated pedal strokes at 40–50
-            rpm, twice a week for 10 weeks, matched full squats at the same relative load for strength, Wingate sprint power and thigh-muscle size, measured against a control group of experienced lifters who had stopped their gym work and lost strength; the on-bike group's thigh-muscle gain was a non-significant trend within the group (Barranco-Gil 2025, abstract only; Pallarés 2025, full text; two papers from
+            The exception is near-maximal efforts. In one trial, 5 sets of 7 all-out seated pedal strokes in a heavy gear (43 rpm in the paper's example), twice a week for 10 weeks, matched full squats at the same relative load for strength, Wingate sprint power and thigh-muscle size, measured against a control group of experienced lifters who had stopped their gym work and lost strength; the on-bike group's thigh-muscle gain was a non-significant trend within the group (Barranco-Gil 2025, abstract only; Pallarés 2025, full text; two papers from
             the same trial).<Cite sourceKey="barrancoGil2025" />
             <Cite sourceKey="pallares2025" /> No library workout is like that.
           </p>
@@ -510,7 +506,7 @@ function renderBody(id: string) {
               <ul>
                 <li>
                   At second-threshold power, 90 rpm gave a 29% smaller kneecap (patellofemoral) compressive force than 70
-                  rpm in 12 competitive cyclists, and at 90 rpm maximal power gave 18% more than threshold power. The main knee-joint (tibiofemoral) forces were "not largely affected" (abstract only).<Cite sourceKey="bini2013" />
+                  rpm in 12 competitive cyclists, and at 90 rpm maximal power gave 18% more kneecap force than threshold power. The main knee-joint (tibiofemoral) forces were "not largely affected" (abstract only).<Cite sourceKey="bini2013" />
                 </li>
                 <li>
                   In 56 recreational cyclists (19 with knee osteoarthritis), riding seated at 60, 80 and 100 rpm, crank
@@ -518,13 +514,13 @@ function renderBody(id: string) {
                   cadence: more force per stroke and fewer strokes cancelled out. In the riders with osteoarthritis, one
                   of the knee loads rose more with torque (full text).<Cite sourceKey="ebbecke2026" />
                 </li>
-                <li>Neither study went below 60 rpm. Ebbecke's highest torque was about 41.5 Nm (261 W at 60 rpm, calculated); at 250 W FTP the build's threshold and above-threshold sessions reach about 41–48 Nm (calculated), more for a stronger rider. Applying the studies to 50–55 rpm and to those torques is an extrapolation (no source).</li>
+                <li>Neither study went below 60 rpm. Ebbecke's highest torque was about 41.5 Nm (261 W at 60 rpm, calculated); at 250 W FTP the build's threshold and above-threshold sessions reach about 41–48 Nm (calculated), more for a stronger rider. Applying the studies to 50–55 rpm and to those torques is an extrapolation (no source). The library's SIT sprints are all-out at 50–60 rpm, so their torque is higher still; no study measured knee load there.</li>
                 <li>
                   A 2017 systematic review of 14 small studies of low to moderate quality found that cadence, power and
                   bike set-up change the forces around the knee, but so few studies included riders with knee pain that it could not link any of them to injury (full text).<Cite sourceKey="johnston2017" />
                 </li>
                 <li>
-                  In one 10-week trial of near-maximal seated efforts (7 all-out strokes from a standstill, 40–50 rpm),
+                  In one 10-week trial of near-maximal seated efforts (7 all-out strokes from a standstill, in a heavy gear),
                   no injuries were recorded in well-trained men (full text).<Cite sourceKey="pallares2025" /> No library
                   workout uses that format, and riders with knee history weren't studied.
                 </li>
@@ -634,14 +630,13 @@ function renderBody(id: string) {
           </p>
           <p>
             <strong>Who rides it (no source).</strong> Riders new to torque work. The coaches' entry sessions are for them:
-            Wakefield's advice for "someone new to this kind of work", Henderson's efforts for riders just starting, Schep's "Begin
+            Wakefield's advice for "someone new to this kind of work" (episode page), Henderson's efforts for riders just starting, Schep's "Begin
             with". If you already ride seated low-cadence intervals and your knees are fine with them, you can start at
             the build. No source says who can skip an entry phase.
           </p>
           <ul>
             <li>
-              <strong>Weeks 1–2</strong> rest on John Wakefield (That Triathlon Show #465): riders
-              new to torque work start "at 60–65 rpm", do "four repetitions of four minutes each" the first time, take
+              <strong>Weeks 1–2</strong> rest on John Wakefield (That Triathlon Show #465; the quotes are from the episode page): riders new to torque work start "at 60–65 rpm", do "four repetitions of four minutes" the first time, take
               "equal rest", and stay "below threshold".<Cite sourceKey="wakefieldTts465" /> Wakefield gives no %FTP. 80% sits inside Henderson's 75–85% and Schep's 80–85%; no source picks the point. Peter Schep's written entry session ("Begin with
               strength training sessions at 60 rpms at 80 to 85% of your FTP for 15 minutes") is almost the same
               session: the strongest single anchor for weeks 1–2.<Cite sourceKey="ef" />
@@ -678,9 +673,8 @@ function renderBody(id: string) {
               8m @ 95% at 60-70rpm. Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP, but the goal is to really focus on cadence."
               <Cite sourceKey="housler" /> I start with one rep fewer (scaled: 3 reps instead of 4), same intensity.
               Why: 4 × 8 would double the time under load in one step (16 → 32 min) while power rises from 80% to 95%. 3 × 8 = 24 min of work, between CTS's ~20 min (beginner) and ~30 min (intermediate) time at intensity (CTS's dose is for 76–94% of threshold; applying it at 95% is a small extrapolation), and CTS says to progress "by adding intervals" (Rutberg, written).
-              <Cite sourceKey="ctsRutberg" /> Wakefield typically uses three to five reps for his ten-minute
-              intervals ("between three and five repetitions"), so three reps is the low end of his range. Torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
-              time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast, which treats it as a name already in use; Bobo claims only "TorqueMax".<Cite sourceKey="evoqPodcast" />
+              <Cite sourceKey="ctsRutberg" /> Wakefield's ten-minute intervals go up to three or five reps (on air: "typically, the maximum I do"; the episode page: "between three and five"), so three reps is inside his range. Torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
+              time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast; Bobo claims only "TorqueMax".<Cite sourceKey="evoqPodcast" />
             </li>
             <li>
               <strong>Build weeks 3–4, Threshold 5 × 5.</strong> Henderson: "move into threshold, say
@@ -882,8 +876,7 @@ function renderBody(id: string) {
             (at 80%) are the low-stakes place to learn it.
           </p>
           <p>
-            <strong>Riding by feel is a fine alternative.</strong> CTS (Rutberg, written) prefers "level" or
-            "resistance" mode to ERG for these intervals, and says ERG can help beginners focus on cadence.
+            <strong>Riding without ERG is a fine alternative.</strong> CTS (Rutberg, written) prefers "level" or "resistance" mode to ERG for these intervals, so you learn to hold the target power and cadence yourself, and says ERG can help beginners focus on cadence.
             <Cite sourceKey="ctsRutberg" /> On the EVOQ podcast the advice is to ride by effort or
             a torque number: "ignore the watts a little bit and just make it hard".<Cite sourceKey="evoqPodcast" />
           </p>
@@ -994,19 +987,19 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'The best evidence is for hard efforts at low cadence (high power or near-maximal force)',
-    'Low-medium: Hebisz 2024 for high power (one study; Paton 2009, abstract only, points the same way); de Pablos 2026 HIGH-Load and Barranco-Gil/Pallarés 2025 for near-maximal force (one research group; HIGH vs LOW not significant)',
+    'Low-medium: Hebisz 2024 for high power (one study; Paton 2009, abstract only, against 110–120 rpm, points the same way); de Pablos 2026 HIGH-Load and Barranco-Gil/Pallarés 2025 for near-maximal force (one research group; HIGH vs LOW not significant)',
   ],
   [
     'Moderate, threshold-level torque sessions help',
-    'Low: thin and mixed (Nimmerichter 2012 small positive; Kristoffersen 2014 null at 40 rpm; de Pablos 2026 LOW-Load no significant within-group change but beat control on Wingate mean power; de Pablos 2025 null, conference abstract)',
+    'Low: thin and mixed (Nimmerichter 2012 small positive; Kristoffersen 2014 null at 40 rpm and zone 2; de Pablos 2026 LOW-Load no significant within-group change but beat control on Wingate mean power; de Pablos 2025 null, conference abstract)',
   ],
   [
     'Adding torque sessions to normal training helps',
-    'Low-medium for near-maximal efforts (de Pablos 2026 HIGH-Load, abstract only; Barranco-Gil/Pallarés 2025); Low for moderate torque intervals (de Pablos 2026 LOW-Load beat control on one measure; de Pablos 2025 null). All these trials added 2 sessions a week, not 1',
+    'Low-medium for near-maximal efforts (de Pablos 2026 HIGH-Load, abstract only; Barranco-Gil/Pallarés 2025); Low for moderate torque intervals (de Pablos 2026 LOW-Load beat control on one measure; de Pablos 2025 null). All these trials used 2 sessions a week, not 1. In de Pablos 2025 and Pallarés 2025 total cycling hours were matched to the control group, and the Pallarés control group were lifters who had stopped lifting',
   ],
   [
     'Zone 2 low-cadence work is too easy to count',
-    'Medium: EVOQ (written, "probably"), CTS (Pulford, video); no trial. Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones',
+    'Low-medium: EVOQ (written, "probably"), CTS (Pulford, video, "in my opinion"); no trial. Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones',
   ],
   [
     'Torque intervals are not strength training',
@@ -1014,7 +1007,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'Knee load per pedal stroke rises with torque, so at low cadence',
-    "Medium: Bini & Hume 2013 (70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm (and above Ebbecke's ~42 Nm) is an extrapolation (no source); load per hour did not rise at low cadence; no study links cadence to knee injury; Hebisz 2024 did not monitor injuries",
+    "Medium: Bini & Hume 2013 (kneecap force, 70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm (and above Ebbecke's ~42 Nm) is an extrapolation (no source); load per hour did not rise at low cadence; a 2017 review could not link cadence to knee injury, as too few studies included riders with knee pain (Johnston 2017); Hebisz 2024 did not monitor injuries",
   ],
   [
     'Seated only',
@@ -1042,7 +1035,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     '1–2 sessions a week, not on consecutive days',
-    'Medium for 1–2 a week: CTS (Pulford, video), EVOQ (written), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders)',
+    'Medium for 1–2 a week: CTS (Pulford, video, "for a few weeks"), EVOQ (written), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders)',
   ],
   [
     'About one session a month maintains the gains',

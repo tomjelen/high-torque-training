@@ -10,7 +10,7 @@ export const RATIONALE_SECTIONS: RationaleSection[] = [
   { id: 'sources', heading: 'How to read the sources' },
   { id: 'core', heading: 'The core idea' },
   { id: 'evidence', heading: 'The evidence: thin and mixed' },
-  { id: 'floor', heading: "Intensity floor: Zone 2 torque work doesn't count" },
+  { id: 'floor', heading: 'Intensity floor: coaches say go above zone 2' },
   { id: 'gym', heading: 'Torque intervals and the gym' },
   { id: 'knee', heading: 'Knee safety' },
   { id: 'build', heading: 'The plan: adaptation and build' },
