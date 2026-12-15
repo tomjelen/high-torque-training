@@ -406,8 +406,7 @@ function renderBody(id: string) {
           <h4>Kristoffersen 2014: a null result at 40 rpm</h4>
           <p>
             22 well-trained veteran cyclists (mean age ~47), 12 weeks (full text read). The low-cadence group added 5 ×
-            6 min at 40 rpm at 73–82% of max heart rate twice a week: no significant effect on any measure. The comparison group added 90 min a week at free cadence and the same intensity, and improved within its own group (VO2max, lactate-threshold power, 30-min power); the only significant difference between the groups the paper reports is in the change in freely chosen cadence. 40 rpm is below this site's 50-rpm floor, intensity was set by heart rate at what the authors call zone 2 (they put Nimmerichter's sessions higher, at 85–90% of max heart rate), no group trained without adding anything, and the
-            comparison group spent more time at the target heart rate (90 min a week against 60 min of 40-rpm
+            6 min at 40 rpm at 73–82% of max heart rate twice a week: no significant effect on any measure. The comparison group added 90 min a week at free cadence and the same intensity, and improved within its own group (VO2max, lactate-threshold power, 30-min power); the only significant difference between the groups the paper reports is in the change in freely chosen cadence. 40 rpm is below this site's 50-rpm floor, intensity was set by heart rate at what the authors call zone 2 (they put Nimmerichter's sessions higher, at 85–90% of max heart rate), no group trained without adding anything, and the comparison group was prescribed more time at the target heart rate (90 min a week against 60 min of 40-rpm
             intervals), so it is not a clean "moderate intensity doesn't work" result.
             <Cite sourceKey="kristoffersen2014" />
           </p>
@@ -992,7 +991,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'Zone 2 low-cadence work is too easy to count',
-    'Low-medium: EVOQ (written, "probably"), CTS (Pulford, video, "in my opinion"); no trial compares zone 2 with harder low-cadence work (the Kristoffersen 2014 null, at what its authors call zone 2, is confounded by 40 rpm and by the comparison group spending more time at the target heart rate). Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones',
+    'Low-medium: EVOQ (written, "probably"), CTS (Pulford, video, "in my opinion"); no trial compares zone 2 with harder low-cadence work (the Kristoffersen 2014 null, at what its authors call zone 2, is confounded by 40 rpm and by the comparison group being prescribed more time at the target heart rate). Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones',
   ],
   [
     'Torque intervals are not strength training',
