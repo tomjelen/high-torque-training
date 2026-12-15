@@ -42,7 +42,7 @@ export default function UsageGuidelines() {
           <h4 className="text-sm font-medium text-neutral-900 mb-2 mt-0">Breaks and restarting</h4>
           <ul className="m-0 pl-5 space-y-1 list-disc">
             <li>
-              After a break (illness, travel), the adaptation weeks 3–4 session is a good one to come back with. A suggestion.
+              After a break (illness, travel), the adaptation weeks 3–4 session is a good one to come back with. A suggestion (no source).
             </li>
             <li>
               After a long break, restart the adaptation or the build, as you see fit: the plan's{' '}

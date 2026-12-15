@@ -73,7 +73,7 @@ const ROUTES = [
     primaryMd: '/content/workouts.md',
     primaryDescription: 'the workout library and training calendar (what to do)',
     secondaryMd: '/content/rationale.md',
-    secondaryDescription: 'the rationale behind the workouts (why it works)',
+    secondaryDescription: 'the rationale behind the workouts (the reasoning and evidence, including where it is thin)',
     noscriptIntro: 'The home page is the training plan (an 8-week build, with a 4-week adaptation first for riders new to torque work).',
     ogType: 'website',
     schema: ({ title, description }, canonical) => ({
@@ -93,7 +93,7 @@ const ROUTES = [
     primaryMd: '/content/workouts.md',
     primaryDescription: 'the workout library and training calendar (what to do)',
     secondaryMd: '/content/rationale.md',
-    secondaryDescription: 'the rationale behind the workouts (why it works)',
+    secondaryDescription: 'the rationale behind the workouts (the reasoning and evidence, including where it is thin)',
     noscriptIntro: 'This page is the free-choice workout library (for after the plan) and a session log.',
     ogType: 'website',
     schema: ({ title, description }, canonical) => ({
@@ -111,7 +111,7 @@ const ROUTES = [
     outputs: ['dist/rationale.html', 'dist/rationale/index.html'],
     marker: 'Hebisz',
     primaryMd: '/content/rationale.md',
-    primaryDescription: 'the rationale behind the workouts (why it works)',
+    primaryDescription: 'the rationale behind the workouts (the reasoning and evidence, including where it is thin)',
     secondaryMd: '/content/workouts.md',
     secondaryDescription: 'the workout library and training calendar (what to do)',
     noscriptIntro: 'This page explains the rationale behind the workouts.',

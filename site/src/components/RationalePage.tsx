@@ -105,7 +105,7 @@ function renderBody(id: string) {
     case 'sources':
       return (
         <>
-          <p>Every study and coach source on this page carries one of four trust categories (Zwift's support pages, cited only for how the app works, are product documentation):</p>
+          <p>Every source except Zwift's support pages (cited only for how the app works; product documentation) carries one of four trust categories:</p>
           <div className="table-scroll" role="region" aria-label="How to read the sources" tabIndex={0}>
           <table>
             <thead>
@@ -518,7 +518,7 @@ function renderBody(id: string) {
                 </li>
                 <li>
                   In one 10-week trial of near-maximal seated efforts (7 all-out strokes from a standstill, in a heavy gear),
-                  no injuries were recorded in well-trained men (full text).<Cite sourceKey="pallares2025" /> No library
+                  no injuries were recorded in well-trained men who were experienced lifters (full text).<Cite sourceKey="pallares2025" /> No library
                   workout uses that format, and riders with knee history weren't studied.
                 </li>
               </ul>
@@ -619,7 +619,7 @@ function renderBody(id: string) {
 
           <h4>Adaptation (4 weeks)</h4>
           <p>
-            <strong>Goal:</strong> get the knees, tendons and legs used to low-cadence force at a controlled,
+            <strong>Goal:</strong> get the knees and legs used to low-cadence force at a controlled,
             below-threshold effort before the build sessions.
           </p>
           <p>
@@ -667,7 +667,7 @@ function renderBody(id: string) {
               8m @ 95% at 60-70rpm. Eventually move to 50-60rpm, and extend out to 3 x 15m. Aim for 90-105% FTP, but the goal is to really focus on cadence."
               <Cite sourceKey="housler" /> I start with one rep fewer (scaled: 3 reps instead of 4), same intensity.
               Why: 4 × 8 would double the time under load in one step (16 → 32 min) while power rises from 80% to 95%. 3 × 8 = 24 min of work, between CTS's ~20 min (beginner) and ~30 min (intermediate) time at intensity (CTS's dose is for 76–94% of threshold; applying it at 95% is a small extrapolation), and CTS says to progress "by adding intervals" (Rutberg, written).
-              <Cite sourceKey="ctsRutberg" /> Wakefield does his ten-minute intervals as three or five reps, after a first-time 4 × 4 (on air: "I either do three or five by tens"; the episode page: "between three and five"), so three reps is inside his range. Torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
+              <Cite sourceKey="ctsRutberg" /> Wakefield does his ten-minute intervals as three or five reps (on air: "I either do three or five by tens"; the episode page: "between three and five"), so three reps is inside his range. Torque stays about the same as adaptation week 4 (~35 Nm at 95% and 65 rpm), but
               time under load rises from 16 to 24 min and power from 80% to 95%. So these two weeks are harder than adaptation weeks 3–4, not "the same force, longer". The name "Torque Endurance" is the one used on the EVOQ podcast; Bobo claims only "TorqueMax".<Cite sourceKey="evoqPodcast" />
             </li>
             <li>
@@ -743,7 +743,7 @@ function renderBody(id: string) {
 
           <h4>After a break</h4>
           <p>
-            After illness or travel, the adaptation weeks 3–4 session is a good one to come back with. This is a suggestion, not a rule. After a long break, restart the adaptation or the build, as you see fit.
+            After illness or travel, the adaptation weeks 3–4 session is a good one to come back with. This is a suggestion (no source), not a rule. After a long break, restart the adaptation or the build, as you see fit.
           </p>
         </>
       )
@@ -979,7 +979,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'The best evidence is for hard efforts at low cadence (high power or near-maximal force)',
-    'Low-medium: Hebisz 2024 for high power (one study; Paton 2009, abstract only, against 110–120 rpm, points the same way); de Pablos 2026 HIGH-Load and Barranco-Gil/Pallarés 2025 for near-maximal force (one research group; HIGH vs LOW not significant)',
+    'Low-medium: Hebisz 2024 for high power (one study; Paton 2009, abstract only, against 110–120 rpm, points the same way); de Pablos 2026 HIGH-Load and Barranco-Gil/Pallarés 2025 for near-maximal force (one research group; HIGH vs LOW not significant; the Pallarés control group were lifters who had stopped lifting)',
   ],
   [
     'Moderate, threshold-level torque sessions help',
@@ -1030,7 +1030,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
     'Medium for 1–2 a week: CTS (Pulford, video, "for a few weeks"), EVOQ (written, base season), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders)',
   ],
   [
-    'About one session a month maintains the gains',
+    'About one session a month is enough to maintain',
     'Low-medium: EVOQ (written, about the race season); no trial',
   ],
   [

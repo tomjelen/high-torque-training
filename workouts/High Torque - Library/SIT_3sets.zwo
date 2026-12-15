@@ -171,6 +171,7 @@
 
         <Cooldown Duration="900" PowerLow="0.50" PowerHigh="0.40">
             <textevent timeoffset="10" message="12 sprints done: the study's weeks 5-8 sprint volume." />
+            <textevent timeoffset="150" duration="20" message="Spin easy at normal cadence." />
             <textevent timeoffset="300" duration="25" message="Note how your knees feel. Any ache? Then repeat this session next time instead of stepping up. If it keeps coming back, stop torque work and see a professional." />
             <textevent timeoffset="480" duration="25" message="Leave at least a full day before your next torque session. No back-to-back days." />
         </Cooldown>

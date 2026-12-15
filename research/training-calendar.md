@@ -61,7 +61,7 @@ After the second ride of each session, move on to the next session only if:
 
 **Knee pain → ride the same session again next week** instead of moving on. If it keeps coming back, stop torque work and see a professional.
 
-**After a break** (illness, travel): the adaptation weeks 3–4 session is a good one to come back with. A suggestion, not a rule. After a long break, restart the adaptation or the build, as you see fit.
+**After a break** (illness, travel): the adaptation weeks 3–4 session is a good one to come back with. A suggestion (no source), not a rule. After a long break, restart the adaptation or the build, as you see fit.
 
 | Week | Workout | Date | Knees fine? | Cadence held? | Fine next day? | Notes |
 |---|---|---|---|---|---|---|
