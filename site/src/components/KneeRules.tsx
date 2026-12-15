@@ -28,7 +28,7 @@ export default function KneeRules() {
             <strong className="text-neutral-900">Warm up first.</strong> Every workout starts with 15–20 minutes at normal cadence.
           </li>
           <li>
-            <strong className="text-neutral-900">If your knees ache, stop the low-cadence work for today.</strong> Ride easy at normal cadence (end the workout, or switch ERG off); don't push through.
+            <strong className="text-neutral-900">If your knees ache, stop the low-cadence work for today.</strong> Ride easy at normal cadence (end the workout, or switch ERG off from the action bar); don't push through.
           </li>
           <li>
             <strong className="text-neutral-900">Knee pain after a session → ride the same session again next week</strong> instead of moving on. If it keeps coming back, stop torque work and see a professional.
@@ -47,7 +47,7 @@ export default function KneeRules() {
           <Link to="/rationale#knee" className="text-accent hover:underline">rationale page</Link>.
         </p>
         <p className="mt-2 mb-0 text-xs text-neutral-600">
-          Not for riders with a history of overuse injuries, particularly knee pain (coaching company EVOQ.BIKE). Knees struggling with it? Coach Neal Henderson pairs big-gear work with gym strength work ("if you haven't done the gym work, well, this might be too much for you"), and for riders who can't do gym work he goes nearer 70 rpm.
+          Not for riders with a history of overuse injuries, particularly knee pain (coaching company EVOQ.BIKE). Knees struggling with it? Coach Neal Henderson pairs big-gear work with gym strength work ("if you haven't done the gym work, well, this might be too much for you"), and for riders with limitations who can't do gym work he goes nearer 70 rpm.
         </p>
       </div>
     </details>

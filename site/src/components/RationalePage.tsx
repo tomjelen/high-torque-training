@@ -447,7 +447,7 @@ function renderBody(id: string) {
             and CTS both say to go harder than zone 2. No trial has tested where the floor lies.
           </p>
           <p>
-            Wakefield, the source for adaptation weeks 1–2, puts his efforts "below thresholds", at "upper zone 2 into middle zone 3" on his own zone model (on air; the episode page says "below threshold" and puts four-minute efforts at "upper zone 2"). Zone boundaries differ between models, so "zone 2" is not one number.
+            Wakefield, the source for adaptation weeks 1–2, puts his efforts "below thresholds", at "upper zone 2 into middle zone 3" on his own zone model (on air; the episode page says "below threshold" and puts four-minute efforts in upper zone 2). Zone boundaries differ between models, so "zone 2" is not one number.
             The plan's 80% FTP sits inside Henderson's and Schep's ranges; no source picks the exact point.
             <Cite sourceKey="wakefieldTts465" />
           </p>
@@ -763,8 +763,7 @@ function renderBody(id: string) {
               intervals on back-to-back days".<Cite sourceKey="ctsRutberg" /> Henderson:
               "Generally I do about one of these sessions a week at most two", because it is "a bit more stressful
               from a muscular skeletal standpoint"; he has never asked anyone to do two days in a row, though he adds
-              "maybe it could work".<Cite sourceKey="henderson" /> EVOQ (written): start with one day a week and work
-              up to two.<Cite sourceKey="evoq" />
+              "maybe it could work".<Cite sourceKey="henderson" /> EVOQ (written): in base season, start with one day a week and work up to two (in season it gives 1–2 a month).<Cite sourceKey="evoq" />
             </li>
           </ul>
           <p>
@@ -993,7 +992,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'Zone 2 low-cadence work is too easy to count',
-    'Low-medium: EVOQ (written, "probably"), CTS (Pulford, video, "in my opinion"); no trial compares intensities (the Kristoffersen 2014 null, at what its authors call zone 2, is confounded by 40 rpm and by the extra training in the comparison group). Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones',
+    'Low-medium: EVOQ (written, "probably"), CTS (Pulford, video, "in my opinion"); no trial compares zone 2 with harder low-cadence work (the Kristoffersen 2014 null, at what its authors call zone 2, is confounded by 40 rpm and by the comparison group spending more time at the target heart rate). Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones',
   ],
   [
     'Torque intervals are not strength training',
@@ -1029,7 +1028,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     '1–2 sessions a week, not on consecutive days',
-    'Medium for 1–2 a week: CTS (Pulford, video, "for a few weeks"), EVOQ (written), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders)',
+    'Medium for 1–2 a week: CTS (Pulford, video, "for a few weeks"), EVOQ (written, base season), Henderson (podcast); no trial. Never on consecutive days for every rider has no source (CTS says it for beginner and intermediate riders)',
   ],
   [
     'About one session a month maintains the gains',

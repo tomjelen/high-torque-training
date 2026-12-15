@@ -125,8 +125,8 @@
         <SteadyState Duration="1500" Power="0.65">
             <textevent timeoffset="10" message="Set 2 complete. 25 minutes active rest before the final set." />
             <textevent timeoffset="120" duration="25" message="Two sets done. The third set is what the study added in weeks 5-8." />
-            <textevent timeoffset="600" message="10 minutes. Knee check. Anything joint-related, not muscle burn?" />
-            <textevent timeoffset="900" duration="20" message="15 minutes into the rest. If anything feels wrong in the knees, skip set 3. Eight sprints is still a good session." />
+            <textevent timeoffset="600" duration="15" message="10 minutes. Knee check. Anything joint-related, not muscle burn?" />
+            <textevent timeoffset="900" duration="25" message="15 minutes into the rest. If anything feels wrong in the knees, skip set 3: end the workout, or switch ERG off and spin easy. Eight sprints is still a good session." />
             <textevent timeoffset="1380" message="2 minutes to set 3. Last set. Find your gear." />
             <textevent timeoffset="1470" message="30 seconds. Everything you have left. Seated. Maximal." />
         </SteadyState>

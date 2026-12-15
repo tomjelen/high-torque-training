@@ -21,7 +21,7 @@ export default function AfterBuild() {
           <p className="m-0 text-neutral-700">
             Combining these has no source: Jim Rutberg of the coaching company CTS says beginner and intermediate riders
             should separate these workouts "by at least a full day"; coach Neal Henderson does "about one of these sessions a week at most two"; the coaching
-            company EVOQ says to start with one a week and work up to two.
+            company EVOQ says to start with one a week and work up to two in base season (1–2 a month in season).
             <Cite sourceKey="ctsRutberg" />
             <Cite sourceKey="henderson" />
             <Cite sourceKey="evoq" />

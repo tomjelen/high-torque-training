@@ -77,7 +77,7 @@
 
         <SteadyState Duration="600" Power="0.50">
             <textevent timeoffset="0" message="Recovery. 10 minutes, easy spin. Last set coming." />
-            <textevent timeoffset="120" duration="25" message="Two sets done. If your knees feel anything joint-related, skip set 3. Two sets is still a meaningful session." />
+            <textevent timeoffset="120" duration="25" message="Two sets done. If your knees feel anything joint-related, skip set 3: end the workout, or switch ERG off and spin easy. Two sets is still a meaningful session." />
             <textevent timeoffset="300" duration="25" message="Rüegg's own tip: focus on a target torque number, in Nm." />
             <textevent timeoffset="480" message="Final set in 2 minutes." />
             <textevent timeoffset="540" message="Drop to 50-60 rpm. STAY SEATED for the 5-minute effort." />

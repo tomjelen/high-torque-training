@@ -17,7 +17,7 @@ Henderson keeps most big-gear efforts seated and says "if it hurts, stop doing i
 
 **Not for:** riders with a history of overuse injuries, particularly knee pain (EVOQ.BIKE).
 
-Knees struggling with it? Henderson pairs big-gear work with gym strength work ("if you haven't done the gym work, well, this might be too much for you"), and for riders who can't do gym work he goes nearer 70 rpm.
+Knees struggling with it? Henderson pairs big-gear work with gym strength work ("if you haven't done the gym work, well, this might be too much for you"), and for riders with limitations who can't do gym work he goes nearer 70 rpm.
 
 ---
 
