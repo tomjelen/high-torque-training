@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   High Torque Training — Zwift workout
-  Last updated: 2026-12-14
+  Last updated: 2026-12-15
 
   Site:      https://high-torque.jelen.dk/
   Calendar:  https://high-torque.jelen.dk/content/workouts.md
@@ -24,7 +24,7 @@
             <textevent timeoffset="240" duration="30" message="Today: three sets, the low end of EF's three to five." />
             <textevent timeoffset="360" duration="30" message="Peter Schep (EF Head of Performance): start at 60 rpm and 80-85% FTP, then threshold, then above threshold. Recreational riders 'need to proceed cautiously to limit the risk of injury.'" />
             <textevent timeoffset="570" duration="30" message="Stay seated for the 5-minute efforts." />
-            <textevent timeoffset="690" duration="20" message="If your knees ache at any point, stop the low-cadence work for today and spin easy at normal cadence. Don't push through knee discomfort." />
+            <textevent timeoffset="690" duration="20" message="If your knees ache at any point, stop the low-cadence work for today and spin easy at normal cadence: end the workout, or switch ERG off. Don't push through knee discomfort." />
             <textevent timeoffset="900" duration="25" message="The sprint is in a lighter gear at free cadence. It is not a low-cadence sprint." />
             <textevent timeoffset="1080" duration="20" message="First set in 2 minutes: 50-60 rpm at 110% FTP. In ERG mode, just drop to this cadence." />
             <textevent timeoffset="1140" message="STAY SEATED for the 5-minute effort. Sprint cadence is your choice." />

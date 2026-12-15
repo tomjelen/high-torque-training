@@ -8,14 +8,16 @@ This calendar is the source of truth for **what** to ride: which workouts exist,
 
 - All low-cadence intervals are **seated**.
 - Warm up first: every workout starts with 15–20 minutes at normal cadence.
-- If your knees ache, stop the low-cadence work for today and ride easy at normal cadence.
+- If your knees ache, stop the low-cadence work for today and ride easy at normal cadence: end the workout, or switch ERG off from the action bar.
 - Knee pain after a session → ride the same session again next week instead of moving on. If it keeps coming back, stop torque work and see a professional.
 - Not below 50 rpm.
 - Not on consecutive days.
 
-Henderson keeps most big-gear efforts seated and says "if it hurts, stop doing it"; not on consecutive days follows CTS's advice for beginner and intermediate riders. Making these rules for every interval and every rider, stopping for the day, repeating the week after knee pain, the 50 rpm floor and the shorter warm-up (the coaches' sessions use 30 minutes) have no source. Reasons and sources: the research document's "Knee safety" section.
+Henderson keeps most big-gear efforts seated and says "if it hurts, stop doing it" (stopping for the day is the site's reading of it); not on consecutive days follows CTS's advice for beginner and intermediate riders. Making these rules for every interval and every rider, repeating the week after knee pain, the 50 rpm floor and the shorter warm-up (the coaches' sessions use 30 minutes) have no source. Reasons and sources: the research document's "Knee safety" section.
 
 **Not for:** riders with a history of overuse injuries, particularly knee pain (EVOQ.BIKE).
+
+Knees struggling with it? Henderson pairs big-gear work with gym strength work ("if you haven't done the gym work, well, this might be too much for you"), and for riders who can't do gym work he goes nearer 70 rpm.
 
 ---
 
@@ -109,6 +111,8 @@ SIT sprints have no power target: you set the force. No source gives a lead-in t
 ---
 
 ## Workout files
+
+To install: download https://high-torque.jelen.dk/workouts/high-torque-workouts.zip and unzip it. It contains two folders, High Torque - Adaptation and High Torque - Library. Copy both into your Zwift workout folder (Windows: `%localAppData%\Zwift\Workouts\[your_user_id]\`; macOS: `~/Documents/Zwift/Workouts/[your_user_id]/`), then restart Zwift. The folders appear under Custom Workouts. iOS and Android: not supported for custom workouts; use a PC or Mac.
 
 Machine-readable list of every `.zwo` file. Paths are relative to `workouts/`. Duration is the file's total, rounded to the nearest 5 minutes.
 

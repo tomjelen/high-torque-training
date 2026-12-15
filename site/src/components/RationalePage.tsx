@@ -93,7 +93,7 @@ function renderBody(id: string) {
             intervals. Not a beginner, but not a full-time athlete either.
           </p>
           <p>
-            This page explains <strong>why</strong> the training works and where each number comes from. The
+            This page explains the reasoning and evidence behind the training, including where the evidence is thin, and where each number comes from. The
             workout library says <strong>what</strong> to ride. The program is an 8-week build, one torque session a
             week: four seated sessions, two weeks each, stepping up from 95% to ~120% FTP at 50–70 rpm. If you are
             new to torque work, ride the 4-week adaptation at 80% FTP first. After that you choose: maintain, keep
@@ -105,7 +105,7 @@ function renderBody(id: string) {
     case 'sources':
       return (
         <>
-          <p>Every source on this page carries one of four trust categories:</p>
+          <p>Every study and coach source on this page carries one of four trust categories (Zwift's support pages, cited only for how the app works, are product documentation):</p>
           <div className="table-scroll" role="region" aria-label="How to read the sources" tabIndex={0}>
           <table>
             <thead>
@@ -205,8 +205,7 @@ function renderBody(id: string) {
           </ul>
           <p>
             The moderate sessions in the plan (adaptation, Torque Endurance, Threshold) are{' '}
-            <strong>coaching practice</strong>: preparation and muscular endurance. The tested session closest to
-            them, de Pablos' low-load intervals, did not improve anything within the group in either trial. The study
+            <strong>coaching practice</strong>: preparation and muscular endurance. The tested session closest to the adaptation sessions, de Pablos' low-load intervals, did not improve anything within the group in either trial; the closest to Threshold, Nimmerichter's, was a small, tentative positive. The study
             with the clearest result
             is about the above-threshold sessions.
           </p>
@@ -372,15 +371,14 @@ function renderBody(id: string) {
           <ul>
               <li>
                 <strong>LOW-Load:</strong> 5 × 4 min at 70% of maximal aerobic power at 50 rpm. That is roughly 80–85%
-                FTP (estimated: in the group's 2025 trial, 70% of maximal aerobic power was 79–86% of the respiratory
+                FTP (estimated: in the group's 2025 conference-abstract trial, de Pablos 2025 below, 70% of maximal aerobic power was 79–86% of the respiratory
                 compensation point, which is about VT2, taken here as FTP). It is close to the adaptation weeks 3–4
                 session (4 × 4 min at 80% FTP, 50–60 rpm). The review calls low-load torque work "representative of
                 traditional torque practices", with "limited or inconsistent effects".
               </li>
               <li>
                 <strong>HIGH-Load:</strong> 5 sets of 7 all-out pedal strokes on a 6% slope, in a gear heavy enough for
-                70% of maximum force (40–50 rpm). In the group's 2025 trial the same format was ridden seated from a
-                standstill.<Cite sourceKey="pallares2025" /> No library workout uses it, so de Pablos is not evidence
+                70% of maximum force (40–50 rpm). In the Barranco-Gil/Pallarés 2025 trial the same format was ridden seated from a standstill.<Cite sourceKey="pallares2025" /> No library workout uses it, so de Pablos is not evidence
                 for the SIT sessions.
               </li>
           </ul>
@@ -531,9 +529,7 @@ function renderBody(id: string) {
               pain, should avoid low-cadence training (written).<Cite sourceKey="evoq" /> EVOQ doesn't name conditions; patellar tendinopathy and patellofemoral pain are knee overuse injuries, so they likely count (no source; check with a professional).
             </li>
             <li>
-              <strong>Henderson:</strong> "And if it hurts, stop doing it." Riders with
-              limitations go to a higher cadence ("70 rpm rather than the 50") and stay seated (less joint
-              compression).<Cite sourceKey="henderson" />
+              <strong>Henderson:</strong> "And if it hurts, stop doing it." Riders with limitations who can't do gym work go to a higher cadence ("70 rpm rather than the 50") and stay seated (less joint compression); without the gym work, "this might be too much for you".<Cite sourceKey="henderson" />
             </li>
           </ul>
 
@@ -546,13 +542,13 @@ function renderBody(id: string) {
               <strong>Warm up first.</strong> Every workout starts with 15–20 minutes at normal cadence. The coaches' sessions warm up for 30 minutes (Wakefield's article, EF's Rüegg session); the files shorten it for Zwift (the shorter warm-up has no source).
             </li>
             <li>
-              <strong>If your knees ache, stop the low-cadence work for today</strong> and ride easy at normal cadence. Don't push through (the site's reading of Henderson's "if it hurts, stop doing it").
+              <strong>If your knees ache, stop the low-cadence work for today</strong> and ride easy at normal cadence: end the workout, or switch ERG off from the action bar. Don't push through (the site's reading of Henderson's "if it hurts, stop doing it").
             </li>
             <li>
               <strong>Knee pain after a session → ride the same session again next week</strong> instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (the site's reading of Henderson's "if it hurts, stop doing it") and see a professional.
             </li>
             <li>
-              <strong>Not below 50 rpm.</strong> Making 50 rpm a floor has no source. It is the bottom of most coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before, and Henderson mentions "40 or 50 rpm" for a stronger rider without limitations. He suggests riders with limitations go nearer 70 rpm.
+              <strong>Not below 50 rpm.</strong> Making 50 rpm a floor has no source. It is the bottom of most coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before, and Henderson mentions "40 or 50 rpm" for a stronger rider without limitations. He suggests riders with limitations, who can't do gym work, go nearer 70 rpm.
             </li>
             <li>
               <strong>Not on consecutive days.</strong> Making it a rule for everyone has no source. CTS (Rutberg): beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day"; experienced or advanced riders "can often" do them on back-to-back days. Henderson has never asked anyone to do two days in a row. See "After the build".
@@ -786,8 +782,7 @@ function renderBody(id: string) {
             says what order to ride things in. Each workout keeps its own source label.
           </p>
           <p>
-            <strong>Fitting it into ~10 hours/week (no source).</strong> de Pablos' riders added two sessions to their usual
-            training. At ~10 hours/week, swapping a torque session for one of your existing interval sessions is
+            <strong>Fitting it into ~10 hours/week (no source).</strong> de Pablos 2026's riders added two sessions to their usual training. At ~10 hours/week, swapping a torque session for one of your existing interval sessions is
             usually easier than adding one on top. Keep the long endurance ride and all other rides at normal cadence.
             All targets are %FTP, so they scale when your FTP changes.
           </p>
@@ -998,7 +993,7 @@ const CONFIDENCE_ROWS: [string, string][] = [
   ],
   [
     'Zone 2 low-cadence work is too easy to count',
-    'Low-medium: EVOQ (written, "probably"), CTS (Pulford, video, "in my opinion"); no trial. Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones',
+    'Low-medium: EVOQ (written, "probably"), CTS (Pulford, video, "in my opinion"); no trial compares intensities (the Kristoffersen 2014 null, at what its authors call zone 2, is confounded by 40 rpm and by the extra training in the comparison group). Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones',
   ],
   [
     'Torque intervals are not strength training',

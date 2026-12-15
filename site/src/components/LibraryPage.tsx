@@ -77,7 +77,7 @@ export default function LibraryPage({ state, setState }: Props) {
       <SessionLog entries={newest} setState={setState} />
 
       <p className="m-0 mb-4 text-sm text-neutral-800 max-w-4xl">
-        <strong className="font-medium text-neutral-900">Free choice, no set order.</strong> A hint (no source): mix medium
+        <strong className="font-medium text-neutral-900">Free choice, no set order.</strong> New to torque work? Start with the plan. A hint (no source): mix medium
         sessions (Torque Endurance, Threshold) with harder ones (TorqueMax, Rüegg, HIIT, SIT). After the plan:
         about one a month to maintain, or 1–2 a week to keep going, never on consecutive days.{' '}
         <Link to="/rationale#after" className="text-accent hover:underline">

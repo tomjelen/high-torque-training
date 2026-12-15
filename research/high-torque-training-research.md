@@ -10,13 +10,13 @@ Last reviewed: December 2026
 
 A cyclist doing ~10 hours/week of mixed Zwift and outdoor training: fit, consistent, used to structured intervals. Not a beginner, but not a full-time athlete either.
 
-This document explains **why** the training works and where each number comes from. The workout library (/content/workouts.md) says **what** to ride. The program is an 8-week build, one torque session a week: four seated sessions, two weeks each, stepping up from 95% to ~120% FTP at 50–70 rpm. If you are new to torque work, ride the 4-week adaptation at 80% FTP first. After that you choose: maintain, keep going, or stop for a while.
+This document explains the reasoning and evidence behind the training, including where the evidence is thin, and where each number comes from. The workout library (/content/workouts.md) says **what** to ride. The program is an 8-week build, one torque session a week: four seated sessions, two weeks each, stepping up from 95% to ~120% FTP at 50–70 rpm. If you are new to torque work, ride the 4-week adaptation at 80% FTP first. After that you choose: maintain, keep going, or stop for a while.
 
 ---
 
 ## How to read the sources
 
-Every source in this document carries one of four trust categories:
+Every study and coach source in this document carries one of four trust categories (Zwift's support pages, cited only for how the app works, are product documentation):
 
 | Category | What it means | Sources here |
 |---|---|---|
@@ -50,7 +50,7 @@ The honest summary of the studies below:
 - **Moderate, threshold-level torque sessions** have thin and mixed evidence: a small, tentative positive result (Nimmerichter 2012), a null result at 40 rpm and an intensity its authors call zone 2 (Kristoffersen 2014), de Pablos' low-load group (5 × 4 min at about 80–85% FTP, estimated, and 50 rpm), which showed no significant change within the group but did beat the control group on one measure, and the same protocol in an earlier trial by that group, which changed nothing (de Pablos 2025, conference abstract).
 - Hebisz and de Pablos each tested their own multi-week arrangement. **No study has tested this site's arrangement** (the order of the build, the two weeks per session, what to do after the build).
 
-The moderate sessions in the plan (adaptation, Torque Endurance, Threshold) are **coaching practice**: preparation and muscular endurance. The tested session closest to them, de Pablos' low-load intervals, did not improve anything within the group in either trial. The study with the clearest result is about the above-threshold sessions.
+The moderate sessions in the plan (adaptation, Torque Endurance, Threshold) are **coaching practice**: preparation and muscular endurance. The tested session closest to the adaptation sessions, de Pablos' low-load intervals, did not improve anything within the group in either trial; the closest to Threshold, Nimmerichter's, was a small, tentative positive. The study with the clearest result is about the above-threshold sessions.
 
 A 2017 systematic review of seven studies found "no strong evidence for a benefit of training at low cadences", and tentatively recommended including low-cadence bouts "at moderate to maximal intensity" [Hansen & Rønnestad 2017, research, abstract only]. It searched up to April 2016, so it predates Hebisz 2024 and de Pablos 2026.
 
@@ -108,8 +108,8 @@ The same arithmetic puts "similar to VT1" at about 65% FTP (VT1/VT2 = 0.65), so 
 
 **The protocols** come from the same authors' 2026 review [de Pablos 2026 review, research, full text]:
 
-- **LOW-Load:** 5 × 4 min at 70% of maximal aerobic power at 50 rpm. That is roughly 80–85% FTP (estimated: in the group's 2025 trial, 70% of maximal aerobic power was 79–86% of the respiratory compensation point, which is about VT2, taken here as FTP). It is close to the adaptation weeks 3–4 session (4 × 4 min at 80% FTP, 50–60 rpm). The review calls low-load torque work "representative of traditional torque practices", with "limited or inconsistent effects".
-- **HIGH-Load:** 5 sets of 7 all-out pedal strokes on a 6% slope, in a gear heavy enough for 70% of maximum force (40–50 rpm). In the group's 2025 trial the same format was ridden seated from a standstill [Pallarés 2025]. No library workout uses it, so de Pablos is not evidence for the SIT sessions.
+- **LOW-Load:** 5 × 4 min at 70% of maximal aerobic power at 50 rpm. That is roughly 80–85% FTP (estimated: in the group's 2025 conference-abstract trial, de Pablos 2025 below, 70% of maximal aerobic power was 79–86% of the respiratory compensation point, which is about VT2, taken here as FTP). It is close to the adaptation weeks 3–4 session (4 × 4 min at 80% FTP, 50–60 rpm). The review calls low-load torque work "representative of traditional torque practices", with "limited or inconsistent effects".
+- **HIGH-Load:** 5 sets of 7 all-out pedal strokes on a 6% slope, in a gear heavy enough for 70% of maximum force (40–50 rpm). In the Barranco-Gil/Pallarés 2025 trial the same format was ridden seated from a standstill [Pallarés 2025]. No library workout uses it, so de Pablos is not evidence for the SIT sessions.
 
 **An earlier trial by the same group** [de Pablos 2025, research, conference abstract, read in full]: 27 well-trained men, 10 weeks, 9 per group. The torque group did the same 5 × 4 min at 70% of maximal aerobic power and 50 rpm (2 min rest), twice a week: no significant change in any measure. A squat group (5 × 7 at 70% of the one-rep maximum) improved maximal aerobic power by 5% and both ventilatory thresholds by 4%. It is not known whether its riders overlap with the 2026 trial.
 
@@ -174,15 +174,15 @@ This is the main practical concern.
   - A 2017 systematic review of 14 small studies of low to moderate quality found that cadence, power and bike set-up change the forces around the knee, but so few studies included riders with knee pain that it could not link any of them to injury [Johnston 2017, research, full text].
   - In one 10-week trial of near-maximal seated efforts (7 all-out strokes from a standstill, in a heavy gear), no injuries were recorded in well-trained men [Pallarés 2025, research, full text]. No library workout uses that format, and riders with knee history weren't studied.
 - **Who should avoid it.** EVOQ: riders with a history of overuse injuries, particularly knee pain, should avoid low-cadence training (written). EVOQ doesn't name conditions; patellar tendinopathy and patellofemoral pain are knee overuse injuries, so they likely count (no source; check with a professional).
-- **Henderson:** "And if it hurts, stop doing it." Riders with limitations go to a higher cadence ("70 rpm rather than the 50") and stay seated (less joint compression).
+- **Henderson:** "And if it hurts, stop doing it." Riders with limitations who can't do gym work go to a higher cadence ("70 rpm rather than the 50") and stay seated (less joint compression); without the gym work, "this might be too much for you".
 
 ### Knee rules
 
 1. **All low-cadence intervals are seated.** Henderson keeps most big-gear efforts seated, mainly to recruit the glutes, and says joint compression is "a little bit less" seated. Making it a rule for every interval has no source; for big-gear sprints Henderson says standing is "clearly good", so seated SIT sprints are this site's rule.
 2. **Warm up first.** Every workout starts with 15–20 minutes at normal cadence. The coaches' sessions warm up for 30 minutes (Wakefield's article, EF's Rüegg session); the files shorten it for Zwift (the shorter warm-up has no source).
-3. **If your knees ache, stop the low-cadence work for today** and ride easy at normal cadence. Don't push through (the site's reading of Henderson's "if it hurts, stop doing it").
+3. **If your knees ache, stop the low-cadence work for today** and ride easy at normal cadence: end the workout, or switch ERG off from the action bar. Don't push through (the site's reading of Henderson's "if it hurts, stop doing it").
 4. **Knee pain after a session → ride the same session again next week** instead of moving on (see the move-on rule). If it keeps coming back, stop torque work (the site's reading of Henderson's "if it hurts, stop doing it") and see a professional.
-5. **Not below 50 rpm.** Making 50 rpm a floor has no source. It is the bottom of most coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before, and Henderson mentions "40 or 50 rpm" for a stronger rider without limitations. He suggests riders with limitations go nearer 70 rpm.
+5. **Not below 50 rpm.** Making 50 rpm a floor has no source. It is the bottom of most coaches' ranges (Henderson, EVOQ and EF 50–60 rpm; Hebisz SIT 50–60 rpm). Wakefield goes as low as 40 rpm, but only for well-trained athletes who have done it before, and Henderson mentions "40 or 50 rpm" for a stronger rider without limitations. He suggests riders with limitations, who can't do gym work, go nearer 70 rpm.
 6. **Not on consecutive days.** Making it a rule for everyone has no source. CTS (Rutberg): beginner and intermediate riders "should separate MT [MuscleTension] workouts by at least a full day"; experienced or advanced riders "can often" do them on back-to-back days. Henderson has never asked anyone to do two days in a row. See "After the build".
 
 ---
@@ -262,7 +262,7 @@ After the build you choose:
 
 **Where the evidence ends.** The research backs particular workouts, each tested inside its own multi-week program: Hebisz's HIIT and SIT, which the library uses, and de Pablos' near-maximal efforts, which it doesn't. No study tested this site's arrangement. The build order comes from the coaches; the week counts have no source; after the build no source says what order to ride things in. Each workout keeps its own source label.
 
-**Fitting it into ~10 hours/week (no source).** de Pablos' riders added two sessions to their usual training. At ~10 hours/week, swapping a torque session for one of your existing interval sessions is usually easier than adding one on top. Keep the long endurance ride and all other rides at normal cadence. All targets are %FTP, so they scale when your FTP changes.
+**Fitting it into ~10 hours/week (no source).** de Pablos 2026's riders added two sessions to their usual training. At ~10 hours/week, swapping a torque session for one of your existing interval sessions is usually easier than adding one on top. Keep the long endurance ride and all other rides at normal cadence. All targets are %FTP, so they scale when your FTP changes.
 
 ### The sessions after the build
 
@@ -325,7 +325,8 @@ Head of sports science at Wahoo at the time of the episode; coaches elite and Wo
 - **His ~6-week program:** seated starts → standing starts → tempo 3 min at 85% with 2 min rest → threshold "five by five minutes at say 95% of FTP at that same 50 to 60 rpm" (no recovery given in this passage) → 2 × (6 × 30 s at 5-min power, 90 s rest, 10 min between sets).
 - **Frequency:** "Generally I do about one of these sessions a week at most two"; never two days in a row in his practice ("Maybe it could work").
 - **Gym:** "a firm believer in an appropriate strength and conditioning program"; "if you haven't done the gym work, well, this might be too much for you".
-- **Knees:** "And if it hurts, stop doing it"; riders with limitations "go more at 70 rpm rather than the 50" and stay seated.
+- **Seated:** big-gear efforts "generally" seated, for "recruitment of the glutes"; standing starts and "the big gear sprints, clearly good for that".
+- **Knees:** "And if it hurts, stop doing it"; riders with limitations who "can't do that kind of gym work" "go more at 70 rpm rather than the 50" and stay seated.
 
 Nothing in the saved Henderson texts covers ERG or riding by feel.
 
@@ -382,7 +383,7 @@ See "The study protocol" above. HIIT: 4–6 × 4 min at 90–100% Pmax, 60–70 
 | The best evidence is for hard efforts at low cadence (high power or near-maximal force) | Low-medium: Hebisz 2024 for high power (one study; Paton 2009, abstract only, against 110–120 rpm, points the same way); de Pablos 2026 HIGH-Load and Barranco-Gil/Pallarés 2025 for near-maximal force (one research group; HIGH vs LOW not significant) |
 | Moderate, threshold-level torque sessions help | Low: thin and mixed (Nimmerichter 2012 small positive; Kristoffersen 2014 null at 40 rpm and zone 2; de Pablos 2026 LOW-Load no significant within-group change but beat control on Wingate mean power; de Pablos 2025 null, conference abstract) |
 | Adding torque sessions to normal training helps | Low-medium for near-maximal efforts (de Pablos 2026 HIGH-Load, abstract only; Barranco-Gil/Pallarés 2025); Low for moderate torque intervals (de Pablos 2026 LOW-Load beat control on one measure; de Pablos 2025 null). All these trials used 2 sessions a week, not 1. In de Pablos 2025 and Pallarés 2025 total cycling hours were matched to the control group, and the Pallarés control group were lifters who had stopped lifting |
-| Zone 2 low-cadence work is too easy to count | Low-medium: EVOQ (written, "probably"), CTS (Pulford, video, "in my opinion"); no trial. Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones |
+| Zone 2 low-cadence work is too easy to count | Low-medium: EVOQ (written, "probably"), CTS (Pulford, video, "in my opinion"); no trial compares intensities (the Kristoffersen 2014 null, at what its authors call zone 2, is confounded by 40 rpm and by the extra training in the comparison group). Wakefield (on air) puts his efforts at "upper zone 2 into middle zone 3" on his own zones |
 | Torque intervals are not strength training | Medium: Barranco-Gil 2024 (pedal force, abstract only, n = 11), Kristoffersen 2014 (no strength change) and the de Pablos 2026 review agree; near-maximal on-bike efforts are the exception (Barranco-Gil/Pallarés 2025) |
 | Knee load per pedal stroke rises with torque, so at low cadence | Medium: Bini & Hume 2013 (kneecap force, 70 vs 90 rpm, abstract only) and Ebbecke 2026 (60–100 rpm, full text); below 60 rpm (and above Ebbecke's ~42 Nm) is an extrapolation (no source); load per hour did not rise at low cadence; a 2017 review could not link cadence to knee injury, as too few studies included riders with knee pain (Johnston 2017); Hebisz 2024 did not monitor injuries |
 | Seated only | Low-medium: Henderson (podcast) keeps most big-gear efforts seated, mainly for the glutes; joint compression is "a little bit less" seated; making it a rule for every interval has no source |

@@ -28,7 +28,7 @@ export default function KneeRules() {
             <strong className="text-neutral-900">Warm up first.</strong> Every workout starts with 15–20 minutes at normal cadence.
           </li>
           <li>
-            <strong className="text-neutral-900">If your knees ache, stop the low-cadence work for today.</strong> Ride easy at normal cadence; don't push through.
+            <strong className="text-neutral-900">If your knees ache, stop the low-cadence work for today.</strong> Ride easy at normal cadence (end the workout, or switch ERG off); don't push through.
           </li>
           <li>
             <strong className="text-neutral-900">Knee pain after a session → ride the same session again next week</strong> instead of moving on. If it keeps coming back, stop torque work and see a professional.
@@ -41,13 +41,13 @@ export default function KneeRules() {
           </li>
         </ol>
         <p className="mt-2 mb-0 text-xs text-neutral-600">
-          Where these come from: coach Neal Henderson keeps most big-gear efforts seated and says "if it hurts, stop doing it"; not on consecutive days follows the coaching company CTS's advice for beginner and intermediate
-          riders. Making these rules for every interval and every rider, stopping for the day, repeating the week after knee pain, the 50 rpm floor and the shorter warm-up
+          Where these come from: coach Neal Henderson keeps most big-gear efforts seated and says "if it hurts, stop doing it" (stopping for the day is the site's reading of it); not on consecutive days follows the coaching company CTS's advice for beginner and intermediate
+          riders. Making these rules for every interval and every rider, repeating the week after knee pain, the 50 rpm floor and the shorter warm-up
           (the coaches' sessions use 30 minutes) have no source. Sources and reasons on the{' '}
           <Link to="/rationale#knee" className="text-accent hover:underline">rationale page</Link>.
         </p>
         <p className="mt-2 mb-0 text-xs text-neutral-600">
-          Not for riders with a history of overuse injuries, particularly knee pain (coaching company EVOQ.BIKE).
+          Not for riders with a history of overuse injuries, particularly knee pain (coaching company EVOQ.BIKE). Knees struggling with it? Coach Neal Henderson pairs big-gear work with gym strength work ("if you haven't done the gym work, well, this might be too much for you"), and for riders who can't do gym work he goes nearer 70 rpm.
         </p>
       </div>
     </details>

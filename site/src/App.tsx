@@ -14,8 +14,8 @@ import { currentWeek } from './utils/build-plan'
 import { phaseName, phaseWeek } from './utils/build-steps'
 import type { AppState } from './types'
 
-export const HOME_LAST_UPDATED = '2026-12-14'
-export const RATIONALE_LAST_UPDATED = '2026-12-14'
+export const HOME_LAST_UPDATED = '2026-12-15'
+export const RATIONALE_LAST_UPDATED = '2026-12-15'
 export const ABOUT_LAST_UPDATED = '2026-11-05'
 export const ZWO_WORKOUTS_LAST_UPDATED = __ZWO_WORKOUTS_LAST_UPDATED__
 

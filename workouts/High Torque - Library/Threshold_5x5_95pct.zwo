@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   High Torque Training — Zwift workout
-  Last updated: 2026-12-14
+  Last updated: 2026-12-15
 
   Site:      https://high-torque.jelen.dk/
   Calendar:  https://high-torque.jelen.dk/content/workouts.md
@@ -24,7 +24,7 @@
             <textevent timeoffset="240" duration="25" message="In Henderson's ~6-week progression this threshold step comes after tempo efforts at 85% and before short efforts at 5-minute power." />
             <textevent timeoffset="420" duration="30" message="Stay seated for every interval." />
             <textevent timeoffset="600" duration="25" message="Target cadence: 50-60 rpm. In ERG mode, just drop to this cadence. The trainer raises the resistance to hold 95% FTP." />
-            <textevent timeoffset="780" duration="25" message="If your knees ache at any point, stop the low-cadence work for today and spin easy at normal cadence. At threshold intensity, the temptation to push through is high. Don't." />
+            <textevent timeoffset="780" duration="25" message="If your knees ache at any point, stop the low-cadence work for today and spin easy at normal cadence: end the workout, or switch ERG off. At threshold intensity, the temptation to push through is high. Don't." />
         </Warmup>
 
         <SteadyState Duration="300" Power="0.95" Cadence="55">
@@ -70,7 +70,7 @@
 
         <SteadyState Duration="150" Power="0.50">
             <textevent timeoffset="10" message="Recovery. Easy spin. One more interval." />
-            <textevent timeoffset="40" duration="20" message="Any knee ache? Then stop here and spin easy. Protecting the joints is always the right call on torque work." />
+            <textevent timeoffset="40" duration="20" message="Any knee ache? Then stop here: end the workout, or switch ERG off and spin easy. Protecting the joints is always the right call on torque work." />
             <textevent timeoffset="120" message="Final interval next. Seated." />
         </SteadyState>
 

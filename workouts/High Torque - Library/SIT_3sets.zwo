@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   High Torque Training — Zwift workout
-  Last updated: 2026-12-14
+  Last updated: 2026-12-15
 
   Site:      https://high-torque.jelen.dk/
   Calendar:  https://high-torque.jelen.dk/content/workouts.md
@@ -24,7 +24,7 @@
             <textevent timeoffset="420" duration="30" message="Twelve 30-second sprints at 50-60 rpm is a lot more work than eight. If the 2-set version left your knees sore, do that one instead." />
             <textevent timeoffset="460" duration="20" message="If knee pain keeps coming back, stop torque work and see a professional." />
             <textevent timeoffset="570" duration="30" message="Stay seated for every sprint, every second. These workouts keep all low-cadence work seated." />
-            <textevent timeoffset="720" duration="25" message="KNEE WARNING: If your knees ache during a sprint, stop sprinting for today and spin easy at normal cadence. Don't push through knee discomfort. If your knees are not 100% today, skip this session." />
+            <textevent timeoffset="720" duration="25" message="KNEE WARNING: If your knees ache during a sprint, stop sprinting for today and spin easy at normal cadence: end the workout, or switch ERG off. Don't push through knee discomfort. If your knees are not 100% today, skip this session." />
             <textevent timeoffset="900" duration="30" message="Sprints are short: 30 seconds. Rests are 90 seconds. The 25-minute break between sets is part of the study design. The paper gives no reason for its length." />
             <textevent timeoffset="1050" duration="15" message="Three sets. Pace yourself mentally. The third set will be the hardest." />
             <textevent timeoffset="1140" duration="20" message="First sprint in 1 minute. Find your gear. Hard gear. 50-60 rpm. Maximal effort." />
@@ -77,7 +77,7 @@
         <SteadyState Duration="1500" Power="0.65">
             <textevent timeoffset="10" message="Set 1 complete. 25 minutes of active rest now." />
             <textevent timeoffset="120" duration="30" message="Keep it easy, around 65% FTP, the same as the short rests." />
-            <textevent timeoffset="600" message="10 minutes into rest. Knees okay after the first set?" />
+            <textevent timeoffset="600" duration="25" message="10 minutes into rest. Knees okay after the first set? If not, stop here: end the workout, or switch ERG off and spin easy." />
             <textevent timeoffset="900" duration="30" message="The study riders did SIT from day one, but after at least 3 years of training and 3 months of base work that included strength and jumping exercises." />
             <textevent timeoffset="1380" duration="20" message="2 minutes to set 2. Find your gear. Same hard gear. 50-60 rpm." />
             <textevent timeoffset="1470" message="30 seconds. Get ready. Seated. Maximal." />
