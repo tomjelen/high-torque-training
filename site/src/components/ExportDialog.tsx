@@ -54,6 +54,9 @@ export default function ExportDialog({ url, someOmitted, onDone }: Props) {
         >
           {copied ? 'Copied ✓' : 'Copy link'}
         </button>
+        <span role="status" className="sr-only">
+          {copied && 'Link copied'}
+        </span>
       </div>
       <p className="m-0 text-xs text-neutral-600">
         Anyone with the link can read it. It's a copy from right now, so export again after new rides.

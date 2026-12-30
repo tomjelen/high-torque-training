@@ -80,6 +80,7 @@ test.describe('Export', () => {
     await exportButton(page).click()
     await exportDialog(page).getByRole('button', { name: 'Copy link' }).click()
     await expect(exportDialog(page).getByRole('button', { name: 'Copied ✓' })).toBeVisible()
+    await expect(exportDialog(page).getByRole('status')).toHaveText('Link copied')
     expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(page.url())
   })
 
@@ -282,3 +283,35 @@ for (const width of [390, 1280])
     expect(box.x).toBeGreaterThanOrEqual(0)
     expect(box.x + box.width).toBeLessThanOrEqual(width)
   })
+
+test.describe('Another tab of the site', () => {
+  const HERE = saved({ buildProgress: 4, log: [{ id: 'a', workoutId: 'te-3x8', timestamp: '2026-12-23' }] })
+
+  test('one that was already open does not undo an import', async ({ page, context }) => {
+    await open(page, '/library', HERE)
+    const other = await context.newPage()
+    await other.goto('/library#import=v1&p=6&log=torquemax~g27&end=1')
+    await other.getByRole('button', { name: 'Import', exact: true }).click()
+    await expect(other.getByRole('dialog')).toHaveCount(0)
+    await other.close()
+
+    await expect(page.getByRole('banner')).toContainText('Build week 3')
+    await page.getByRole('button', { name: '✓ Log ride' }).first().click()
+    await page.getByRole('button', { name: 'Log', exact: true }).click()
+    await expect.poll(async () => (await stored(page)).log.length).toBe(3)
+    expect((await stored(page)).buildProgress).toBe(6)
+  })
+
+  test('going Back to a page the browser kept in memory shows the saved progress', async ({ page }) => {
+    await open(page, '/library', HERE)
+    await expect(page.getByRole('banner')).toContainText('Build week 1')
+    // Chromium has no back/forward cache under test, so this plays its part:
+    // the saved state changed while the page was away, then it is shown again.
+    await page.evaluate((s) => {
+      localStorage.setItem('ht-state', JSON.stringify(s))
+      window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }))
+    }, { ...HERE, buildProgress: 6 })
+    await expect(page.getByRole('banner')).toContainText('Build week 3')
+    expect((await stored(page)).buildProgress).toBe(6)
+  })
+})

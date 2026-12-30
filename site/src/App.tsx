@@ -8,7 +8,7 @@ import Header, { type PlanStatus } from './components/Header'
 import Footer from './components/Footer'
 import ExportDialog from './components/ExportDialog'
 import ImportDialog from './components/ImportDialog'
-import { loadState, saveState, PRERENDER_STATE } from './storage'
+import { loadState, onSavedElsewhere, saveState, PRERENDER_STATE } from './storage'
 import useIsomorphicLayoutEffect from './lib/useIsomorphicLayoutEffect'
 import useGoatCounterPageviews from './lib/useGoatCounterPageviews'
 import useHashScroll from './lib/useHashScroll'
@@ -137,6 +137,8 @@ function App() {
     if (state === PRERENDER_STATE) return
     saveState(state)
   }, [state])
+
+  useEffect(() => onSavedElsewhere(() => setState(loadState())), [])
 
   // Import/export: the progress travels in the address (utils/transfer.ts).
   // exportHash is the link this page just made, which tells it apart from one

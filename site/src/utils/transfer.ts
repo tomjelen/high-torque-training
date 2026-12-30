@@ -46,10 +46,11 @@ const rideKey = (r: Ride) => `${r.workoutId}~${r.date}`
 const rideOf = (e: LogEntry): Ride => ({ workoutId: e.workoutId, date: e.timestamp.slice(0, 10) })
 
 // Newest first, same-day rides in reverse log order (as the log shows them).
+// Rides of retired workouts stay behind: no device could import them.
 function ridesNewestFirst(log: LogEntry[]): Ride[] {
   return log
     .map(rideOf)
-    .filter((r) => !Number.isNaN(Date.parse(r.date)))
+    .filter((r) => workoutById(r.workoutId) && !Number.isNaN(Date.parse(r.date)))
     .reverse()
     .sort((a, b) => b.date.localeCompare(a.date))
 }

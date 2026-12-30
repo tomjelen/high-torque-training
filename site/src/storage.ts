@@ -40,6 +40,21 @@ export function loadState(): AppState {
   }
 }
 
+// Calls back when the saved state may have changed behind this page's back:
+// another tab saved it, or the browser brought this page back from memory
+// (Back/Forward). Without this, an old tab's next click would write its old
+// progress over an import done in a new one.
+export function onSavedElsewhere(callback: () => void): () => void {
+  const onStorage = (e: StorageEvent) => e.key === KEY && callback()
+  const onPageShow = (e: PageTransitionEvent) => e.persisted && callback()
+  window.addEventListener('storage', onStorage)
+  window.addEventListener('pageshow', onPageShow)
+  return () => {
+    window.removeEventListener('storage', onStorage)
+    window.removeEventListener('pageshow', onPageShow)
+  }
+}
+
 export function saveState(state: AppState) {
   try {
     localStorage.setItem(KEY, JSON.stringify(state))

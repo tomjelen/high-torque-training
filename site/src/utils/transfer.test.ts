@@ -62,6 +62,13 @@ describe('encodeTransfer', () => {
     expect(encodeTransfer(s).length).toBeLessThan(750)
   })
 
+  test('rides of retired workouts stay behind and take no place among the 40', () => {
+    const s = state({ log: [...days(40), ride('t1-entry', '2026-12-29')] })
+    expect(encodeTransfer(s)).not.toContain('t1-entry')
+    expect(decoded(encodeTransfer(s)).rides).toHaveLength(40)
+    expect(omitsRides(s)).toBe(false)
+  })
+
   test('an entry without a usable date is left out instead of breaking the link', () => {
     const s = state({ log: [ride('te-3x8', ''), ride('te-3x8', '2026-12-28')] })
     expect(encodeTransfer(s)).toBe('#import=v1&p=0&log=te-3x8~g27&end=1')
