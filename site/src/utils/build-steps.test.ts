@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { BUILD_STEPS, nextLabel, phaseWeek, stepEndsAt, stepIndexForProgress, stepLabel, torquePowerFor, torquePowerLabel, weekRangeLabel, weekStatus } from './build-steps'
+import { BUILD_STEPS, nextLabel, phaseWeek, planPosition, stepEndsAt, stepIndexForProgress, stepLabel, torquePowerFor, torquePowerLabel, weekRangeLabel, weekStatus } from './build-steps'
 import { BUILD_WEEKS } from '../data'
 
 describe('BUILD_STEPS', () => {
@@ -74,5 +74,16 @@ describe('weekStatus', () => {
     const status = (skipped: boolean) => BUILD_WEEKS.map((w) => weekStatus(w, 6, skipped))
     expect(status(true).slice(0, 7)).toEqual(['skipped', 'skipped', 'skipped', 'skipped', 'done', 'done', 'current'])
     expect(status(false).slice(0, 4)).toEqual(['done', 'done', 'done', 'done'])
+  })
+})
+
+describe('planPosition', () => {
+  it.each([
+    [0, 'adaptation week 1'],
+    [4, 'build week 1'],
+    [6, 'build week 3'],
+    [12, 'plan finished'],
+  ])('progress %s reads "%s"', (progress, text) => {
+    expect(planPosition(progress)).toBe(text)
   })
 })

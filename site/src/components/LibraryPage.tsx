@@ -8,7 +8,7 @@ import { chartWorkoutFor, cadenceLabelFor, durationMinFor } from './chart-data'
 import { LIBRARY_WORKOUTS, SOURCES } from '../data'
 import { torquePowerFor, torquePowerLabel } from '../utils/build-steps'
 import { MAX_EFFORT_DRAWN, effortsLabel, formatDur, intervalRows, totalSec } from '../utils/session-shape'
-import { todayLocalIso } from '../utils/tracker'
+import { newLogId, todayLocalIso } from '../utils/tracker'
 import type { AppState, LogEntry, SourceCategory, Workout } from '../types'
 
 interface Props {
@@ -63,7 +63,7 @@ export default function LibraryPage({ state, setState }: Props) {
 
   function logRide(workoutId: string, isoDate: string) {
     const entry: LogEntry = {
-      id: `log-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+      id: newLogId(),
       workoutId,
       timestamp: isoDate,
     }

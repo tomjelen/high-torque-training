@@ -1,5 +1,5 @@
 import { BUILD_WEEKS, workoutById } from '../data'
-import { ADAPTATION_LENGTH, BUILD_LENGTH } from './build-plan'
+import { ADAPTATION_LENGTH, BUILD_LENGTH, currentWeek } from './build-plan'
 import { chartWorkoutFor } from '../components/chart-data'
 import type { Zone } from '../components/chart-model'
 import type { BuildWeek, Workout } from '../types'
@@ -94,6 +94,12 @@ export function isStepDone(step: BuildStep, progress: number): boolean {
 // The week's number inside its own plan: adaptation 1–4, build 1–8.
 export function phaseWeek(week: BuildWeek): number {
   return week.week - phaseStart(week.phase)
+}
+
+// "build week 3": the week `progress` has you on, inside a sentence.
+export function planPosition(progress: number): string {
+  const week = currentWeek(progress)
+  return week ? `${phaseName(week.phase).toLowerCase()} week ${phaseWeek(week)}` : 'plan finished'
 }
 
 // "Weeks 1–2" (inside its plan; for places where the plan is already shown).

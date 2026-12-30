@@ -8,6 +8,11 @@ export function todayLocalIso(): string {
   return [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-')
 }
 
+// Only for editing and deleting on this device; never leaves it.
+export function newLogId(): string {
+  return `log-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`
+}
+
 export function calcGap(
   entryIsoDate: string,
   nextIsoDate: string | null,
