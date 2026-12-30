@@ -127,3 +127,146 @@ test.describe('Export', () => {
     await expect(ok).toBeInViewport({ ratio: 1 })
   })
 })
+
+test.describe('Import', () => {
+  const importDialog = (page: Page) => page.getByRole('dialog', { name: 'Import to this device?' })
+  const nothingDialog = (page: Page) => page.getByRole('dialog', { name: 'Nothing to import' })
+  // Here: build week 1, one ride. In the link: build week 3, that ride and two more.
+  const HERE = saved({ buildProgress: 4, log: [{ id: 'a', workoutId: 'te-3x8', timestamp: '2026-12-23' }] })
+  const MORE = '#import=v1&p=6&log=torquemax~g27.te-4x8~g25.te-3x8~g22&end=1'
+
+  test('import adds rides and moves the plan forward', async ({ page, baseURL }) => {
+    await open(page, '/' + MORE, HERE)
+    const dialog = importDialog(page)
+    await expect(dialog).toBeVisible()
+    await expect(dialog.getByRole('checkbox', { name: 'Plan: build week 1 → build week 3' })).toBeChecked()
+    await expect(dialog.getByText('2 rides to add:')).toBeVisible()
+    await expect(dialog.getByRole('listitem')).toHaveText([/Dec 28.*TorqueMax/, /Dec 26.*Torque Endurance 4×8/])
+
+    // Nothing has changed yet, and the address still has the link.
+    expect(await stored(page)).toEqual(HERE)
+    expect(page.url()).toBe(baseURL + '/' + MORE)
+
+    await dialog.getByRole('button', { name: 'Import' }).click()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect(page).toHaveURL(baseURL + '/')
+    await expect(page.getByRole('banner')).toContainText('Build week 3')
+    const after = await stored(page)
+    expect(after.buildProgress).toBe(6)
+    expect(after.log.map((e) => `${e.workoutId} ${e.timestamp}`)).toEqual([
+      'te-3x8 2026-12-23',
+      'te-4x8 2026-12-26',
+      'torquemax 2026-12-28',
+    ])
+    expect(after.workoutsDownloadedDate).toBe(HERE.workoutsDownloadedDate)
+  })
+
+  test('unticking the plan imports only the rides', async ({ page }) => {
+    await open(page, '/' + MORE, HERE)
+    await importDialog(page).getByRole('checkbox').uncheck()
+    await importDialog(page).getByRole('button', { name: 'Import' }).click()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    const after = await stored(page)
+    expect(after.buildProgress).toBe(4)
+    expect(after.log).toHaveLength(3)
+  })
+
+  test('no plan line when this device is ahead', async ({ page }) => {
+    await open(page, '/' + MORE, { ...HERE, buildProgress: 7 })
+    await expect(importDialog(page).getByText('2 rides to add:')).toBeVisible()
+    await expect(importDialog(page).getByRole('checkbox')).toHaveCount(0)
+    await expect(importDialog(page).getByText(/Plan:/)).toHaveCount(0)
+  })
+
+  for (const how of ['Cancel', 'Escape'])
+    test(`${how} changes nothing and cleans the address`, async ({ page, baseURL }) => {
+      await open(page, '/' + MORE, HERE)
+      await expect(importDialog(page)).toBeVisible()
+      if (how === 'Escape') await page.keyboard.press('Escape')
+      else await importDialog(page).getByRole('button', { name: 'Cancel' }).click()
+      await expect(page.getByRole('dialog')).toHaveCount(0)
+      await expect(page).toHaveURL(baseURL + '/')
+      expect(await stored(page)).toEqual(HERE)
+    })
+
+  test('Import is disabled when the plan is unticked and there are no rides', async ({ page }) => {
+    await open(page, '/#import=v1&p=6&end=1', HERE)
+    const button = importDialog(page).getByRole('button', { name: 'Import' })
+    await expect(button).toBeEnabled()
+    await importDialog(page).getByRole('checkbox').uncheck()
+    await expect(button).toBeDisabled()
+    await expect(importDialog(page).getByText(/to add:/)).toHaveCount(0)
+  })
+
+  test('reload after export: nothing to import, address kept until OK', async ({ page, baseURL }) => {
+    const before = saved({ buildProgress: 6, log: RIDES })
+    await open(page, '/library', before)
+    await exportButton(page).click()
+    await expect(exportDialog(page)).toBeVisible()
+    await page.reload()
+    await expect(nothingDialog(page).getByText('Everything in this link is already on this device.')).toBeVisible()
+    expect(page.url()).toBe(baseURL + '/library' + LINK)
+    await nothingDialog(page).getByRole('button', { name: 'OK' }).click()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect(page).toHaveURL(baseURL + '/library')
+    expect(await stored(page)).toEqual(before)
+  })
+
+  test('the link this page exported still imports later, after a ride was deleted here', async ({ page }) => {
+    await open(page, '/library', saved({ buildProgress: 6, log: RIDES }))
+    await exportButton(page).click()
+    await exportDialog(page).getByRole('button', { name: 'OK' }).click()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await page.getByRole('button', { name: 'Delete entry' }).first().click()
+    await page.getByRole('button', { name: 'Confirm delete' }).click()
+    await page.evaluate((hash) => { location.hash = hash }, LINK)
+    await expect(importDialog(page).getByText('1 ride to add:')).toBeVisible()
+  })
+
+  test('broken link: message, nothing changes', async ({ page, baseURL }) => {
+    await open(page, '/#import=v1&p=6&log=te-3x8~g2', HERE)
+    const dialog = page.getByRole('dialog', { name: "This link doesn't work" })
+    await expect(dialog).toBeVisible()
+    await dialog.getByRole('button', { name: 'OK' }).click()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect(page).toHaveURL(baseURL + '/')
+    expect(await stored(page)).toEqual(HERE)
+  })
+
+  test('unknown workouts: says how many rides were skipped', async ({ page }) => {
+    await open(page, '/#import=v1&p=6&log=nope~g27.te-4x8~g25&end=1', HERE)
+    await expect(importDialog(page).getByText('1 ride was skipped: its workout is no longer on this site.')).toBeVisible()
+    await expect(importDialog(page).getByRole('listitem')).toHaveCount(1)
+    await page.evaluate(() => { location.hash = '#import=v1&p=0&log=nope~g27.gone~g25&end=1' })
+    await expect(
+      nothingDialog(page).getByText('2 rides were skipped: their workouts are no longer on this site.'),
+    ).toBeVisible()
+  })
+
+  test('a second link pasted while the pop-up is open replaces it', async ({ page }) => {
+    await open(page, '/' + MORE, HERE)
+    await importDialog(page).getByRole('checkbox').uncheck()
+    await page.evaluate(() => { location.hash = '#import=v1&p=8&log=sit-2~g27&end=1' })
+    await expect(importDialog(page).getByRole('checkbox', { name: 'Plan: build week 1 → build week 5' })).toBeChecked()
+    await expect(importDialog(page).getByRole('listitem')).toHaveCount(1)
+    await expect(page.getByRole('dialog')).toHaveCount(1)
+  })
+
+  test('works on /library', async ({ page, baseURL }) => {
+    await open(page, '/library' + MORE, HERE)
+    await importDialog(page).getByRole('button', { name: 'Import' }).click()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect(page).toHaveURL(baseURL + '/library')
+    await expect(page.getByRole('region', { name: 'Session tracker log' }).getByRole('listitem')).toHaveCount(3)
+  })
+
+  test('40 rides on a phone: the list scrolls, the buttons stay on screen', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 700 })
+    const day = (i: number) => (20451 + i * 2).toString(36)
+    const log = Array.from({ length: 40 }, (_, i) => `threshold-5x5~${day(i)}`).join('.')
+    await open(page, `/library#import=v1&p=6&log=${log}&end=1`, HERE)
+    await expect(importDialog(page).getByRole('listitem')).toHaveCount(40)
+    await expect(importDialog(page).getByRole('button', { name: 'Import' })).toBeInViewport({ ratio: 1 })
+    await expect(importDialog(page).getByRole('button', { name: 'Cancel' })).toBeInViewport({ ratio: 1 })
+  })
+})

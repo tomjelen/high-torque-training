@@ -29,7 +29,7 @@ export default function TransferDialog({ title, children, actions, onDismiss }: 
       tabIndex={-1}
       aria-labelledby={titleId}
       onClose={onDismiss}
-      className="m-auto w-[min(460px,calc(100vw-2rem))] rounded-sm border border-neutral-300 bg-white p-5 text-sm text-neutral-800 shadow-xl outline-none backdrop:bg-neutral-900/40"
+      className="m-auto w-[min(460px,calc(100vw-2rem))] rounded-sm border border-neutral-300 bg-white p-5 text-sm text-neutral-800 shadow-xl outline-none! backdrop:bg-neutral-900/40"
     >
       <h2 id={titleId} className="m-0 mb-3 text-base font-medium text-neutral-900">
         {title}
@@ -39,5 +39,16 @@ export default function TransferDialog({ title, children, actions, onDismiss }: 
         {actions}
       </form>
     </dialog>
+  )
+}
+
+export function OkButton() {
+  return (
+    <button
+      type="submit"
+      className="flex-1 min-h-11 sm:min-h-9 px-3 rounded-sm bg-accent hover:bg-accent-hover text-white font-medium cursor-pointer"
+    >
+      OK
+    </button>
   )
 }

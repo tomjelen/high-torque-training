@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import QrCode from './QrCode'
-import TransferDialog from './TransferDialog'
+import TransferDialog, { OkButton } from './TransferDialog'
 import { MAX_RIDES } from '../utils/transfer'
 
 interface Props {
@@ -29,14 +29,7 @@ export default function ExportDialog({ url, someOmitted, onDone }: Props) {
     <TransferDialog
       title="Export to another device"
       onDismiss={onDone}
-      actions={
-        <button
-          type="submit"
-          className="flex-1 min-h-11 sm:min-h-9 px-3 rounded-sm bg-accent hover:bg-accent-hover text-white font-medium cursor-pointer"
-        >
-          OK
-        </button>
-      }
+      actions={<OkButton />}
     >
       <p className="m-0">
         <strong className="font-bold text-neutral-900">This page's address now holds your progress.</strong>

@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 import { workoutById } from '../data'
-import { calcGap, formatGapTitle, isTooClose, todayLocalIso } from '../utils/tracker'
+import { calcGap, formatGapTitle, isTooClose, shortDate, todayLocalIso } from '../utils/tracker'
 import TrackerStrip, { type DayKind } from './TrackerStrip'
 import TrackerLog, { type AnnotatedEntry } from './TrackerLog'
 import ExportButton from './ExportButton'
@@ -22,11 +22,6 @@ function workoutName(workoutId: string): string {
 }
 
 const dayOf = (timestamp: string) => timestamp.slice(0, 10)
-
-function formatDateLabel(isoTimestamp: string): string {
-  const [y, m, d] = dayOf(isoTimestamp).split('-').map(Number)
-  return new Date(y, m - 1, d).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
-}
 
 // The log of library sessions, at the top of the library page: the last 30
 // days and the newest entries, which can be re-dated or deleted. Library rows
@@ -83,7 +78,7 @@ export default function SessionLog({ entries: sortedLog, setState, onExport }: P
         name: workoutName(entry.workoutId),
         tooClose,
         warning: tooClose ? formatGapTitle(gapToOlder, false) : null,
-        dateLabel: formatDateLabel(entry.timestamp),
+        dateLabel: shortDate(entry.timestamp),
         isoDate: dayOf(entry.timestamp),
         gap,
         isFirst: i === 0,

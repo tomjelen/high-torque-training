@@ -7,13 +7,14 @@ import AboutPage from './components/AboutPage'
 import Header, { type PlanStatus } from './components/Header'
 import Footer from './components/Footer'
 import ExportDialog from './components/ExportDialog'
+import ImportDialog from './components/ImportDialog'
 import { loadState, saveState, PRERENDER_STATE } from './storage'
 import useIsomorphicLayoutEffect from './lib/useIsomorphicLayoutEffect'
 import useGoatCounterPageviews from './lib/useGoatCounterPageviews'
 import useHashScroll from './lib/useHashScroll'
 import { currentWeek } from './utils/build-plan'
 import { phaseName, phaseWeek } from './utils/build-steps'
-import { encodeTransfer, omitsRides } from './utils/transfer'
+import { applyImport, encodeTransfer, isTransferHash, omitsRides } from './utils/transfer'
 import type { AppState } from './types'
 
 export const HOME_LAST_UPDATED = '2026-12-15'
@@ -168,9 +169,19 @@ function App() {
         <Route path="/rationale" element={<RationaleRoute />} />
         <Route path="/about" element={<AboutRoute />} />
       </Routes>
-      {loaded && exportHash !== null && location.hash === exportHash && (
-        <ExportDialog url={window.location.href} someOmitted={omitsRides(state)} onDone={clearHash} />
-      )}
+      {loaded &&
+        isTransferHash(location.hash) &&
+        (location.hash === exportHash ? (
+          <ExportDialog url={window.location.href} someOmitted={omitsRides(state)} onDone={clearHash} />
+        ) : (
+          <ImportDialog
+            key={location.hash}
+            hash={location.hash}
+            state={state}
+            onImport={(transfer, includePlan) => setState((s) => applyImport(s, transfer, includePlan))}
+            onDismiss={clearHash}
+          />
+        ))}
     </div>
   )
 }

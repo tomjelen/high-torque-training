@@ -3,6 +3,11 @@ function msFromIso(iso: string): number {
   return new Date(y, m - 1, d).getTime()
 }
 
+// "Dec 28", in the reader's own language. Any time part is ignored.
+export function shortDate(iso: string): string {
+  return new Date(msFromIso(iso)).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
+}
+
 export function todayLocalIso(): string {
   const d = new Date()
   return [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-')

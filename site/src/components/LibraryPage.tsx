@@ -8,7 +8,7 @@ import { chartWorkoutFor, cadenceLabelFor, durationMinFor } from './chart-data'
 import { LIBRARY_WORKOUTS, SOURCES } from '../data'
 import { torquePowerFor, torquePowerLabel } from '../utils/build-steps'
 import { MAX_EFFORT_DRAWN, effortsLabel, formatDur, intervalRows, totalSec } from '../utils/session-shape'
-import { newLogId, todayLocalIso } from '../utils/tracker'
+import { newLogId, shortDate, todayLocalIso } from '../utils/tracker'
 import type { AppState, LogEntry, SourceCategory, Workout } from '../types'
 
 interface Props {
@@ -39,10 +39,6 @@ const CATEGORY: Record<SourceCategory, string> = {
 const SCALE_SEC = Math.max(...LIBRARY_WORKOUTS.map((w) => totalSec(chartWorkoutFor(w)?.blocks ?? [])))
 
 const dayOf = (ts: string) => ts.slice(0, 10)
-function shortDate(iso: string): string {
-  const [y, m, d] = dayOf(iso).split('-').map(Number)
-  return new Date(y, m - 1, d).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
-}
 
 // The library and the log: free choice after the plan, and a record of what
 // you rode and when. The plan's Done never writes here.
