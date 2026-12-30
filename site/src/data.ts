@@ -238,6 +238,9 @@ const ADAPTATION_SOURCE_NOTE =
 const ADAPTATION_PEOPLE = ['John Wakefield', 'Neal Henderson', 'Peter Schep']
 const HEBISZ_PEOPLE = ['R. Hebisz', 'P. Hebisz']
 
+// Workout ids are part of saved logs and export links (utils/transfer.ts):
+// keep the id when a workout is renamed, reworded or tuned, give a new one
+// only to a different workout, and never reuse a retired one.
 const ADAPTATION_BASE: Workout[] = [
   {
     id: 'a1',

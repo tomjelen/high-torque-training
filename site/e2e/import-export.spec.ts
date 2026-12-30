@@ -270,3 +270,15 @@ test.describe('Import', () => {
     await expect(importDialog(page).getByRole('button', { name: 'Cancel' })).toBeInViewport({ ratio: 1 })
   })
 })
+
+for (const width of [390, 1280])
+  test(`the "?" note points to Import / export and fits the screen at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 700 })
+    await open(page, '/library', saved({}))
+    await page.getByRole('button', { name: 'Privacy info' }).click()
+    const note = page.getByText('Click Import / export to carry your progress across')
+    await expect(note).toBeVisible()
+    const box = (await note.boundingBox())!
+    expect(box.x).toBeGreaterThanOrEqual(0)
+    expect(box.x + box.width).toBeLessThanOrEqual(width)
+  })

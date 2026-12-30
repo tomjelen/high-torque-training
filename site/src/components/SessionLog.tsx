@@ -95,7 +95,7 @@ export default function SessionLog({ entries: sortedLog, setState, onExport }: P
           </h2>
           <span className="text-xs text-neutral-600">library sessions · tap a date to change it</span>
         </div>
-        <div className="flex items-center gap-2 text-xs text-neutral-600">
+        <div className="relative flex items-center gap-2 text-xs text-neutral-600">
           Saved in this browser only.
           <PrivacyPopover />
           <ExportButton onExport={onExport} />

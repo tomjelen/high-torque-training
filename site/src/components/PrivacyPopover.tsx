@@ -16,7 +16,9 @@ export default function PrivacyPopover() {
   }, [open])
 
   return (
-    <div ref={ref} className="relative">
+    // On phones the note hangs from the row around the button (relative, in
+    // SessionLog): from the button itself it would run off the screen.
+    <div ref={ref} className="md:relative">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
@@ -31,15 +33,14 @@ export default function PrivacyPopover() {
         </svg>
       </button>
       {open && (
-        <div className="absolute right-0 top-11 sm:top-8 w-72 max-w-[calc(100vw-2rem)] bg-white border border-neutral-300 rounded-sm p-4 shadow-xl z-20 text-sm text-neutral-800 space-y-3">
+        <div className="absolute left-0 md:left-auto md:right-0 top-full mt-2 w-72 max-w-[calc(100vw-2rem)] bg-white border border-neutral-300 rounded-sm p-4 shadow-xl z-20 text-sm text-neutral-800 space-y-3">
           <p>
             Your place in the plan and your session log live in <strong className="text-neutral-900">this browser only</strong>.
             No account, no server — I don't want to run (or pay for) a backend, and nobody should
             need to identify themselves to use this site.
           </p>
           <p className="text-neutral-600">
-            Practical consequence: use one device for the site. If you click Done or log a ride on
-            the phone and then open the site on a laptop, the laptop won't see it.
+            Using more than one device? Click Import / export to carry your progress across with a link or a QR code.
           </p>
           <button
             type="button"

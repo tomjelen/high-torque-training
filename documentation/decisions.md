@@ -32,11 +32,13 @@ Source abbreviations: **IS** = `site-specification/completed-tasks/0_initial-sit
 
 ## State and storage
 
-**Browser-only state, no backend, no accounts.** All state lives in `localStorage` under the single key `ht-state`. Why: Tom doesn't want to run or pay for a server, and nobody should have to identify themselves. The tracker's `?` popover explains this and its consequence (log on the device you check from). 2026-04-15 RD §4.5.3, §5.4.
+**Browser-only state, no backend, no accounts.** All state lives in `localStorage` under the single key `ht-state`. Why: Tom doesn't want to run or pay for a server, and nobody should have to identify themselves. The tracker's `?` popover explains this and points to Import / export for a second device. 2026-04-15 RD §4.5.3, §5.4.
 
 **No migration, no versioning; garbled state returns defaults.** `JSON.parse` failure or a missing key gives defaults. Old state must simply not crash the site. 2026-04-20 IP; reaffirmed NOV (Tom is the only user). The IS-era `ht-v1` key is **superseded**.
 
-**Log import/export: deferred, not rejected.** If asked for via the footer feedback line, add two small buttons reading/writing a JSON file. No sync, no cloud. 2026-04-15 RD §2, §5.4.
+**Import/export: a link in the page's address, no server.** "Import / export" (by the plan table and in the log header) puts plan progress and the log in the address (`#import=v1…`), where it stays until OK, so the tab can be sent to another device, bookmarked, copied or scanned as a QR code. Opening it there shows what it would add; nothing changes until Import. The furthest plan position wins, with a tick box to decline; the log keeps both sets of rides, and a ride is the same ride when the workout and date match. Only the newest 40 rides are carried, so the QR code stays easy to scan. The link is a snapshot, and browsers don't send the part after `#` to the server. Known and accepted: a ride deleted or re-dated on only one device comes back on import. User-facing words are "import" and "export", never "merge" or "sync". Code: `site/src/utils/transfer.ts`. Tom 2026-12-30; **supersedes** "deferred, two buttons reading/writing a JSON file" (2026-04-15 RD §2, §5.4).
+
+**Workout ids are permanent.** They are in saved logs and export links. Keep the id when a workout is renamed, reworded or tuned; give a new id only when it becomes a different workout; never reuse a retired id. A ride with an id the site doesn't know is skipped on import, and the pop-up says how many. 2026-12-30.
 
 **Log entries carry timestamps, not only dates; edited dates are saved at noon UTC.** "✓ Rode it today" (originally "Did this today"; since 2026-12-09 "✓ Log ride" with a date box) writes the current timestamp. Editing an entry's date stores `YYYY-MM-DDT12:00:00.000Z`, which lands on the same calendar day in every populated time zone. 2026-04-15 RD §4.5.3; 2026-05-02 ST.
 
