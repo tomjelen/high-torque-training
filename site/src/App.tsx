@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import PlanPage from './components/PlanPage'
 import LibraryPage from './components/LibraryPage'
@@ -29,7 +29,7 @@ export const LIBRARY_TITLE = 'High Torque Training — Workout Library and Log'
 
 // While the address holds an export: easy to find among another device's tabs
 // and in the bookmarks. The month is a word, since 11-12 reads two ways.
-function exportTitle(now: Date): string {
+function exportTitleAt(now: Date): string {
   const date = now.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
   const time = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })
   return `High Torque Training — Export — ${date}, ${time}`
@@ -37,16 +37,21 @@ function exportTitle(now: Date): string {
 
 function PageShell({
   title,
+  exportTitle,
   lastUpdated,
   lastUpdatedTooltip,
   children,
 }: {
   title: string
+  // Replaces the title while the address holds an export.
+  exportTitle?: string
   lastUpdated: string
   lastUpdatedTooltip: string
   children: ReactNode
 }) {
-  useEffect(() => { document.title = title }, [title])
+  // After the address has changed, both ways: browsers file the title under
+  // the address they are on, and the page's own should keep its own title.
+  useEffect(() => { document.title = exportTitle ?? title }, [exportTitle, title])
   return (
     <main className="mx-auto max-w-[1440px] px-3 sm:px-6 lg:px-8 pt-4 sm:pt-5 pb-4">
       {children}
@@ -61,16 +66,19 @@ function HomePage({
   state,
   setState,
   loaded,
+  exportTitle,
   onExport,
 }: {
   state: AppState
   setState: SetState
   loaded: boolean
+  exportTitle?: string
   onExport: () => void
 }) {
   return (
     <PageShell
       title={HOME_TITLE}
+      exportTitle={exportTitle}
       lastUpdated={HOME_LAST_UPDATED}
       lastUpdatedTooltip="Date of the most recent change to the workout library."
     >
@@ -79,10 +87,21 @@ function HomePage({
   )
 }
 
-function LibraryRoute({ state, setState, onExport }: { state: AppState; setState: SetState; onExport: () => void }) {
+function LibraryRoute({
+  state,
+  setState,
+  exportTitle,
+  onExport,
+}: {
+  state: AppState
+  setState: SetState
+  exportTitle?: string
+  onExport: () => void
+}) {
   return (
     <PageShell
       title={LIBRARY_TITLE}
+      exportTitle={exportTitle}
       lastUpdated={HOME_LAST_UPDATED}
       lastUpdatedTooltip="Date of the most recent change to the workout library."
     >
@@ -133,8 +152,16 @@ function App() {
   useGoatCounterPageviews()
   useHashScroll(loaded)
 
+  // The state as last read from storage. It is never written back: another tab
+  // may have saved something newer in the meantime.
+  const read = useRef<AppState>(PRERENDER_STATE)
+  function load() {
+    read.current = loadState()
+    setState(read.current)
+  }
+
   useIsomorphicLayoutEffect(() => {
-    setState(loadState())
+    load()
     setLoaded(true)
   }, [])
 
@@ -142,11 +169,11 @@ function App() {
     // Skip the save during the brief window between mount and the layout
     // effect's setState — without this guard, PRERENDER_STATE would
     // momentarily overwrite the user's persisted state in localStorage.
-    if (state === PRERENDER_STATE) return
+    if (state === PRERENDER_STATE || state === read.current) return
     saveState(state)
   }, [state])
 
-  useEffect(() => onSavedElsewhere(() => setState(loadState())), [])
+  useEffect(() => onSavedElsewhere(load), [])
 
   // Import/export: the progress travels in the address (utils/transfer.ts).
   // `made` is the link this page just made, which tells it apart from one that
@@ -158,16 +185,8 @@ function App() {
     setMade((m) => (m?.hash === location.hash ? m : null))
   }, [location.hash])
 
-  // The address changes first, both ways: browsers file the title under the
-  // address they are on, and the page's own address should keep its own title.
-  useEffect(() => {
-    if (!made) return
-    const pageTitle = document.title
-    document.title = made.title
-    return () => {
-      document.title = pageTitle
-    }
-  }, [made])
+  const exporting = made !== null && made.hash === location.hash
+  const exportTitle = exporting ? made.title : undefined
 
   function setHash(hash: string) {
     navigate({ pathname: location.pathname, search: location.search, hash }, { replace: true, preventScrollReset: true })
@@ -175,7 +194,7 @@ function App() {
 
   function onExport() {
     const hash = encodeTransfer(state)
-    setMade({ hash, title: exportTitle(new Date()) })
+    setMade({ hash, title: exportTitleAt(new Date()) })
     setHash(hash)
   }
 
@@ -185,14 +204,14 @@ function App() {
     <div className="min-h-screen bg-white text-neutral-800">
       <Header status={loaded ? planStatus(state.buildProgress) : null} />
       <Routes>
-        <Route path="/" element={<HomePage state={state} setState={setState} loaded={loaded} onExport={onExport} />} />
-        <Route path="/library" element={<LibraryRoute state={state} setState={setState} onExport={onExport} />} />
+        <Route path="/" element={<HomePage state={state} setState={setState} loaded={loaded} exportTitle={exportTitle} onExport={onExport} />} />
+        <Route path="/library" element={<LibraryRoute state={state} setState={setState} exportTitle={exportTitle} onExport={onExport} />} />
         <Route path="/rationale" element={<RationaleRoute />} />
         <Route path="/about" element={<AboutRoute />} />
       </Routes>
       {loaded &&
         isTransferHash(location.hash) &&
-        (location.hash === made?.hash ? (
+        (exporting ? (
           <ExportDialog url={window.location.href} someOmitted={omitsRides(state)} onDone={clearHash} />
         ) : (
           <ImportDialog

@@ -88,6 +88,18 @@ test.describe('Export', () => {
       await expect(page).toHaveTitle(title)
     })
 
+  test('Back while the pop-up is open: the page you land on has its own title', async ({ page, baseURL }) => {
+    await open(page, '/', saved({ buildProgress: 6 }))
+    await page.getByRole('banner').getByRole('link', { name: 'Library' }).click()
+    await exportButton(page).click()
+    await expect(page).toHaveTitle(/Export/)
+    await page.goBack()
+    await expect(page).toHaveURL(baseURL + '/')
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect(page.getByRole('region', { name: 'Next session' })).toBeVisible()
+    await expect(page).toHaveTitle('High Torque Training — Free Training Plan for Zwift')
+  })
+
   test('Copy link copies the address', async ({ page, context }) => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write'])
     await open(page, '/', saved({ buildProgress: 6, log: RIDES }))
@@ -314,6 +326,25 @@ test.describe('Another tab of the site', () => {
     await page.getByRole('button', { name: 'Log', exact: true }).click()
     await expect.poll(async () => (await stored(page)).log.length).toBe(3)
     expect((await stored(page)).buildProgress).toBe(6)
+  })
+
+  test('one in the background only reads what another tab saved, never writes it back', async ({ page, context }) => {
+    await open(page, '/library', HERE)
+    await expect(page.getByRole('banner')).toContainText('Build week 1')
+    await page.evaluate(() => {
+      const w = window as unknown as { writes: number }
+      w.writes = 0
+      const setItem = Storage.prototype.setItem
+      Storage.prototype.setItem = function (...args) {
+        w.writes++
+        return setItem.apply(this, args)
+      }
+    })
+    const other = await context.newPage()
+    await other.goto('/library#import=v1&p=6&end=1')
+    await other.getByRole('button', { name: 'Import', exact: true }).click()
+    await expect(page.getByRole('banner')).toContainText('Build week 3')
+    expect(await page.evaluate(() => (window as unknown as { writes: number }).writes)).toBe(0)
   })
 
   test('going Back to a page the browser kept in memory shows the saved progress', async ({ page }) => {

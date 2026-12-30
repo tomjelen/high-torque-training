@@ -69,8 +69,8 @@ describe('encodeTransfer', () => {
     expect(omitsRides(s)).toBe(false)
   })
 
-  test('an entry without a usable date is left out instead of breaking the link', () => {
-    const s = state({ log: [ride('te-3x8', ''), ride('te-3x8', '2026-12-28')] })
+  test.each(['', '0202-12-28', '9999-12-28'])('an entry dated "%s" is left out instead of breaking the link', (date) => {
+    const s = state({ log: [ride('te-3x8', date), ride('te-3x8', '2026-12-28')] })
     expect(encodeTransfer(s)).toBe('#import=v1&p=0&log=te-3x8~g27&end=1')
   })
 })

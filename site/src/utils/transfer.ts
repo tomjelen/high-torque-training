@@ -38,7 +38,7 @@ export interface ImportPlan {
 const DAY_MS = 24 * 60 * 60 * 1000
 const RIDE = /^([a-z0-9-]+)~([0-9a-z]{1,4})$/
 
-const toDay = (date: string) => (Date.parse(date) / DAY_MS).toString(36)
+const encodeRide = (r: Ride) => `${r.workoutId}~${(Date.parse(r.date) / DAY_MS).toString(36)}`
 const fromDay = (day: string) => new Date(parseInt(day, 36) * DAY_MS).toISOString().slice(0, 10)
 
 // The same ride: same workout, same date. Log ids are random per device.
@@ -46,11 +46,12 @@ const rideKey = (r: Ride) => `${r.workoutId}~${r.date}`
 const rideOf = (e: LogEntry): Ride => ({ workoutId: e.workoutId, date: e.timestamp.slice(0, 10) })
 
 // Newest first, same-day rides in reverse log order (as the log shows them).
-// Rides of retired workouts stay behind: no device could import them.
+// Rides no device could import stay behind: a retired workout, or a date the
+// link can't hold (a mistyped year), which would break the whole link.
 function ridesNewestFirst(log: LogEntry[]): Ride[] {
   return log
     .map(rideOf)
-    .filter((r) => workoutById(r.workoutId) && !Number.isNaN(Date.parse(r.date)))
+    .filter((r) => workoutById(r.workoutId) && RIDE.test(encodeRide(r)))
     .reverse()
     .sort((a, b) => b.date.localeCompare(a.date))
 }
@@ -78,7 +79,7 @@ export function encodeTransfer(state: AppState): string {
     `#import=${VERSION}`,
     `p=${state.buildProgress}`,
     state.skippedAdaptation && 's=1',
-    rides.length > 0 && `log=${rides.map((r) => `${r.workoutId}~${toDay(r.date)}`).join('.')}`,
+    rides.length > 0 && `log=${rides.map(encodeRide).join('.')}`,
     'end=1',
   ]
     .filter(Boolean)
