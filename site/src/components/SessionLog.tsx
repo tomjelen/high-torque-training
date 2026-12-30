@@ -3,6 +3,7 @@ import { workoutById } from '../data'
 import { calcGap, formatGapTitle, isTooClose, todayLocalIso } from '../utils/tracker'
 import TrackerStrip, { type DayKind } from './TrackerStrip'
 import TrackerLog, { type AnnotatedEntry } from './TrackerLog'
+import ExportButton from './ExportButton'
 import PrivacyPopover from './PrivacyPopover'
 import Cite from './Cite'
 import type { AppState, LogEntry } from '../types'
@@ -11,6 +12,7 @@ interface Props {
   // Newest first.
   entries: LogEntry[]
   setState: React.Dispatch<React.SetStateAction<AppState>>
+  onExport: () => void
 }
 
 // Unknown ids (retired ids still in an old browser's localStorage) fall back
@@ -29,7 +31,7 @@ function formatDateLabel(isoTimestamp: string): string {
 // The log of library sessions, at the top of the library page: the last 30
 // days and the newest entries, which can be re-dated or deleted. Library rows
 // add entries; the plan never does.
-export default function SessionLog({ entries: sortedLog, setState }: Props) {
+export default function SessionLog({ entries: sortedLog, setState, onExport }: Props) {
   const todayIso = todayLocalIso()
 
   function onDeleteEntry(id: string) {
@@ -101,6 +103,7 @@ export default function SessionLog({ entries: sortedLog, setState }: Props) {
         <div className="flex items-center gap-2 text-xs text-neutral-600">
           Saved in this browser only.
           <PrivacyPopover />
+          <ExportButton onExport={onExport} />
         </div>
       </div>
       {(yesterday || twoToday) && (

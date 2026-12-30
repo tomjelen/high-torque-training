@@ -17,6 +17,7 @@ interface Props {
   // The saved state is in (see App). Before that: intro and install closed,
   // the next session hidden but in the HTML, so nothing vanishes on load.
   loaded: boolean
+  onExport: () => void
 }
 
 // What each Options item does to the saved state. Starting at the build
@@ -36,7 +37,7 @@ function scrollToId(id: string) {
 // The plan page: what the plan is (in full on a first visit), getting the
 // files into Zwift, the next session, the 12 weeks at a glance, the rules.
 // Progress is one running count of weeks moved on from (0–12).
-export default function PlanPage({ state, setState, loaded }: Props) {
+export default function PlanPage({ state, setState, loaded, onExport }: Props) {
   const progress = state.buildProgress
   const week = currentWeek(progress)
   const stepIndex = stepIndexForProgress(progress)
@@ -109,7 +110,7 @@ export default function PlanPage({ state, setState, loaded }: Props) {
         )
       )}
 
-      <PlanTable progress={progress} skippedAdaptation={skipped} onOption={onOption} />
+      <PlanTable progress={progress} skippedAdaptation={skipped} onOption={onOption} onExport={onExport} />
 
       <UsageGuidelines />
 

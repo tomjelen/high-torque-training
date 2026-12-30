@@ -1,17 +1,19 @@
 import { useEffect, useState, type ReactNode } from 'react'
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import PlanPage from './components/PlanPage'
 import LibraryPage from './components/LibraryPage'
 import RationalePage from './components/RationalePage'
 import AboutPage from './components/AboutPage'
 import Header, { type PlanStatus } from './components/Header'
 import Footer from './components/Footer'
+import ExportDialog from './components/ExportDialog'
 import { loadState, saveState, PRERENDER_STATE } from './storage'
 import useIsomorphicLayoutEffect from './lib/useIsomorphicLayoutEffect'
 import useGoatCounterPageviews from './lib/useGoatCounterPageviews'
 import useHashScroll from './lib/useHashScroll'
 import { currentWeek } from './utils/build-plan'
 import { phaseName, phaseWeek } from './utils/build-steps'
+import { encodeTransfer, omitsRides } from './utils/transfer'
 import type { AppState } from './types'
 
 export const HOME_LAST_UPDATED = '2026-12-15'
@@ -46,26 +48,36 @@ function PageShell({
 
 type SetState = React.Dispatch<React.SetStateAction<AppState>>
 
-function HomePage({ state, setState, loaded }: { state: AppState; setState: SetState; loaded: boolean }) {
+function HomePage({
+  state,
+  setState,
+  loaded,
+  onExport,
+}: {
+  state: AppState
+  setState: SetState
+  loaded: boolean
+  onExport: () => void
+}) {
   return (
     <PageShell
       title={HOME_TITLE}
       lastUpdated={HOME_LAST_UPDATED}
       lastUpdatedTooltip="Date of the most recent change to the workout library."
     >
-      <PlanPage state={state} setState={setState} loaded={loaded} />
+      <PlanPage state={state} setState={setState} loaded={loaded} onExport={onExport} />
     </PageShell>
   )
 }
 
-function LibraryRoute({ state, setState }: { state: AppState; setState: SetState }) {
+function LibraryRoute({ state, setState, onExport }: { state: AppState; setState: SetState; onExport: () => void }) {
   return (
     <PageShell
       title={LIBRARY_TITLE}
       lastUpdated={HOME_LAST_UPDATED}
       lastUpdatedTooltip="Date of the most recent change to the workout library."
     >
-      <LibraryPage state={state} setState={setState} />
+      <LibraryPage state={state} setState={setState} onExport={onExport} />
     </PageShell>
   )
 }
@@ -125,15 +137,40 @@ function App() {
     saveState(state)
   }, [state])
 
+  // Import/export: the progress travels in the address (utils/transfer.ts).
+  // exportHash is the link this page just made, which tells it apart from one
+  // that was opened here. It lasts as long as that link is the address.
+  const location = useLocation()
+  const navigate = useNavigate()
+  const [exportHash, setExportHash] = useState<string | null>(null)
+  useEffect(() => {
+    setExportHash((made) => (made === location.hash ? made : null))
+  }, [location.hash])
+
+  function setHash(hash: string) {
+    navigate({ pathname: location.pathname, search: location.search, hash }, { replace: true, preventScrollReset: true })
+  }
+
+  function onExport() {
+    const hash = encodeTransfer(state)
+    setExportHash(hash)
+    setHash(hash)
+  }
+
+  const clearHash = () => setHash('')
+
   return (
     <div className="min-h-screen bg-white text-neutral-800">
       <Header status={loaded ? planStatus(state.buildProgress) : null} />
       <Routes>
-        <Route path="/" element={<HomePage state={state} setState={setState} loaded={loaded} />} />
-        <Route path="/library" element={<LibraryRoute state={state} setState={setState} />} />
+        <Route path="/" element={<HomePage state={state} setState={setState} loaded={loaded} onExport={onExport} />} />
+        <Route path="/library" element={<LibraryRoute state={state} setState={setState} onExport={onExport} />} />
         <Route path="/rationale" element={<RationaleRoute />} />
         <Route path="/about" element={<AboutRoute />} />
       </Routes>
+      {loaded && exportHash !== null && location.hash === exportHash && (
+        <ExportDialog url={window.location.href} someOmitted={omitsRides(state)} onDone={clearHash} />
+      )}
     </div>
   )
 }

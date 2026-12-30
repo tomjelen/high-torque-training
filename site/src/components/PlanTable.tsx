@@ -1,4 +1,5 @@
 import { Fragment, useEffect, useRef, useState } from 'react'
+import ExportButton from './ExportButton'
 import PowerProfile, { ProfileLegend } from './PowerProfile'
 import { chartWorkoutFor, cadenceLabelFor, cadenceRangeFor, durationMinFor } from './chart-data'
 import { BUILD_WEEKS } from '../data'
@@ -42,12 +43,13 @@ interface Props {
   progress: number
   skippedAdaptation: boolean
   onOption: (option: PlanOption) => void
+  onExport: () => void
 }
 
 // The plan at a glance: a training-load strip, then one row per week, each
 // with its session's shape on the shared scale, so the plan visibly gets
 // harder from top to bottom.
-export default function PlanTable({ progress, skippedAdaptation, onOption }: Props) {
+export default function PlanTable({ progress, skippedAdaptation, onOption, onExport }: Props) {
   return (
     <section aria-labelledby="plan-heading" className="border border-neutral-300 rounded-sm mb-5 bg-white">
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 py-2.5 bg-neutral-100 border-b border-neutral-300">
@@ -57,7 +59,10 @@ export default function PlanTable({ progress, skippedAdaptation, onOption }: Pro
           </h2>
           <span className="text-xs text-neutral-600">two weeks on each session · one session a week · shapes on one time scale</span>
         </div>
-        <PlanOptions progress={progress} skippedAdaptation={skippedAdaptation} onOption={onOption} />
+        <div className="ml-auto flex items-center gap-4">
+          <ExportButton onExport={onExport} />
+          <PlanOptions progress={progress} onOption={onOption} />
+        </div>
       </div>
 
       <LoadStrip progress={progress} skippedAdaptation={skippedAdaptation} />
@@ -233,7 +238,7 @@ const OPTION_TEXT: Record<PlanOption, { label: string; ask: string; yes: string 
 
 // Skipping the adaptation and restarting are rare: a small menu, with a
 // confirm step.
-function PlanOptions({ progress, onOption }: Props) {
+function PlanOptions({ progress, onOption }: Pick<Props, 'progress' | 'onOption'>) {
   const [open, setOpen] = useState(false)
   const [confirm, setConfirm] = useState<PlanOption | null>(null)
   const ref = useRef<HTMLDivElement>(null)
@@ -259,7 +264,7 @@ function PlanOptions({ progress, onOption }: Props) {
   if (options.length === 0) return null
 
   return (
-    <div ref={ref} className="relative ml-auto" onKeyDown={(e) => e.key === 'Escape' && setOpen(false)}>
+    <div ref={ref} className="relative" onKeyDown={(e) => e.key === 'Escape' && setOpen(false)}>
       <button
         type="button"
         aria-expanded={open}

@@ -14,6 +14,7 @@ import type { AppState, LogEntry, SourceCategory, Workout } from '../types'
 interface Props {
   state: AppState
   setState: React.Dispatch<React.SetStateAction<AppState>>
+  onExport: () => void
 }
 
 // Intensity groups as the research doc splits them (Torque Endurance and
@@ -45,7 +46,7 @@ function shortDate(iso: string): string {
 
 // The library and the log: free choice after the plan, and a record of what
 // you rode and when. The plan's Done never writes here.
-export default function LibraryPage({ state, setState }: Props) {
+export default function LibraryPage({ state, setState, onExport }: Props) {
   // Newest first; same-day entries in reverse click order.
   const newest = useMemo(
     () =>
@@ -74,7 +75,7 @@ export default function LibraryPage({ state, setState }: Props) {
     <>
       <h1 className="sr-only">Workout library and log</h1>
 
-      <SessionLog entries={newest} setState={setState} />
+      <SessionLog entries={newest} setState={setState} onExport={onExport} />
 
       <p className="m-0 mb-4 text-sm text-neutral-800 max-w-4xl">
         <strong className="font-medium text-neutral-900">Free choice, no set order.</strong> New to torque work? Start with the plan. A hint (no source): mix medium
