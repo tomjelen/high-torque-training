@@ -1,26 +1,16 @@
 import { test, expect } from '@playwright/test'
+import { collectErrors, seedState } from './helpers'
 
 // Runs against the production build (prerendered HTML + hydration), not dev.
 // Old saved state with retired ids must load without errors.
 
 test('old saved state loads on the production build', async ({ page }) => {
-  const errors: string[] = []
-  page.on('pageerror', (e) => errors.push(e.message))
-  page.on('console', (m) => {
-    if (m.type() === 'error') errors.push(m.text())
-  })
-
-  await page.addInitScript(() => {
-    if (localStorage.getItem('ht-state')) return
-    localStorage.setItem(
-      'ht-state',
-      JSON.stringify({
-        adaptation: { w1: '2026-01-01T00:00:00Z' },
-        adaptationCheckInConfirmed: true,
-        panels: {},
-        log: [{ id: 'x', workoutId: 't2-staple', timestamp: '2026-01-02T00:00:00Z' }],
-      }),
-    )
+  const errors = collectErrors(page)
+  await seedState(page, {
+    adaptation: { w1: '2026-01-01T00:00:00Z' },
+    adaptationCheckInConfirmed: true,
+    panels: {},
+    log: [{ id: 'x', workoutId: 't2-staple', timestamp: '2026-01-02T00:00:00Z' }],
   })
 
   await page.goto('/')

@@ -1,7 +1,15 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import QrCode from './QrCode'
-import TransferDialog, { OkButton } from './TransferDialog'
+import TransferDialog from './TransferDialog'
 import { MAX_RIDES } from '../utils/transfer'
+
+// Easy to find among another device's tabs and in the bookmarks. The month is
+// a word, since 11-12 reads two ways.
+function exportTitle(now: Date): string {
+  const date = now.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
+  const time = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })
+  return `High Torque Training — Export — ${date}, ${time}`
+}
 
 interface Props {
   // The page's address right now, with the progress in it.
@@ -13,6 +21,16 @@ interface Props {
 export default function ExportDialog({ url, someOmitted, onDone }: Props) {
   const linkRef = useRef<HTMLInputElement>(null)
   const [copied, setCopied] = useState(false)
+
+  // The pop-up opens and closes just after the address has changed. Browsers
+  // file a title under the current address, so each address keeps its own.
+  useEffect(() => {
+    const pageTitle = document.title
+    document.title = exportTitle(new Date())
+    return () => {
+      document.title = pageTitle
+    }
+  }, [])
 
   async function copy() {
     try {
@@ -26,11 +44,7 @@ export default function ExportDialog({ url, someOmitted, onDone }: Props) {
   }
 
   return (
-    <TransferDialog
-      title="Export to another device"
-      onDismiss={onDone}
-      actions={<OkButton />}
-    >
+    <TransferDialog title="Export to another device" onDismiss={onDone}>
       <p className="m-0">
         <strong className="font-bold text-neutral-900">This page's address now holds your progress.</strong>
       </p>

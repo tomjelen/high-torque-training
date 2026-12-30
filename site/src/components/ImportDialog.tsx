@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import TransferDialog, { OkButton } from './TransferDialog'
+import TransferDialog, { SubmitButton } from './TransferDialog'
 import { workoutById } from '../data'
 import { planPosition } from '../utils/build-steps'
 import { shortDate } from '../utils/tracker'
@@ -27,14 +27,15 @@ export default function ImportDialog({ hash, state, onImport, onDismiss }: Props
 
   if (!transfer || !plan)
     return (
-      <TransferDialog title="This link doesn't work" onDismiss={onDismiss} actions={<OkButton />}>
+      <TransferDialog title="This link doesn't work" onDismiss={onDismiss}>
         <p className="m-0">
           It's incomplete or damaged, so nothing was imported. Export again on your other device and use the new link.
         </p>
       </TransferDialog>
     )
 
-  const { progress, rides, unknownRides } = plan
+  const { progress, rides } = plan
+  const { unknownRides } = transfer
   const skipped = unknownRides > 0 && (
     <p className="m-0">
       {unknownRides === 1
@@ -45,7 +46,7 @@ export default function ImportDialog({ hash, state, onImport, onDismiss }: Props
 
   if (!progress && rides.length === 0)
     return (
-      <TransferDialog title="Nothing to import" onDismiss={onDismiss} actions={<OkButton />}>
+      <TransferDialog title="Nothing to import" onDismiss={onDismiss}>
         <p className="m-0">Everything in this link is already on this device.</p>
         {skipped}
         <p className="m-0 text-xs text-neutral-600">
@@ -60,14 +61,9 @@ export default function ImportDialog({ hash, state, onImport, onDismiss }: Props
       onDismiss={onDismiss}
       actions={
         <>
-          <button
-            type="submit"
-            disabled={rides.length === 0 && !includePlan}
-            onClick={() => onImport(transfer, includePlan)}
-            className="flex-1 min-h-11 sm:min-h-9 px-3 rounded-sm bg-accent hover:bg-accent-hover text-white font-medium cursor-pointer disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:bg-accent"
-          >
+          <SubmitButton disabled={rides.length === 0 && !includePlan} onClick={() => onImport(transfer, includePlan)}>
             Import
-          </button>
+          </SubmitButton>
           <button
             type="submit"
             className="flex-1 min-h-11 sm:min-h-9 px-3 rounded-sm border border-neutral-300 text-neutral-800 hover:bg-neutral-50 cursor-pointer"

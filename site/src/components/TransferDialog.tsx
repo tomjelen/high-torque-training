@@ -1,17 +1,17 @@
-import { useEffect, useId, useRef, type ReactNode } from 'react'
+import { useEffect, useId, useRef, type ComponentProps, type ReactNode } from 'react'
 
 interface Props {
   title: string
   children: ReactNode
-  // The buttons. They sit in a <form method="dialog">, so a submit button
+  // The buttons, just OK unless given. They sit in a <form method="dialog">, so a submit button
   // closes the pop-up by itself, just like Escape does.
-  actions: ReactNode
+  actions?: ReactNode
   // Called once the pop-up has closed, whichever way.
   onDismiss: () => void
 }
 
 // The pop-up shared by export and import: open for as long as it is mounted.
-export default function TransferDialog({ title, children, actions, onDismiss }: Props) {
+export default function TransferDialog({ title, children, actions = <SubmitButton>OK</SubmitButton>, onDismiss }: Props) {
   const ref = useRef<HTMLDialogElement>(null)
   const titleId = useId()
 
@@ -42,13 +42,12 @@ export default function TransferDialog({ title, children, actions, onDismiss }: 
   )
 }
 
-export function OkButton() {
+export function SubmitButton(props: ComponentProps<'button'>) {
   return (
     <button
       type="submit"
-      className="flex-1 min-h-11 sm:min-h-9 px-3 rounded-sm bg-accent hover:bg-accent-hover text-white font-medium cursor-pointer"
-    >
-      OK
-    </button>
+      {...props}
+      className="flex-1 min-h-11 sm:min-h-9 px-3 rounded-sm bg-accent hover:bg-accent-hover text-white font-medium cursor-pointer disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:bg-accent"
+    />
   )
 }

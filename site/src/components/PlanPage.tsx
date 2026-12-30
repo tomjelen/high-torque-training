@@ -14,7 +14,7 @@ import type { AppState } from '../types'
 interface Props {
   state: AppState
   setState: React.Dispatch<React.SetStateAction<AppState>>
-  // The saved state is in (see App). Before that: intro and install closed,
+  // The saved state is in (see useSavedState). Before that: intro and install closed,
   // the next session hidden but in the HTML, so nothing vanishes on load.
   loaded: boolean
   onExport: () => void

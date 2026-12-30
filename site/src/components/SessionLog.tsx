@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 import { workoutById } from '../data'
-import { calcGap, formatGapTitle, isTooClose, shortDate, todayLocalIso } from '../utils/tracker'
+import { calcGap, dayOf, formatGapTitle, isTooClose, shortDate, todayLocalIso } from '../utils/tracker'
 import TrackerStrip, { type DayKind } from './TrackerStrip'
 import TrackerLog, { type AnnotatedEntry } from './TrackerLog'
 import ExportButton from './ExportButton'
@@ -20,8 +20,6 @@ interface Props {
 function workoutName(workoutId: string): string {
   return workoutById(workoutId)?.name ?? workoutId
 }
-
-const dayOf = (timestamp: string) => timestamp.slice(0, 10)
 
 // The log of library sessions, at the top of the library page: the last 30
 // days and the newest entries, which can be re-dated or deleted. Library rows

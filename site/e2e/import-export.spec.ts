@@ -1,5 +1,6 @@
 import { test, expect, type Page } from '@playwright/test'
 import type { AppState } from '../src/types'
+import { seedState, storedState as stored } from './helpers'
 
 // Export puts a link with the progress in the page's address and leaves it
 // there until OK; opening such a link asks before it changes anything.
@@ -14,15 +15,11 @@ function saved(over: Partial<AppState>): AppState {
   return { buildProgress: 0, skippedAdaptation: false, log: [], workoutsDownloadedDate: '2026-12-15', ...over }
 }
 
-// Seeds once, so a reload keeps what the page saved since.
 async function open(page: Page, path: string, state: AppState) {
-  await page.addInitScript((s) => {
-    if (!localStorage.getItem('ht-state')) localStorage.setItem('ht-state', JSON.stringify(s))
-  }, state)
+  await seedState(page, state)
   await page.goto(path)
 }
 
-const stored = (page: Page): Promise<AppState> => page.evaluate(() => JSON.parse(localStorage.getItem('ht-state') ?? '{}'))
 const exportButton = (page: Page) => page.getByRole('button', { name: 'Import / export' })
 const exportDialog = (page: Page) => page.getByRole('dialog', { name: 'Export to another device' })
 

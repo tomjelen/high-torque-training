@@ -96,10 +96,15 @@ export function phaseWeek(week: BuildWeek): number {
   return week.week - phaseStart(week.phase)
 }
 
+// "Build week 3": one week, with its plan named.
+export function weekLabel(week: BuildWeek): string {
+  return `${phaseName(week.phase)} week ${phaseWeek(week)}`
+}
+
 // "build week 3": the week `progress` has you on, inside a sentence.
 export function planPosition(progress: number): string {
   const week = currentWeek(progress)
-  return week ? `${phaseName(week.phase).toLowerCase()} week ${phaseWeek(week)}` : 'plan finished'
+  return week ? weekLabel(week).toLowerCase() : 'plan finished'
 }
 
 // "Weeks 1–2" (inside its plan; for places where the plan is already shown).

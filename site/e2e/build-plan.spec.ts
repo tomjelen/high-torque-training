@@ -1,5 +1,5 @@
 import { test, expect, type Page } from '@playwright/test'
-import type { AppState } from '../src/types'
+import { storedState } from './helpers'
 
 // The plan page: one running count of weeks (adaptation 1–4, build 1–8).
 // Done opens a dialog with the checks; only "Yes" moves on. The plan never
@@ -24,10 +24,6 @@ async function restart(page: Page, which: 'adaptation' | 'build') {
   await page.getByRole('button', { name: 'Options ▾' }).click()
   await page.getByRole('button', { name: which === 'adaptation' ? 'Restart adaptation' : 'Restart build', exact: true }).click()
   await page.getByRole('button', { name: 'Yes, restart', exact: true }).click()
-}
-
-async function storedState(page: Page): Promise<AppState> {
-  return page.evaluate(() => JSON.parse(localStorage.getItem('ht-state') ?? '{}'))
 }
 
 test.describe('The plan', () => {

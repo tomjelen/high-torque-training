@@ -1,5 +1,15 @@
+import type { LogEntry } from '../types'
+
+// The day of a log timestamp; older entries have a time part.
+export const dayOf = (timestamp: string) => timestamp.slice(0, 10)
+
+// The log as it is shown: newest first, same-day entries in reverse click order.
+export function newestFirst(log: LogEntry[]): LogEntry[] {
+  return [...log].reverse().sort((a, b) => dayOf(b.timestamp).localeCompare(dayOf(a.timestamp)))
+}
+
 function msFromIso(iso: string): number {
-  const [y, m, d] = iso.slice(0, 10).split('-').map(Number)
+  const [y, m, d] = dayOf(iso).split('-').map(Number)
   return new Date(y, m - 1, d).getTime()
 }
 

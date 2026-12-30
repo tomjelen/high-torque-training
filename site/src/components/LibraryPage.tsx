@@ -8,7 +8,7 @@ import { chartWorkoutFor, cadenceLabelFor, durationMinFor } from './chart-data'
 import { LIBRARY_WORKOUTS, SOURCES } from '../data'
 import { torquePowerFor, torquePowerLabel } from '../utils/build-steps'
 import { MAX_EFFORT_DRAWN, effortsLabel, formatDur, intervalRows, totalSec } from '../utils/session-shape'
-import { newLogId, shortDate, todayLocalIso } from '../utils/tracker'
+import { newestFirst, newLogId, shortDate, todayLocalIso } from '../utils/tracker'
 import type { AppState, LogEntry, SourceCategory, Workout } from '../types'
 
 interface Props {
@@ -38,20 +38,11 @@ const CATEGORY: Record<SourceCategory, string> = {
 
 const SCALE_SEC = Math.max(...LIBRARY_WORKOUTS.map((w) => totalSec(chartWorkoutFor(w)?.blocks ?? [])))
 
-const dayOf = (ts: string) => ts.slice(0, 10)
 
 // The library and the log: free choice after the plan, and a record of what
 // you rode and when. The plan's Done never writes here.
 export default function LibraryPage({ state, setState, onExport }: Props) {
-  // Newest first; same-day entries in reverse click order.
-  const newest = useMemo(
-    () =>
-      state.log
-        .map((entry, idx) => ({ entry, idx }))
-        .sort((a, b) => dayOf(b.entry.timestamp).localeCompare(dayOf(a.entry.timestamp)) || b.idx - a.idx)
-        .map(({ entry }) => entry),
-    [state.log],
-  )
+  const newest = useMemo(() => newestFirst(state.log), [state.log])
   const lastRidden = useMemo(() => {
     const m = new Map<string, string>()
     for (const e of newest) if (!m.has(e.workoutId)) m.set(e.workoutId, e.timestamp)

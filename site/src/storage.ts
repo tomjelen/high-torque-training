@@ -11,7 +11,7 @@ export const DEFAULT_STATE: AppState = {
 }
 
 // Initial state for SSR and the client's first hydrate render. The layout
-// effect in App swaps in the saved state before the first paint, so a
+// effect in useSavedState swaps in the saved state before the first paint, so a
 // returning rider never sees the first-visit page flash past. Nothing on the
 // page is a saved open/closed panel any more: what shows follows from the
 // progress and the download date. See documentation/prerendering.md.

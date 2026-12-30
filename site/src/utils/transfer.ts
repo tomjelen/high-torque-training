@@ -1,6 +1,6 @@
 import { workoutById } from '../data'
 import { ADAPTATION_LENGTH, BUILD_LENGTH } from './build-plan'
-import { newLogId } from './tracker'
+import { dayOf, newestFirst, newLogId } from './tracker'
 import type { AppState, LogEntry } from '../types'
 
 // Import/export between devices: the progress travels in the page address,
@@ -32,7 +32,6 @@ export interface ImportPlan {
   progress: { from: number; to: number } | null
   // Rides this device doesn't have yet, newest first.
   rides: Ride[]
-  unknownRides: number
 }
 
 const DAY_MS = 24 * 60 * 60 * 1000
@@ -43,17 +42,14 @@ const fromDay = (day: string) => new Date(parseInt(day, 36) * DAY_MS).toISOStrin
 
 // The same ride: same workout, same date. Log ids are random per device.
 const rideKey = (r: Ride) => `${r.workoutId}~${r.date}`
-const rideOf = (e: LogEntry): Ride => ({ workoutId: e.workoutId, date: e.timestamp.slice(0, 10) })
+const rideOf = (e: LogEntry): Ride => ({ workoutId: e.workoutId, date: dayOf(e.timestamp) })
 
-// Newest first, same-day rides in reverse log order (as the log shows them).
 // Rides no device could import stay behind: a retired workout, or a date the
 // link can't hold (a mistyped year), which would break the whole link.
 function ridesNewestFirst(log: LogEntry[]): Ride[] {
-  return log
+  return newestFirst(log)
     .map(rideOf)
     .filter((r) => workoutById(r.workoutId) && RIDE.test(encodeRide(r)))
-    .reverse()
-    .sort((a, b) => b.date.localeCompare(a.date))
 }
 
 // Some mail and chat apps percent-encode a link on the way.
@@ -124,7 +120,6 @@ export function planImport(state: AppState, t: Transfer): ImportPlan {
   return {
     progress: t.buildProgress > state.buildProgress ? { from: state.buildProgress, to: t.buildProgress } : null,
     rides: rides.sort((a, b) => b.date.localeCompare(a.date)),
-    unknownRides: t.unknownRides,
   }
 }
 

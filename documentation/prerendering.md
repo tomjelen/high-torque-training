@@ -112,7 +112,7 @@ add a third route, dedupe via a shared module.
 **What.** Two pieces working together (since the Dec 2026 redesign):
 
 - **SSR and the first hydrate render use `PRERENDER_STATE`** (=
-  `DEFAULT_STATE`) **and `loaded = false`** (state in `App.tsx`). While
+  `DEFAULT_STATE`) **and `loaded = false`** (state in `lib/useSavedState.ts`). While
   `loaded` is false the plan page renders its progress-dependent parts
   in a safe form: the intro as its one-line summary (the full text is
   still in the HTML, `hidden`), no install steps, the next-session card
@@ -288,7 +288,7 @@ change them freely as long as the essential outcomes still hold.
 site/scripts/prerender.mjs                  per-route static HTML emitter (postbuild)
 site/src/entry-server.tsx                   SSR entry — render(url) returns {html, title, description, lastmod}
 site/src/lib/useIsomorphicLayoutEffect.ts   no-flash hydration helper
-site/src/App.tsx                            AppShell two-phase state load
+site/src/lib/useSavedState.ts               two-phase state load, saving, other tabs
 site/src/main.tsx                           hydrateRoot + BrowserRouter
 site/src/storage.ts                         DEFAULT_STATE + PRERENDER_STATE; singleton-ref return enables setState bailout
 site/package.json                           build runs vite build --ssr; postbuild runs prerender
