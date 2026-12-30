@@ -27,6 +27,14 @@ export const RATIONALE_TITLE = 'High Torque Training — The Science and Rationa
 export const ABOUT_TITLE = 'High Torque Training — About Tom Jelen'
 export const LIBRARY_TITLE = 'High Torque Training — Workout Library and Log'
 
+// While the address holds an export: easy to find among another device's tabs
+// and in the bookmarks. The month is a word, since 11-12 reads two ways.
+function exportTitle(now: Date): string {
+  const date = now.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
+  const time = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })
+  return `High Torque Training — Export — ${date}, ${time}`
+}
+
 function PageShell({
   title,
   lastUpdated,
@@ -141,14 +149,25 @@ function App() {
   useEffect(() => onSavedElsewhere(() => setState(loadState())), [])
 
   // Import/export: the progress travels in the address (utils/transfer.ts).
-  // exportHash is the link this page just made, which tells it apart from one
-  // that was opened here. It lasts as long as that link is the address.
+  // `made` is the link this page just made, which tells it apart from one that
+  // was opened here. It lasts as long as that link is the address.
   const location = useLocation()
   const navigate = useNavigate()
-  const [exportHash, setExportHash] = useState<string | null>(null)
+  const [made, setMade] = useState<{ hash: string; title: string } | null>(null)
   useEffect(() => {
-    setExportHash((made) => (made === location.hash ? made : null))
+    setMade((m) => (m?.hash === location.hash ? m : null))
   }, [location.hash])
+
+  // The address changes first, both ways: browsers file the title under the
+  // address they are on, and the page's own address should keep its own title.
+  useEffect(() => {
+    if (!made) return
+    const pageTitle = document.title
+    document.title = made.title
+    return () => {
+      document.title = pageTitle
+    }
+  }, [made])
 
   function setHash(hash: string) {
     navigate({ pathname: location.pathname, search: location.search, hash }, { replace: true, preventScrollReset: true })
@@ -156,7 +175,7 @@ function App() {
 
   function onExport() {
     const hash = encodeTransfer(state)
-    setExportHash(hash)
+    setMade({ hash, title: exportTitle(new Date()) })
     setHash(hash)
   }
 
@@ -173,7 +192,7 @@ function App() {
       </Routes>
       {loaded &&
         isTransferHash(location.hash) &&
-        (location.hash === exportHash ? (
+        (location.hash === made?.hash ? (
           <ExportDialog url={window.location.href} someOmitted={omitsRides(state)} onDone={clearHash} />
         ) : (
           <ImportDialog

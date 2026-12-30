@@ -74,6 +74,20 @@ test.describe('Export', () => {
     expect(page.url()).toMatch(new RegExp(`^${baseURL}/library#import=v1&p=6&log=[a-z0-9-]+~[0-9a-z]+&end=1$`))
   })
 
+  for (const { path, title } of [
+    { path: '/', title: 'High Torque Training — Free Training Plan for Zwift' },
+    { path: '/library', title: 'High Torque Training — Workout Library and Log' },
+  ])
+    test(`the title of ${path} says it is an export, and when, until OK`, async ({ page }) => {
+      await page.clock.setFixedTime(new Date(2026, 11, 30, 14, 2))
+      await open(page, path, saved({ buildProgress: 6 }))
+      await expect(page).toHaveTitle(title)
+      await exportButton(page).click()
+      await expect(page).toHaveTitle('High Torque Training — Export — 30 Dec 2026, 14:02')
+      await exportDialog(page).getByRole('button', { name: 'OK' }).click()
+      await expect(page).toHaveTitle(title)
+    })
+
   test('Copy link copies the address', async ({ page, context }) => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write'])
     await open(page, '/', saved({ buildProgress: 6, log: RIDES }))
